@@ -1,0 +1,35 @@
+{
+  "duration_s": 20.01,
+  "completed_cleanly": true,
+  "stages": {
+    "busy_1ms": {
+      "count": 1804,
+      "p50": 1.002,
+      "p95": 1.0036,
+      "p99": 1.0087,
+      "mean": 1.0024,
+      "min": 1.0011,
+      "max": 1.0363
+    },
+    "sleep_10ms": {
+      "count": 1804,
+      "p50": 10.0639,
+      "p95": 10.0792,
+      "p99": 10.0884,
+      "mean": 10.0666,
+      "min": 10.0183,
+      "max": 10.2776
+    }
+  },
+  "counters": {
+    "iterations": 1804
+  },
+  "events": 1,
+  "system": {
+    "samples": 20,
+    "ram_used_mb_max": 1054,
+    "gpu_pct_mean": 0.0,
+    "temp_max_c": 50.218,
+    "power_in_mw_mean": 5577.95
+  }
+}

@@ -1,0 +1,90 @@
+[0;93m2026-08-23 11:03:56.345059690 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card1": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[0;93m2026-08-23 11:03:56.345231886 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+{
+  "spec_gate": "2026-08-22 spec section 7.6",
+  "duration_s": 618.5,
+  "cycles": 23,
+  "api_calls_total": 369,
+  "api_failures": 0,
+  "api_p50_p95_ms": {
+    "GET /api/daemon/status": [
+      3.11,
+      3.79
+    ],
+    "GET /api/motors/status": [
+      3.81,
+      5.53
+    ],
+    "GET /api/state/doa": [
+      4.74,
+      6.88
+    ],
+    "GET /api/state/full": [
+      7.37,
+      8.48
+    ],
+    "GET /api/state/present_antenna_joint_positions": [
+      3.72,
+      5.29
+    ],
+    "GET /api/state/present_body_yaw": [
+      3.45,
+      6.52
+    ],
+    "GET /api/state/present_head_pose": [
+      4.3,
+      7.34
+    ],
+    "antennas": [
+      808.48,
+      812.02
+    ],
+    "back_to_neutral": [
+      1006.78,
+      1012.48
+    ],
+    "body_yaw": [
+      1009.05,
+      1012.08
+    ],
+    "final_neutral": [
+      1009.48,
+      1009.48
+    ],
+    "goto_neutral": [
+      1008.45,
+      1012.97
+    ],
+    "goto_stop_by_uuid": [
+      313.55,
+      316.87
+    ],
+    "head_pitch": [
+      810.08,
+      812.36
+    ],
+    "head_roll": [
+      808.35,
+      813.2
+    ],
+    "head_yaw": [
+      811.2,
+      813.72
+    ],
+    "set_target_burst": [
+      204.38,
+      204.81
+    ]
+  },
+  "camera": {
+    "width": 1920.0,
+    "height": 1080.0,
+    "fps_reported": 60.0,
+    "warmup_first_frame_s": 0.233,
+    "fps_windows": 61,
+    "fps_mean": 60.02,
+    "fps_min_window": 59.99
+  },
+  "incidents": [],
+  "verdict": "PASS"
+}

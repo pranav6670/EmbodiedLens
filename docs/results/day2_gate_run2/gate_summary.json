@@ -1,0 +1,108 @@
+{
+  "spec_gate": "2026-08-22 spec section 7.6",
+  "duration_s": 611.3,
+  "cycles": 23,
+  "api_calls_total": 369,
+  "api_failures": 23,
+  "api_p50_p95_ms": {
+    "GET /api/daemon/status": [
+      2.33,
+      3.84
+    ],
+    "GET /api/motors/status": [
+      3.0,
+      5.84
+    ],
+    "GET /api/state/doa": [
+      3.96,
+      5.33
+    ],
+    "GET /api/state/full": [
+      7.05,
+      9.16
+    ],
+    "GET /api/state/present_antenna_joint_positions": [
+      4.07,
+      4.87
+    ],
+    "GET /api/state/present_body_yaw": [
+      2.88,
+      6.16
+    ],
+    "GET /api/state/present_head_pose": [
+      4.09,
+      7.74
+    ],
+    "antennas": [
+      807.59,
+      812.38
+    ],
+    "back_to_neutral": [
+      1006.08,
+      1011.26
+    ],
+    "body_yaw": [
+      1008.6,
+      1012.79
+    ],
+    "final_neutral": [
+      1008.02,
+      1008.02
+    ],
+    "goto_neutral": [
+      1007.21,
+      1012.95
+    ],
+    "head_pitch": [
+      809.56,
+      814.07
+    ],
+    "head_roll": [
+      809.59,
+      811.92
+    ],
+    "head_yaw": [
+      810.09,
+      812.57
+    ],
+    "set_target_burst": [
+      204.43,
+      205.04
+    ]
+  },
+  "camera": {
+    "width": 1920.0,
+    "height": 1080.0,
+    "fps_reported": 60.0,
+    "warmup_first_frame_s": 0.219,
+    "fps_windows": 61,
+    "fps_mean": 60.02,
+    "fps_min_window": 59.99
+  },
+  "incidents": [
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity",
+    "move_stop failed: HTTP Error 422: Unprocessable Entity"
+  ],
+  "verdict": "FAIL"
+}

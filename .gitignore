@@ -1,0 +1,4 @@
+.DS_Store
+.sync_meta.json
+__pycache__/
+*.egg-info/

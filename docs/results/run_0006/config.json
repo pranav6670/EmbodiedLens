@@ -1,0 +1,33 @@
+{
+  "created_at_unix": 1787513273.405,
+  "target": "jetson-orin-nano-super-8gb (see CLAUDE.md; hostname withheld)",
+  "l4t": "# R39 (release), REVISION: 2.1, GCID: 46758480, BOARD: generic, EABI: aarch64, DATE: Fri Aug  7 05:54:22 AM UTC 2026",
+  "python": "3.12.3",
+  "power_mode": "MAXN_SUPER",
+  "temp_start_c": 51.187,
+  "tegrastats_available": true,
+  "tegrastats_interval_ms": 1000,
+  "jtop_available": true,
+  "jtop_error": null,
+  "git": {
+    "git_commit": "none",
+    "git_dirty": true,
+    "synced_at_unix": 1787513029
+  },
+  "workload": {
+    "workload": "day4-untouched-baseline",
+    "pipeline": "capture -> YOLO11n(default) -> REST dispatch, single process, no queueing",
+    "detector": "ultralytics YOLO11n, default imgsz/conf, as pip-installed",
+    "ultralytics": "8.4.127",
+    "torch": "2.13.0+cu130",
+    "cuda_available": true,
+    "camera": "requested 1920x1080 MJPG @60 (delivered values in cap meta)",
+    "camera_delivered": [
+      1920.0,
+      1080.0,
+      60.0
+    ],
+    "seconds": 180.0,
+    "dispatch_cooldown_s": 10.0
+  }
+}

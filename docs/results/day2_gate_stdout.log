@@ -1,0 +1,110 @@
+[0;93m2026-08-23 10:40:00.988740288 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card1": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[0;93m2026-08-23 10:40:00.988902441 [W:onnxruntime:Default, device_discovery.cc:283 GetGpuDevices] Failed to detect devices under "/sys/class/drm/card0": device_discovery.cc:93 ReadFileContents Failed to open file: "/sys/class/drm/card0/device/vendor"[m
+{
+  "spec_gate": "2026-08-22 spec section 7.6",
+  "duration_s": 611.1,
+  "cycles": 23,
+  "api_calls_total": 369,
+  "api_failures": 23,
+  "api_p50_p95_ms": {
+    "GET /api/daemon/status": [
+      2.64,
+      4.99
+    ],
+    "GET /api/motors/status": [
+      3.01,
+      5.81
+    ],
+    "GET /api/state/doa": [
+      3.8,
+      5.37
+    ],
+    "GET /api/state/full": [
+      7.1,
+      9.02
+    ],
+    "GET /api/state/present_antenna_joint_positions": [
+      3.14,
+      5.27
+    ],
+    "GET /api/state/present_body_yaw": [
+      2.83,
+      4.94
+    ],
+    "GET /api/state/present_head_pose": [
+      4.2,
+      6.97
+    ],
+    "antennas": [
+      808.63,
+      811.54
+    ],
+    "back_to_neutral": [
+      1006.93,
+      1012.5
+    ],
+    "body_yaw": [
+      1009.37,
+      1012.9
+    ],
+    "final_neutral": [
+      1008.86,
+      1008.86
+    ],
+    "goto_neutral": [
+      1007.16,
+      1012.76
+    ],
+    "head_pitch": [
+      807.51,
+      813.64
+    ],
+    "head_roll": [
+      808.08,
+      813.51
+    ],
+    "head_yaw": [
+      808.83,
+      812.73
+    ],
+    "set_target_burst": [
+      204.31,
+      204.73
+    ]
+  },
+  "camera": {
+    "width": 1920.0,
+    "height": 1080.0,
+    "fps_reported": 60.0,
+    "fps_windows": 61,
+    "fps_mean": 59.9,
+    "fps_min_window": 53.06
+  },
+  "incidents": [
+    "camera frame gap 1.19s",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed",
+    "move_stop failed: HTTP Error 405: Method Not Allowed"
+  ],
+  "verdict": "FAIL"
+}

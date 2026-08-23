@@ -1,0 +1,24 @@
+1787506802.683 camera frame gap 1.19s
+1787506807.387 move_stop failed: HTTP Error 405: Method Not Allowed
+1787506833.881 move_stop failed: HTTP Error 405: Method Not Allowed
+1787506860.374 move_stop failed: HTTP Error 405: Method Not Allowed
+1787506886.858 move_stop failed: HTTP Error 405: Method Not Allowed
+1787506913.350 move_stop failed: HTTP Error 405: Method Not Allowed
+1787506939.838 move_stop failed: HTTP Error 405: Method Not Allowed
+1787506966.328 move_stop failed: HTTP Error 405: Method Not Allowed
+1787506992.831 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507019.330 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507045.818 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507072.316 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507098.804 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507125.279 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507151.778 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507178.268 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507204.765 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507231.264 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507257.756 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507284.268 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507310.762 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507337.259 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507363.769 move_stop failed: HTTP Error 405: Method Not Allowed
+1787507390.251 move_stop failed: HTTP Error 405: Method Not Allowed
