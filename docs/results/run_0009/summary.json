@@ -1,0 +1,35 @@
+{
+  "duration_s": 42.15,
+  "completed_cleanly": true,
+  "stages": {
+    "goto_ack": {
+      "count": 100,
+      "p50": 5.5015,
+      "p95": 6.9937,
+      "p99": 7.3717,
+      "mean": 6.206,
+      "min": 4.1421,
+      "max": 81.7531
+    },
+    "state_read": {
+      "count": 100,
+      "p50": 8.6737,
+      "p95": 10.1945,
+      "p99": 10.4765,
+      "mean": 9.0944,
+      "min": 5.1787,
+      "max": 22.7444
+    }
+  },
+  "counters": {
+    "gotos": 100
+  },
+  "events": 0,
+  "system": {
+    "samples": 42,
+    "ram_used_mb_max": 1432,
+    "gpu_pct_mean": 0.0,
+    "temp_max_c": 50.093,
+    "power_in_mw_mean": 5691.976190476191
+  }
+}

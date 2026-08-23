@@ -38,6 +38,14 @@ unexercised); reachy-mini-daemon running, robot idle.
 | 5 | First inference of a fresh process, WARM PTX JIT cache | 3.18 s (corroborating run_0005: 3.30 s; n = 1 each, quoted per-run) | baseline-0823; cache at `~/.nv/ComputeCache` persisted across processes | `docs/results/run_0006/`, `run_0005/` |
 | 6 | System under baseline load, 180 s | RAM max 2311/7546 MB · GPU mean 22.0 % · temp max 53.8 °C · power mean 8.32 W (VDD_IN) | baseline-0823; tegrastats 1 Hz, 180 samples; jtop cross-log in artifact | `docs/results/run_0006/` |
 | 7 | Baseline detect stage, independent repeat run (reproducibility check of #3) | p50 28.3 ms · p95 30.3 ms — within 1 % of #3 | baseline-0823 but a separate 90 s session ~10 min later, n = 2179; still empty scene | `docs/results/run_0007/` |
+| 8 | Baseline dispatch stage: person detected → REST goto issued (non-blocking, uuid returned) | p50 4.1 ms · p95 73.4 ms (n = 15 — small; p95 is the max) | baseline-0823 stack; person-present 90 s session, person at ~2–3 m in camera axis, 5 s cooldown | `docs/results/run_0008/` |
+| 9 | Baseline detect stage with a person in frame (content-dependence check of #3) | p50 30.0 ms · p95 31.6 ms — +1.4 ms (~5 %) vs empty scene | baseline-0823 stack; n = 2032 frames, 1088 with a person (moving/waving) | `docs/results/run_0008/` |
+| 10 | Motor command → ack: REST goto round-trip until the daemon returns the move uuid (RealReachyController) | p50 5.5 ms · p95 7.0 ms · p99 7.4 ms (one 81.8 ms outlier) | Jetson MAXN_SUPER, daemon 1.9.0 on localhost; antenna micro-moves ±0.03 rad/0.2 s at 0.4 s spacing; n = 100, single session, robot otherwise idle | `docs/results/run_0009/` |
+| 11 | Full state read → parsed RobotState (`/api/state/full` via RealReachyController) | p50 8.7 ms · p95 10.2 ms · p99 10.5 ms | same session as #10, n = 100 interleaved with the gotos | `docs/results/run_0009/` |
+| 12 | Streaming-path command latency: `set_target` REST call (the 50 Hz control path) | p50 4.2 ms · p95 5.8 ms · p99 6.0 ms · max 8.3 ms | Jetson MAXN_SUPER, daemon 1.9.0 localhost; antenna micro-targets at 50 Hz pace, n = 100, single session (run also re-measured goto-ack p50 5.2 / state-read p50 8.8 — corroborates #10–#11) | `docs/results/run_0010/` |
+| 13 | Bus transport, Unix domain socket: publish→deliver, 1 pub → 1 sub, ~300 B JSON events | p50 0.13 ms · p95 0.19 ms · p99 0.23 ms · max 0.61 ms; burst 22.3 k events/s; 23000/23000 delivered | Jetson MAXN_SUPER, cross-process monotonic stamps, 2900 steady events @ 200 Hz (100 warm-up excluded), single session, quiet system | `docs/results/run_0011/` |
+| 14 | Bus transport, ZeroMQ PUB/SUB (ipc): publish→deliver, same protocol as #13 | p50 0.27 ms · p95 0.32 ms · p99 0.46 ms · max 0.87 ms; burst 19.9 k events/s; 23000/23000 delivered | as #13 | `docs/results/run_0012/` |
+| 15 | Bus transport, prototype SPSC shared-memory ring (50 µs poll): same protocol as #13 | p50 0.17 ms · p95 0.24 ms · p99 0.26 ms · max 0.38 ms; burst 24.1 k events/s; 23000/23000 delivered | as #13; single-consumer prototype, stated in artifact config | `docs/results/run_0013/` |
 
 ## Declared unknowns
 
@@ -47,10 +55,11 @@ Things deliberately NOT measured yet, so silence is never mistaken for a claim:
   `EmbodiedLens_Execution_Blueprint.pdf` (SLO table, 150 ms wave-reflex
   target, ≥25 FPS camera, demo confidences) is a TARGET or ILLUSTRATION,
   never quotable as a result.
-- Dispatch stage latency inside the baseline pipeline: no person entered the
-  frame during run_0006, so the detect→REST-goto path produced zero samples
-  (REST goto latency alone was ~5–7 ms in Day-2 artifacts, not frozen).
-- Person-present detect latency (whether scene content shifts YOLO timing).
+- Dispatch stage latency inside the baseline pipeline — closed by #8
+  (run_0008, person-present) after diagnosing why earlier runs had an empty
+  scene: the camera faces the hallway and a person at the desk is a
+  crushed-black near-field blob under auto-exposure.
+- Person-present detect latency — closed by #9 (+1.4 ms vs empty scene).
 - Camera frames skipped by the naive loop (camera delivers 60 FPS, loop
   consumes ~25; which frames are dropped is not instrumented).
 - Run-to-run variance: rows are single sessions — partially closed for the

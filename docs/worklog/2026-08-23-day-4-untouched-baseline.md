@@ -53,8 +53,26 @@ within 1 %.
   a "12-second run" lasted one frame. Time-budgeted runs must budget for
   cold starts.
 
+## Addendum (same day) — "I waved, nothing happens" → dispatch row closed
+
+Pranav waved after the runs had ended (nothing was listening — the always-on
+reflex is Week 2), but the report exposed a real trap: a live snapshot
+through the baseline camera path showed the camera facing the hallway with a
+person-at-the-desk rendered as a giant underexposed near-field blob (mean
+frame brightness 41.8/255) — auto-exposure meters on the bright background
+and crushes near subjects to black. Nobody standing at the desk was ever
+detectable. Fix for measurement: stand 2–3 m away on the camera axis;
+feedback loop = the antenna nudge itself ("walk until it twitches").
+run_0008: 1088/2033 person-frames, 15 dispatches → rows #8–#9 frozen
+(dispatch p50 4.1 ms; person-present detect +1.4 ms vs empty). Diagnostic
+snapshot kept OUT of the repo (raw capture of a person — contract).
+
+**Carry-forward for Week 2 (Day 9):** detection must be verified at
+realistic distances and lighting, including the near-field/AE failure mode;
+manual exposure control is a candidate lever. Added to plan backlog.
+
 ## Artifacts
 
-- `docs/results/run_0004..0007/` — cold-JIT discovery, 60 s probe, the
-  canonical 180 s baseline, the repeat run.
+- `docs/results/run_0004..0008/` — cold-JIT discovery, 60 s probe, the
+  canonical 180 s baseline, the repeat run, the person-present run.
 - `scripts/day4/baseline.py`, `embodiedlens/tracing/jtopstats.py`.

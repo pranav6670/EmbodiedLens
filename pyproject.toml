@@ -3,7 +3,9 @@ name = "embodiedlens"
 version = "0.0.1"
 description = "Fully local, event-driven embodied-AI runtime on Reachy Mini + Jetson Orin Nano Super"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "pyzmq",  # event bus transport, chosen by measurement (numbers.md #13-#15)
+]
 
 [build-system]
 requires = ["setuptools>=68"]

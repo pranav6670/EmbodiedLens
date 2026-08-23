@@ -1,0 +1,28 @@
+{
+  "duration_s": 16.15,
+  "completed_cleanly": true,
+  "stages": {
+    "publish_deliver": {
+      "count": 2900,
+      "p50": 0.1666,
+      "p95": 0.2354,
+      "p99": 0.2597,
+      "mean": 0.168,
+      "min": 0.0848,
+      "max": 0.3828
+    }
+  },
+  "counters": {
+    "steady_events": 3000,
+    "burst_events": 20000,
+    "received_total": 23000
+  },
+  "events": 1,
+  "system": {
+    "samples": 17,
+    "ram_used_mb_max": 1435,
+    "gpu_pct_mean": 0.0,
+    "temp_max_c": 50.843,
+    "power_in_mw_mean": 5684.64705882353
+  }
+}

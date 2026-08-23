@@ -185,8 +185,10 @@ artifacts. The measured RAM headroom number starts informing model-size
 decisions from here on.
 **GATE PASSED 2026-08-23** — rows #1–#7 frozen; `scripts/jetson.sh` loop,
 §7.6 robot gate (PASS run 3), and harness selftests all artifact-backed.
-Open carry-over: dispatch-stage row (needs a person in frame). First commit
-made at this gate per the weekly cadence rule.
+First commit made at this gate per the weekly cadence rule (33bd9a4).
+Carry-over closed same day: rows #8–#9 (dispatch + person-present detect,
+run_0008) after diagnosing the camera-framing/auto-exposure trap — lands in
+Week 1's commit.
 
 ---
 
@@ -195,7 +197,25 @@ made at this gate per the weekly cadence rule.
 Goal of the week: Jetson fully controls Reachy; events and telemetry exist;
 no AI.
 
-### ⬜ Day 5 — ReachyController wrapper + teleop
+### ✅ Day 5 — ReachyController wrapper + teleop (DONE — gate passed hands-on)
+
+**Result (2026-08-23):** `embodiedlens/reachy/` shipped — `ReachyController`
+ABC (one core `goto()` primitive mirroring the daemon, §9 conveniences
+composed), `RealReachyController` over REST (chosen over the SDK client on
+Day-2 evidence: non-blocking uuids, working stop, no import tax),
+`MockReachyController` for Mac tests. Tests 8 → 17, green both platforms.
+Rows #10–#12 frozen: goto→ack p50 5.5 ms; state read p50 8.7 ms;
+set_target (50 Hz streaming path) p50 4.2 ms. Pranav's hands-on gate run
+moved everything AND caught three defects the benches never touched —
+jerky stacked gotos (→ teleop v2: 50 Hz set_target streamer with
+smoothing; second run: "a bit smoother" — accepted), stop() 500-race on
+finished moves (→ best-effort cancel), partial-pose axis zeroing (→
+nod/shake merge current pose; verified on robot). Second run also exposed
+**real head-body contact at extreme poses** → workspace envelope
+(`envelope.py`, Pollen's documented limits incl. the 65° yaw-delta rule)
+now enforced on every motion command; verified on-robot (115° commanded
+delta settles at 65°). Tests 8 → 27, green both platforms. **§9 gate
+PASSED** (two hands-on runs: arrows moved Reachy, state printed live).
 
 - `ReachyController` interface per §9 (lookAt, setHeadPose, nod, shakeHead,
   setAntennas, setBodyYaw, neutralPose, stop + state APIs), vendor SDK behind
@@ -206,7 +226,20 @@ no AI.
 - **Freeze:** command→SDK-ack latency (first motor-path number).
 - **Effort:** M
 
-### ⬜ Day 6 — Event bus v1 (the transport decision)
+### ✅ Day 6 — Event bus v1 (the transport decision) (DONE)
+
+**Result (2026-08-23):** Rows #13–#15 frozen (run_0011–0013): UDS p50
+0.13 ms, ZMQ ipc p50 0.27 ms, prototype shm-ring p50 0.17 ms — all ≤0.9 ms
+worst case, 23000/23000 delivered each. Latency did not discriminate, so
+**ZeroMQ PUB/SUB won on operational grounds** (N-sub fan-out + automatic
+reconnect). Bus v1 shipped (`embodiedlens/events/`): versioned §6 Event
+schema, per-channel ipc endpoints, type filtering, at-most-once semantics
+stated. **Restart acceptance PASS**: subscriber restart resumes; publisher
+SIGKILL + replacement rebinds with the same subscriber receiving, zero
+reconnect code. Two silent-failure bugs found and fixed by the acceptance
+test: zmq fork-unsafe context (per-PID guard) and stale ipc file on unclean
+death (unlink-on-bind). Tests 27 → 36. pyzmq = first runtime dependency.
+See `docs/worklog/2026-08-23-day-6-event-bus.md`.
 
 - Typed `Event` (§6) as a versioned schema; pub/sub across two OS processes.
 - Bench the candidate transports from spec §8 (Unix domain socket, ZeroMQ,
@@ -220,7 +253,15 @@ no AI.
   transport).
 - **Effort:** M
 
-### ⬜ Day 7 — Telemetry service + terminal dashboard
+### ✅ Day 7 — Telemetry service + terminal dashboard (DONE — §10 gate PASS)
+
+**Result (2026-08-23):** `embodiedlens/telemetry/` (TelemetryEmitter with
+timed op() + error path, trace_id helper; telemetry rides each process's
+own bus channel as TELEMETRY events). Dashboard + two interim probes
+(robot heartbeat + camera FPS, each labeled with its replacement day).
+**§10 gate artifact:** `docs/results/day7_dashboard.txt` — all six fields
+live (60.0 FPS, GPU/RAM/temp/power, events/sec, antenna_blink COMPLETED
+with trace_id, robot pose+mode). Tests 36 → 40. See worklog day 7.
 
 - Every component emits timestamp/component/operation/latency/queue-wait/
   status with a `trace_id` (§10); telemetry is its own subscriber process.
@@ -231,6 +272,12 @@ no AI.
 - **Effort:** S
 
 ---
+
+**Week 1 GATE PASSED 2026-08-23** — Jetson fully controls Reachy through
+the §9 boundary (envelope-guarded, hands-on teleop gate), typed events flow
+across processes on a measured transport with restart resilience, and §10
+telemetry + dashboard are live (gate artifact in docs/results). No AI, as
+specified. Second commit at this gate.
 
 ## Week 2 — Real-time perception + reflex (blueprint §45 wk2)
 
@@ -590,3 +637,17 @@ stable (§46).
 - (2026-08-23, Day 2) GStreamer webrtc rust plugin build on the Jetson —
   required for the daemon's media server (SDK camera/audio path) and for
   Week 6 WebRTC; build it in the Week 6 overlay/WebRTC tasks (Days 27–29).
+- (2026-08-23, Day 4 addendum) Camera auto-exposure crushes near-field
+  subjects to black against the bright background, and neutral head pose
+  faces the hallway — Day 9 (detector) must verify detection across
+  realistic distances/lighting and evaluate manual exposure control.
+- (2026-08-23, Day 5 addendum 2) Day 13 (arbitration/safety): inherit and
+  own `embodiedlens/reachy/envelope.py` (documented limits incl. the 65°
+  head-body yaw delta; added after real head-body contact); evaluate
+  enabling the daemon's `check_collision` option as defense-in-depth.
+- (2026-08-23, Day 5 addendum 2) Day 15 (ExpressionEngine): Pollen's
+  emotion apps play 81 curated recorded trajectories
+  (`reachy-mini-emotions-library`, 50 Hz JSON + audio) via the daemon's
+  recorded-move endpoints — evaluate building expressions on that pattern
+  (curated/validated trajectories) instead of naive parametric pose
+  composition, per Pranav's pointer.

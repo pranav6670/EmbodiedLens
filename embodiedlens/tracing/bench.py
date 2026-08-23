@@ -107,6 +107,12 @@ class Bench:
         finally:
             self._lat.append((time.time(), name, (time.perf_counter() - t0) * 1e3))
 
+    def record(self, name: str, ms: float) -> None:
+        """Ingest an externally measured duration as a stage sample — e.g.
+        cross-process publish→deliver deltas computed from monotonic stamps
+        (one system-wide clock per spec §6)."""
+        self._lat.append((time.time(), name, float(ms)))
+
     def count(self, name: str, n: int = 1) -> None:
         self._counters[name] = self._counters.get(name, 0) + n
 

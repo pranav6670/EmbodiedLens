@@ -1,0 +1,112 @@
+EmbodiedLens dashboard — 14:28:03
+camera FPS : —
+system     : GPU —% | RAM —/— MB | temp — C | power — mW
+events/sec : 0.0 (5 s window)
+last action: -
+reachy     : yaw — pitch — body — | mode —
+components : —
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:04
+camera FPS : 60.0
+system     : GPU 0% | RAM 1447/7546 MB | temp 50.625 C | power 6329 mW
+events/sec : 1.0 (5 s window)
+last action: -
+reachy     : yaw 0.072 pitch 0.02 body -0.008 | mode enabled
+components : camera(0.5s) robot(0.3s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:05
+camera FPS : 60.1
+system     : GPU 0% | RAM 1447/7546 MB | temp 50.468 C | power 6289 mW
+events/sec : 2.0 (5 s window)
+last action: -
+reachy     : yaw 0.071 pitch 0.02 body -0.008 | mode enabled
+components : camera(0.5s) robot(0.3s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:06
+camera FPS : 60.0
+system     : GPU 0% | RAM 1447/7546 MB | temp 50.656 C | power 6289 mW
+events/sec : 3.0 (5 s window)
+last action: -
+reachy     : yaw 0.072 pitch 0.02 body -0.008 | mode enabled
+components : camera(0.5s) robot(0.3s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:07
+camera FPS : 60.0
+system     : GPU 0% | RAM 1447/7546 MB | temp 50.468 C | power 6289 mW
+events/sec : 4.0 (5 s window)
+last action: -
+reachy     : yaw 0.071 pitch 0.021 body -0.008 | mode enabled
+components : camera(0.5s) robot(0.3s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:08
+camera FPS : 60.0
+system     : GPU 0% | RAM 1447/7546 MB | temp 50.562 C | power 6289 mW
+events/sec : 5.0 (5 s window)
+last action: -
+reachy     : yaw 0.071 pitch 0.02 body -0.009 | mode enabled
+components : camera(0.5s) robot(0.3s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:09
+camera FPS : 60.1
+system     : GPU 0% | RAM 1447/7546 MB | temp 50.593 C | power 6289 mW
+events/sec : 5.0 (5 s window)
+last action: -
+reachy     : yaw 0.071 pitch 0.02 body -0.009 | mode enabled
+components : camera(0.6s) robot(0.3s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:10
+camera FPS : 60.0
+system     : GPU 0% | RAM 1447/7546 MB | temp 50.812 C | power 6289 mW
+events/sec : 5.2 (5 s window)
+last action: antenna_blink STARTED trace 1ac484cc (0s ago)
+reachy     : yaw 0.071 pitch 0.02 body -0.008 | mode enabled
+components : camera(0.6s) robot(0.3s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:11
+camera FPS : 60.0
+system     : GPU 0% | RAM 1446/7546 MB | temp 50.906 C | power 6289 mW
+events/sec : 5.2 (5 s window)
+last action: antenna_blink COMPLETED trace 1ac484cc (1s ago)
+reachy     : yaw 0.075 pitch 0.022 body -0.008 | mode enabled
+components : camera(0.6s) robot(0.1s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:12
+camera FPS : 60.0
+system     : GPU 0% | RAM 1445/7546 MB | temp 50.718 C | power 6249 mW
+events/sec : 5.2 (5 s window)
+last action: antenna_blink COMPLETED trace 1ac484cc (2s ago)
+reachy     : yaw 0.074 pitch 0.022 body -0.009 | mode enabled
+components : camera(0.6s) robot(0.1s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:13
+camera FPS : 60.0
+system     : GPU 0% | RAM 1444/7546 MB | temp 50.656 C | power 6249 mW
+events/sec : 5.2 (5 s window)
+last action: antenna_blink COMPLETED trace 1ac484cc (3s ago)
+reachy     : yaw 0.075 pitch 0.022 body -0.008 | mode enabled
+components : camera(0.6s) robot(0.1s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:14
+camera FPS : 60.1
+system     : GPU 0% | RAM 1444/7546 MB | temp 50.625 C | power 6249 mW
+events/sec : 5.2 (5 s window)
+last action: antenna_blink COMPLETED trace 1ac484cc (4s ago)
+reachy     : yaw 0.075 pitch 0.022 body -0.009 | mode enabled
+components : camera(0.6s) robot(0.1s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:15
+camera FPS : 60.0
+system     : GPU 0% | RAM 1444/7546 MB | temp 50.687 C | power 6249 mW
+events/sec : 5.0 (5 s window)
+last action: antenna_blink COMPLETED trace 1ac484cc (5s ago)
+reachy     : yaw 0.075 pitch 0.022 body -0.008 | mode enabled
+components : camera(0.6s) robot(0.1s)
+----------------------------------------------------------------
+EmbodiedLens dashboard — 14:28:16
+camera FPS : 60.0
+system     : GPU 0% | RAM 1443/7546 MB | temp 50.843 C | power 6249 mW
+events/sec : 5.0 (5 s window)
+last action: antenna_blink COMPLETED trace 1ac484cc (6s ago)
+reachy     : yaw 0.074 pitch 0.022 body -0.008 | mode enabled
+components : camera(0.6s) robot(0.1s)
+----------------------------------------------------------------

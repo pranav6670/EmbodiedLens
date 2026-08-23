@@ -47,11 +47,21 @@ supersede it as requirements get pinned down.
 - **Done** is judged on the final artifact — behavior on the real robot, the
   rendered screen, the opened file — never on exit code 0, a source diff, or a
   log line that says it worked.
-- **Hard invariants:** none earned yet. This section stays a stub until the
-  architecture earns its first one. (Candidates the blueprint nominates — the
-  real-time plane never waits on the VLM; models never output joint angles;
-  nothing bypasses safety arbitration; identity persists only with explicit
-  consent — graduate here only once the code they constrain exists.)
+- **Hard invariants:**
+  1. **All motion goes through the envelope** (earned 2026-08-23 by real
+     head-body contact during teleop): new code commands motion ONLY via
+     `ReachyController`; `RealReachyController` clamps every command into
+     the documented workspace envelope (`embodiedlens/reachy/envelope.py` —
+     head pitch/roll ±40°, body yaw ±160°, max 65° head-body yaw delta).
+     Bypassing it straight to the daemon's REST API is a bug even if
+     nothing visibly breaks. (Pre-envelope scripts `scripts/day2/`,
+     `scripts/day4/` are frozen reproduction paths for numbers.md rows —
+     historical artifacts, not precedent.)
+
+  Remaining blueprint candidates (the real-time plane never waits on the
+  VLM; models never output joint angles; nothing bypasses safety
+  arbitration; identity persists only with explicit consent) graduate here
+  only once the code they constrain exists.
 - **Never commit/publish:** secrets or keys; raw camera/audio captures of
   people; face embeddings or any PersonMemory contents; home network details
   (hostnames/IPs beyond a placeholder). Enforced by `.gitignore` plus reading

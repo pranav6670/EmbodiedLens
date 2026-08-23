@@ -119,6 +119,73 @@ without decomposition.
 hoped for — two runs launched with instructions the person wasn't there to
 read. Coordinate first, run second.
 
+### Day 5 (2026-08-23) — ReachyController + teleop
+
+**Got right:** The controller's REST-vs-SDK decision cites Day-2
+measurements rather than taste, and the injectable transport made the
+bookkeeping (stop-all, state parsing, null-doa) testable off-target — the
+null-doa case was found live and immediately became a regression test.
+
+**Thin:** The §9 keyboard gate has not been exercised by a human yet — nod,
+shake, neutral, and the ack bench ran on-robot, but nobody has held the
+arrow keys. The 81.8 ms goto-ack outlier (1/100) is unexplained. Concurrent
+gotos on the same resource (teleop keys faster than 0.25 s moves) rely on
+unverified daemon queueing behavior.
+— Update, same day: the gate run happened and answered all of this the hard
+way: concurrent gotos ARE jerky, stop() raced a finished move into a 500,
+and partial poses zero omitted axes. All three fixed and regression-tested
+(worklog day-5 addendum); goto-ack outlier reproduced at similar magnitude
+(80.3 ms, again 1/100) — still unexplained, now twice-observed.
+
+**Would redo:** Exercise interactive artifacts by hand BEFORE declaring the
+build done — the bench runs were green three times while three user-facing
+defects sat in the same code path. (Same lesson shape as Day 4's
+human-in-frame gap: automation validates what it measures, not what a
+person touches.)
+
+— Second run: PHYSICAL head-body contact at extreme poses. The vendor's
+safety docs (workspace limits, the 65° yaw-delta rule, safe-torque skill)
+existed the whole time and were skipped during Day-2 bring-up as
+seeming-optional. Reading the vendor's safety documentation is bring-up
+work, full stop. Envelope now enforced in the controller (verified on
+robot: commanded 115° delta settles at 65°); the daemon's
+`check_collision=False` default and our REST bypass of SDK clamping are
+recorded facts, not assumptions anymore.
+
+### Day 6 (2026-08-23) — event bus + transport decision
+
+**Got right:** The transport decision is written the way decisions should
+be: the measurement showed latency was a non-factor, and the record says so
+instead of pretending the winner won on speed. The restart acceptance test
+caught two silent-failure bugs (fork-unsafe zmq context, stale ipc file)
+that unit tests structurally could not see.
+
+**Thin:** The shootout is single-session, quiet-system, 1-pub→1-sub only —
+no contention from the perception stack, no N-subscriber fan-out
+measurement. The shm-ring number is a prototype's number. Bus behavior
+under GPU/CPU load lands implicitly in Week 2 when perception publishes for
+real.
+
+**Would redo:** The first phase-C diagnosis (stale file) was a plausible
+guess that happened to be a real-but-secondary bug — the actual cause
+(fork-unsafe context) surfaced only because the fix was re-verified instead
+of assumed. Verify the fix fixed THE failure, not A failure.
+
+### Day 7 (2026-08-23) — telemetry + dashboard
+
+**Got right:** The gate was verified on the final artifact (the captured
+dashboard text, pulled and read) rather than on the processes having
+started. Interim probes are labeled interim in their own docstrings with
+their replacement day, so they can't silently become load-bearing.
+
+**Thin:** events/sec on the dashboard currently counts only what the
+dashboard itself subscribes to (two channels); queue_ms is plumbed but no
+component measures a real queue yet — it's null everywhere until Day 8's
+capture pipeline has one. Dashboard render cost on the Jetson is unmeasured
+(it polls state at 10 Hz + renders at 1 Hz; assumed negligible).
+
+**Would redo:** Nothing yet.
+
 ## Standing critique of the evidence
 
 <!-- Append-only. Entries stay until closed by an artifact, then get a
