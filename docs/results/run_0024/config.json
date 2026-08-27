@@ -1,0 +1,22 @@
+{
+  "created_at_unix": 1787698248.167,
+  "target": "jetson-orin-nano-super-8gb (see CLAUDE.md; hostname withheld)",
+  "l4t": "# R39 (release), REVISION: 2.1, GCID: 46758480, BOARD: generic, EABI: aarch64, DATE: Fri Aug  7 05:54:22 AM UTC 2026",
+  "python": "3.12.3",
+  "power_mode": "MAXN_SUPER",
+  "temp_start_c": 51.468,
+  "tegrastats_available": true,
+  "tegrastats_interval_ms": 1000,
+  "jtop_available": true,
+  "jtop_error": null,
+  "git": {
+    "git_commit": "2bebdc2de7c75b99c9a991f2d1488ae549111418",
+    "git_dirty": true,
+    "synced_at_unix": 1787698004
+  },
+  "workload": {
+    "workload": "reflex-engine",
+    "mappings": "wave->wave_back, track->orient, gone->neutral",
+    "seconds": 180.0
+  }
+}

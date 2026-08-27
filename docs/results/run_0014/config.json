@@ -1,0 +1,23 @@
+{
+  "created_at_unix": 1787520786.645,
+  "target": "jetson-orin-nano-super-8gb (see CLAUDE.md; hostname withheld)",
+  "l4t": "# R39 (release), REVISION: 2.1, GCID: 46758480, BOARD: generic, EABI: aarch64, DATE: Fri Aug  7 05:54:22 AM UTC 2026",
+  "python": "3.12.3",
+  "power_mode": "MAXN_SUPER",
+  "temp_start_c": 50.281,
+  "tegrastats_available": true,
+  "tegrastats_interval_ms": 1000,
+  "jtop_available": true,
+  "jtop_error": null,
+  "git": {
+    "git_commit": "2bebdc2de7c75b99c9a991f2d1488ae549111418",
+    "git_dirty": true,
+    "synced_at_unix": 1787520780
+  },
+  "workload": {
+    "workload": "day8-capture",
+    "camera": "1920x1080 MJPG @60 requested, V4L2",
+    "seconds": 25.0,
+    "note": "sensor-to-read latency unmeasured (no hardware timestamps); ages start at cap.read() return"
+  }
+}

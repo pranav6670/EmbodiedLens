@@ -1,0 +1,14 @@
+{
+  "duration_s": 10.12,
+  "completed_cleanly": true,
+  "stages": {},
+  "counters": {},
+  "events": 20,
+  "system": {
+    "samples": 11,
+    "ram_used_mb_max": 1320,
+    "gpu_pct_mean": 0.0,
+    "temp_max_c": 51.812,
+    "power_in_mw_mean": 5642.181818181818
+  }
+}

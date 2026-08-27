@@ -25,7 +25,11 @@ case "${1:-}" in
     rsync -az --delete \
       --exclude .git --exclude .DS_Store \
       --exclude docs/results --exclude results-out \
+      --exclude "*.pt" \
       ./ "$HOST:$REMOTE_DIR/"
+    # *.pt: model weights downloaded Jetson-side live inside the synced tree;
+    # without the exclude, every push deleted them (re-download each run —
+    # found Day 9 when snaps re-fetched yolo11n.pt)
     ;;
   run)
     shift
@@ -34,8 +38,13 @@ case "${1:-}" in
   pull-results)
     rsync -az "$HOST:$REMOTE_DIR/results-out/" docs/results/
     ;;
+  pull-frames)
+    # debug frames contain PEOPLE: they land only in git-ignored captures/
+    mkdir -p captures/debug
+    rsync -az "$HOST:~/el_debug_frames/" captures/debug/
+    ;;
   *)
-    echo "usage: $0 push | run <cmd...> | pull-results" >&2
+    echo "usage: $0 push | run <cmd...> | pull-results | pull-frames" >&2
     exit 2
     ;;
 esac

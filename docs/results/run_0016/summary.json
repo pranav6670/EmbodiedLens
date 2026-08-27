@@ -1,0 +1,54 @@
+{
+  "duration_s": 122.91,
+  "completed_cleanly": true,
+  "stages": {
+    "detect": {
+      "count": 3278,
+      "p50": 31.1791,
+      "p95": 31.8926,
+      "p99": 32.9513,
+      "mean": 31.2621,
+      "min": 28.7689,
+      "max": 36.7129
+    },
+    "detect_first": {
+      "count": 1,
+      "p50": 3309.3625,
+      "p95": 3309.3625,
+      "p99": 3309.3625,
+      "mean": 3309.3625,
+      "min": 3309.3625,
+      "max": 3309.3625
+    },
+    "frame_age_at_detect": {
+      "count": 3279,
+      "p50": 11.833,
+      "p95": 19.7766,
+      "p99": 22.6651,
+      "mean": 11.991,
+      "min": 2.719,
+      "max": 24.9305
+    },
+    "tracker": {
+      "count": 3279,
+      "p50": 0.049,
+      "p95": 0.0718,
+      "p99": 0.0852,
+      "mean": 0.0515,
+      "min": 0.0258,
+      "max": 0.12
+    }
+  },
+  "counters": {
+    "frames_processed": 3279,
+    "frames_skipped": 3922
+  },
+  "events": 0,
+  "system": {
+    "samples": 123,
+    "ram_used_mb_max": 2381,
+    "gpu_pct_mean": 25.252032520325205,
+    "temp_max_c": 55.218,
+    "power_in_mw_mean": 9348.796747967479
+  }
+}

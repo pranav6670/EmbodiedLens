@@ -1,0 +1,63 @@
+{
+  "duration_s": 78.91,
+  "completed_cleanly": true,
+  "stages": {
+    "detect": {
+      "count": 1286,
+      "p50": 35.4227,
+      "p95": 36.5559,
+      "p99": 38.0002,
+      "mean": 35.6187,
+      "min": 34.9669,
+      "max": 41.8985
+    },
+    "detect_first": {
+      "count": 1,
+      "p50": 1177.386,
+      "p95": 1177.386,
+      "p99": 1177.386,
+      "mean": 1177.386,
+      "min": 1177.386,
+      "max": 1177.386
+    },
+    "frame_age_at_detect": {
+      "count": 1287,
+      "p50": 12.2137,
+      "p95": 18.6197,
+      "p99": 22.2782,
+      "mean": 12.2391,
+      "min": 2.7072,
+      "max": 27.3292
+    },
+    "gesture": {
+      "count": 1287,
+      "p50": 0.1879,
+      "p95": 0.2131,
+      "p99": 0.2407,
+      "mean": 0.1902,
+      "min": 0.1604,
+      "max": 0.4766
+    },
+    "tracker": {
+      "count": 1287,
+      "p50": 0.0289,
+      "p95": 0.0315,
+      "p99": 0.0411,
+      "mean": 0.0292,
+      "min": 0.0245,
+      "max": 0.0798
+    }
+  },
+  "counters": {
+    "frames_processed": 1287,
+    "frames_skipped": 1772
+  },
+  "events": 0,
+  "system": {
+    "samples": 110,
+    "ram_used_mb_max": 2061,
+    "gpu_pct_mean": 12.481818181818182,
+    "temp_max_c": 49.843,
+    "power_in_mw_mean": 7674.363636363636
+  }
+}

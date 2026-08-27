@@ -1,0 +1,67 @@
+{
+  "protocol": "P2 (docs/12_benchmark_methodology.md)",
+  "session_s": 180.0,
+  "wave_events": [
+    {
+      "t": 1787524965.48,
+      "track": 1,
+      "side": "right",
+      "conf": 0.975
+    },
+    {
+      "t": 1787524968.6,
+      "track": 1,
+      "side": "left",
+      "conf": 0.927
+    },
+    {
+      "t": 1787524970.62,
+      "track": 1,
+      "side": "right",
+      "conf": 0.938
+    },
+    {
+      "t": 1787524972.64,
+      "track": 1,
+      "side": "right",
+      "conf": 0.951
+    },
+    {
+      "t": 1787524974.65,
+      "track": 1,
+      "side": "left",
+      "conf": 0.91
+    },
+    {
+      "t": 1787524976.68,
+      "track": 1,
+      "side": "left",
+      "conf": 0.922
+    },
+    {
+      "t": 1787524978.98,
+      "track": 1,
+      "side": "right",
+      "conf": 0.948
+    },
+    {
+      "t": 1787524983.03,
+      "track": 1,
+      "side": "right",
+      "conf": 0.928
+    },
+    {
+      "t": 1787524987.75,
+      "track": 1,
+      "side": "right",
+      "conf": 0.917
+    },
+    {
+      "t": 1787524989.78,
+      "track": 1,
+      "side": "left",
+      "conf": 0.788
+    }
+  ],
+  "event_count": 10
+}

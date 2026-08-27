@@ -109,6 +109,22 @@ class TestBenchEndToEnd(unittest.TestCase):
             self.assertGreaterEqual(summary["stages"]["sleep_2ms"]["p50"], 2.0)
             self.assertEqual(summary["counters"]["iterations"], 5)
 
+    def test_rows_survive_a_hard_kill(self):
+        # Day 11: three runs died to hard interrupts and lost everything —
+        # rows must be ON DISK mid-run, not only at clean exit.
+        with tempfile.TemporaryDirectory() as root:
+            b = Bench(config={"workload": "kill-test"}, run_root=root)
+            b.__enter__()
+            b.record("stage_a", 12.5)
+            b.event("MARKER", {"i": 1})
+            b._f_lat.flush()  # simulate periodic flush having happened
+            # simulate a hard kill: never call __exit__; read what's on disk
+            with open(os.path.join(b.run_dir, "latency.csv")) as f:
+                self.assertIn("stage_a,12.5", f.read())
+            with open(os.path.join(b.run_dir, "events.jsonl")) as f:
+                self.assertIn("MARKER", f.read())
+            b.__exit__(None, None, None)  # cleanup for the test only
+
 
 if __name__ == "__main__":
     unittest.main()

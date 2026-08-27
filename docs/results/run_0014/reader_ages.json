@@ -1,0 +1,18 @@
+{
+  "cross_process": true,
+  "samples": 94,
+  "seq_stuck_samples": 0,
+  "age_ms": {
+    "count": 94,
+    "p50": 13.08,
+    "p95": 21.18,
+    "p99": 23.79,
+    "mean": 12.88,
+    "min": 4.78,
+    "max": 23.79
+  },
+  "frame_dims_seen": [
+    1920,
+    1080
+  ]
+}

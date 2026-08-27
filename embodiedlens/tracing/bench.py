@@ -75,6 +75,13 @@ class Bench:
 
     def __enter__(self) -> "Bench":
         self.run_dir = next_run_dir(self.run_root)
+        # Stream rows to disk as they happen (Day 11: three runs died to
+        # hard kills and lost their in-memory buffers). Summary still
+        # finalizes at exit; a killed run keeps latency.csv + events.jsonl.
+        self._f_lat = open(os.path.join(self.run_dir, "latency.csv"), "w")
+        self._f_lat.write("t_unix,stage,ms\n")
+        self._f_evt = open(os.path.join(self.run_dir, "events.jsonl"), "w")
+        self._lat_since_flush = 0
         self.sampler.start()
         self.jtop.start()
         # temp at start: wait briefly for the first sample (R38 config field)
@@ -99,32 +106,45 @@ class Bench:
         self._t0 = time.perf_counter()
         return self
 
+    def _append_lat(self, t: float, name: str, ms: float) -> None:
+        self._lat.append((t, name, ms))
+        self._f_lat.write(f"{t:.4f},{name},{ms:.4f}\n")
+        self._lat_since_flush += 1
+        if self._lat_since_flush >= 100:
+            self._f_lat.flush()
+            self._lat_since_flush = 0
+
     @contextmanager
     def stage(self, name: str):
         t0 = time.perf_counter()
         try:
             yield
         finally:
-            self._lat.append((time.time(), name, (time.perf_counter() - t0) * 1e3))
+            self._append_lat(time.time(), name, (time.perf_counter() - t0) * 1e3)
 
     def record(self, name: str, ms: float) -> None:
         """Ingest an externally measured duration as a stage sample — e.g.
         cross-process publish→deliver deltas computed from monotonic stamps
         (one system-wide clock per spec §6)."""
-        self._lat.append((time.time(), name, float(ms)))
+        self._append_lat(time.time(), name, float(ms))
 
     def count(self, name: str, n: int = 1) -> None:
         self._counters[name] = self._counters.get(name, 0) + n
 
     def event(self, type_: str, payload: dict | None = None) -> None:
-        self._events.append({"t_unix": round(time.time(), 4), "type": type_,
-                             "payload": payload or {}})
+        row = {"t_unix": round(time.time(), 4), "type": type_,
+               "payload": payload or {}}
+        self._events.append(row)
+        self._f_evt.write(json.dumps(row) + "\n")
+        self._f_evt.flush()  # events are rare and precious
 
     def __exit__(self, exc_type, exc, tb) -> None:
         duration = time.perf_counter() - self._t0
         self.sampler.stop()
         self.jtop.stop()
         assert self.run_dir is not None
+        self._f_lat.close()
+        self._f_evt.close()
         write_csv(os.path.join(self.run_dir, "jtop.csv"),
                   ["t_unix", "gpu_pct", "emc_pct", "ram_frac", "power_tot_mw",
                    "temp_tj_c", "fan_pct", "stats_json"],
@@ -132,9 +152,7 @@ class Bench:
                     s.get("Power TOT"), s.get("Temp tj"), s.get("Fan pwmfan0"),
                     json.dumps(s))
                    for t, s in self.jtop.rows])
-        write_csv(os.path.join(self.run_dir, "latency.csv"),
-                  ["t_unix", "stage", "ms"],
-                  [(round(t, 4), s, round(ms, 4)) for t, s, ms in self._lat])
+        # latency.csv and events.jsonl were streamed during the run
         write_csv(os.path.join(self.run_dir, "system.csv"),
                   ["t_unix", "ram_used_mb", "ram_total_mb", "cpu_pct_mean",
                    "gpu_pct", "temp_max_c", "power_in_mw", "temps_json", "power_json"],
@@ -143,8 +161,6 @@ class Bench:
                     d.get("power_in_mw"), json.dumps(d.get("temps", {})),
                     json.dumps(d.get("power_mw", {})))
                    for t, d in self.sampler.rows])
-        write_jsonl(os.path.join(self.run_dir, "events.jsonl"), self._events)
-
         by_stage: dict[str, list[float]] = {}
         for _, name, ms in self._lat:
             by_stage.setdefault(name, []).append(ms)

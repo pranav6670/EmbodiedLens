@@ -75,6 +75,10 @@ class FakeTransport:
             return {}
         if path == "/api/move/running":
             return self.running
+        if path in ("/api/move/play/wake_up", "/api/move/play/goto_sleep"):
+            return {"uuid": "play-uuid"}
+        if path.startswith("/api/motors/set_mode/"):
+            return {"status": "ok"}
         if path == "/api/move/stop":
             if payload["uuid"] in self.fail_stop_uuids:
                 raise urllib.error.HTTPError(path, 500, "Internal Server Error",
@@ -129,6 +133,31 @@ class TestRealControllerBookkeeping(unittest.TestCase):
         self.assertEqual(body["target_body_yaw"], 0.05)
         self.assertEqual(body["target_head_pose"]["yaw"], 0.1)
         self.assertNotIn("duration", body)
+
+    def test_plays_post_to_daemon_play_routes(self):
+        self.assertEqual(self.c.wake_up(), "play-uuid")
+        self.assertEqual(self.c.goto_sleep(), "play-uuid")
+        paths = [r[0] for r in self.t.requests]
+        self.assertIn("/api/move/play/wake_up", paths)
+        self.assertIn("/api/move/play/goto_sleep", paths)
+
+    def test_plays_invalidate_envelope_yaw_cache(self):
+        # a play moves the head outside our bookkeeping: the next enveloped
+        # command must re-read state instead of trusting stale fallbacks
+        self.c.goto(head_pose={"yaw": 0.5})  # lazy-inits the cache
+        reads_before = sum(1 for r in self.t.requests
+                           if r[0] == "/api/state/full")
+        self.c.goto_sleep()
+        self.c.goto(head_pose={"yaw": 0.1})
+        reads_after = sum(1 for r in self.t.requests
+                          if r[0] == "/api/state/full")
+        self.assertEqual(reads_after, reads_before + 1)
+
+    def test_set_motor_mode_posts_and_rejects_unknown(self):
+        self.c.set_motor_mode("enabled")
+        self.assertIn(("/api/motors/set_mode/enabled", {}), self.t.requests)
+        with self.assertRaises(ValueError):
+            self.c.set_motor_mode("full_power")  # not a daemon mode
 
     def test_get_state_parses_daemon_shape(self):
         s = self.c.get_state()

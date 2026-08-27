@@ -86,6 +86,24 @@ class RealReachyController(ReachyController):
             body["target_body_yaw"] = float(body_yaw)
         self._t("/api/move/set_target", body)
 
+    def wake_up(self) -> str:
+        uuid = self._t("/api/move/play/wake_up", {})["uuid"]
+        # the play moves the head outside our bookkeeping — force a fresh
+        # state read before the next envelope evaluation
+        self._last_head_yaw = self._last_body_yaw = None
+        return uuid
+
+    def goto_sleep(self) -> str:
+        uuid = self._t("/api/move/play/goto_sleep", {})["uuid"]
+        self._last_head_yaw = self._last_body_yaw = None
+        return uuid
+
+    def set_motor_mode(self, mode: str) -> None:
+        if mode not in ("enabled", "disabled", "gravity_compensation"):
+            raise ValueError(f"unknown motor mode {mode!r}")
+        self._t(f"/api/motors/set_mode/{mode}", {})
+        self._last_head_yaw = self._last_body_yaw = None
+
     def stop(self) -> int:
         running = self._t("/api/move/running") or []
         cancelled = 0

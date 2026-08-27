@@ -281,3 +281,111 @@ below was read off the running system, worklog days 1–2 hold the raw outputs.
 - **Serial/permissions:** robot serial is `/dev/ttyACM0` (CH34x, 1a86:55d3);
   udev rules `99-reachy-mini.rules` (per official docs) + `dialout`
   membership installed on the Jetson.
+
+---
+
+## Addendum B (2026-08-23, approved by Pranav) — wave-reflex SLO split
+
+Found by building the wave detector (Day 10): a wave IS a temporal pattern —
+any oscillation-based recognizer needs ~one wave period (0.5–1 s) after wave
+ONSET before it can fire, so §4.2's "wave onset → antenna motion onset
+p95 ≤ 150 ms" is unreachable as written. That row's definition is
+**superseded** (the row itself stays, per the never-delete rule) by this
+split:
+
+- **Wave recognition lag** — wave onset (truth instrument: iPhone 240 fps,
+  first frame of deliberate lateral hand motion) → `WAVE_DETECTED` event
+  (proxy timestamp). Algorithm-defined (~1 wave period by construction);
+  CHARACTERIZED and frozen, with a sanity bound of p95 ≤ 2.0 s.
+- **Wave reflex latency** — `WAVE_DETECTED` event → antenna motion onset
+  (truth: external video; proxy: event → motor dispatch). This is where the
+  original budget applies: **requirement p95 ≤ 150 ms, stretch ≤ 100 ms.**
+- **End-to-end** (wave onset → antenna motion) is still measured by the
+  external instrument and reported as the sum; it carries no SLO of its own.
+
+Instruments and the two-instrument discipline of pinned decision #3 apply
+unchanged to both halves.
+
+## Addendum C (2026-08-26, approved by Pranav) — vision↔motor
+correlation instrument
+
+> **RESTRUCTURED same day** (Pranav: "approve the amendment, restructure
+> addendum c") into the per-decision convention adopted from ../ondevice:
+> the authoritative version — expanded with pinned-decision rationale and
+> the design-time adversarial checklist — is
+> `docs/specs/2026-08-26-correlation-instrument-design.md`, paired with
+> `docs/plans/2026-08-26-correlation-instrument.md`. This addendum is
+> frozen as written below and no longer updated.
+
+Origin: Pranav, 2026-08-26 — "we should be able to find enter time,
+movement time, exit time, etc. For movement or motion, use optical flow or
+any kind of tracking of bboxes of a person, we need maximum correlation."
+Spec'd in full per his direction; planned in two phases (plan Day 12a +
+backlog phase 2).
+
+**Purpose.** A continuous, annotation-free internal instrument for the
+vision→motor chain: correlate the perception timeline against the measured
+motor timeline, calibrated ONCE per configuration against the external
+truth instrument (iPhone 240 fps, Addendum B). After calibration the
+internal number is quotable as truth ± frozen offset. It never replaces
+the external instrument (self-grading blind spots: photon→read latency is
+a declared unknown; daemon-reported angles lag physical motion by up to a
+control quantum) — it extends one truth session across all future runs.
+
+**Components.**
+
+1. **Frame-time provenance:** every perception event (`PERSON_TRACK_UPDATED`,
+   `WAVE_DETECTED`, `PERSON_ENTERED`, `PERSON_EXITED`) carries `t_frame` —
+   the CAPTURE monotonic timestamp of the frame that produced it (from
+   FrameStore), alongside the existing publish-time stamp. One host, one
+   monotonic clock (§6).
+2. **StatePoller:** dedicated thread sampling `get_state()` at a target
+   50 Hz, streaming `(t_unix, t_mono, head yaw/pitch, body_yaw, antennas
+   L/R)` to `state_fast.csv` in the run dir (crash-proof appends). The
+   actual rate is GATED BY MEASUREMENT before use: sustained cost, achieved
+   Hz, and disturbance (set_target p95 with/without poller — same FastAPI
+   server serves both).
+3. **Episode extraction (offline, from run artifacts alone):**
+   - *enter(t)* = `t_frame` of the frame where a track is CONFIRMED (the
+     stimulus the robot actually responds to); first raw detection is
+     recorded alongside as `enter_raw`.
+   - *exit(t)* = `t_frame` of the last-seen frame (coast expiry publishes it).
+   - *movement episodes* = onset/offset where the target-x velocity crosses
+     a threshold with hysteresis. The vision signal IS the reflex engine's
+     own gaze target (nose-x, upper-bbox fallback — same definition as
+     `engine._orient`), so correlation against the motor response is
+     maximal by construction. Thresholds are declared calibration
+     candidates, frozen only from real session data — never invented.
+4. **Correlation:** resample the target-x series and the measured head
+   world-yaw series onto a common clock; the lag at the cross-correlation
+   peak (on detrended/derivative signals) IS the end-to-end tracking
+   latency; the peak coefficient is reported as signal quality. Discrete
+   deltas per episode: enter → first orient motion; `WAVE_DETECTED`
+   (t_frame AND publish time) → first antenna deviation.
+5. **Truth alignment (Day 12):** session starts with a commanded antenna
+   double-flick — visible in the iPhone frame AND present in
+   `state_fast.csv` — aligning the phone timeline to the host monotonic
+   clock without clock games. Per-wave offset (truth − internal) becomes
+   the frozen calibration row.
+
+**Non-goals (declared, with reopen conditions).** Optical flow: the
+tracker/keypoint signal already exists at detector rate; flow is added
+only if a frozen row shows the correlation peak is weak (coefficient
+below the acceptance bar) on real sessions. Automated iPhone-video
+analysis: manual frame scrubbing at n = 20–30 (annotation cost recorded,
+per Day 12's acceptance).
+
+**Acceptance.**
+- Synthetic: the correlator recovers a known injected lag to within one
+  resample interval (unit test, no robot).
+- Live: from run artifacts alone, the instrument reports lag + peak
+  coefficient + an episode table (enter/movement/exit with timestamps);
+  the peak is unimodal.
+- Day 12: an internal per-wave delta exists for every phone-annotated
+  wave; the offset row freezes with n and conditions.
+
+**Phases (plan):** Phase 1 = components 1 + 2 + 5 and the discrete wave
+delta — the smallest set that makes the truth session calibrable (plan
+Day 12a, before the slo-mo session). Phase 2 = components 3 + 4, the
+continuous instrument, run in every session thereafter — its numbers are
+quotable only after Day 12's calibration validates it.

@@ -1,0 +1,980 @@
+{"t_unix": 1787722730.1209, "type": "STATE", "payload": {"yaw": 0.1333, "pitch": -0.0005, "body": 0.0552}}
+{"t_unix": 1787722730.1276, "type": "ORIENT", "payload": {"yaw": 0.05, "pitch": -0.05, "body": 0.0, "err_x": 0.3505}}
+{"t_unix": 1787722730.1319, "type": "ORIENT", "payload": {"yaw": 0.1, "pitch": -0.1, "body": 0.02, "err_x": 0.3528}}
+{"t_unix": 1787722730.1756, "type": "ORIENT", "payload": {"yaw": 0.15, "pitch": -0.15, "body": 0.04, "err_x": 0.352}}
+{"t_unix": 1787722730.2138, "type": "ORIENT", "payload": {"yaw": 0.2, "pitch": -0.2, "body": 0.06, "err_x": 0.3512}}
+{"t_unix": 1787722730.2558, "type": "ORIENT", "payload": {"yaw": 0.25, "pitch": -0.25, "body": 0.08, "err_x": 0.3518}}
+{"t_unix": 1787722730.3137, "type": "ORIENT", "payload": {"yaw": 0.3, "pitch": -0.3, "body": 0.1, "err_x": 0.3517}}
+{"t_unix": 1787722730.3559, "type": "ORIENT", "payload": {"yaw": 0.35, "pitch": -0.3, "body": 0.12, "err_x": 0.3517}}
+{"t_unix": 1787722730.4032, "type": "ORIENT", "payload": {"yaw": 0.4, "pitch": -0.3, "body": 0.14, "err_x": 0.3517}}
+{"t_unix": 1787722730.4473, "type": "ORIENT", "payload": {"yaw": 0.45, "pitch": -0.3, "body": 0.16, "err_x": 0.353}}
+{"t_unix": 1787722730.4845, "type": "ORIENT", "payload": {"yaw": 0.5, "pitch": -0.3, "body": 0.18, "err_x": 0.353}}
+{"t_unix": 1787722730.5294, "type": "ORIENT", "payload": {"yaw": 0.55, "pitch": -0.3, "body": 0.2, "err_x": 0.3535}}
+{"t_unix": 1787722730.5726, "type": "ORIENT", "payload": {"yaw": 0.6, "pitch": -0.3, "body": 0.22, "err_x": 0.3528}}
+{"t_unix": 1787722730.6097, "type": "ORIENT", "payload": {"yaw": 0.65, "pitch": -0.3, "body": 0.24, "err_x": 0.3523}}
+{"t_unix": 1787722730.6302, "type": "STATE", "payload": {"yaw": 0.1381, "pitch": -0.0017, "body": 0.0552}}
+{"t_unix": 1787722730.6506, "type": "ORIENT", "payload": {"yaw": 0.7, "pitch": -0.3, "body": 0.26, "err_x": 0.3534}}
+{"t_unix": 1787722730.6913, "type": "ORIENT", "payload": {"yaw": 0.75, "pitch": -0.3, "body": 0.28, "err_x": 0.3518}}
+{"t_unix": 1787722730.7351, "type": "ORIENT", "payload": {"yaw": 0.8, "pitch": -0.3, "body": 0.3, "err_x": 0.3509}}
+{"t_unix": 1787722730.7779, "type": "ORIENT", "payload": {"yaw": 0.85, "pitch": -0.3, "body": 0.32, "err_x": 0.3508}}
+{"t_unix": 1787722730.832, "type": "ORIENT", "payload": {"yaw": 0.9, "pitch": -0.3, "body": 0.34, "err_x": 0.3511}}
+{"t_unix": 1787722730.8709, "type": "ORIENT", "payload": {"yaw": 0.95, "pitch": -0.3, "body": 0.36, "err_x": 0.3514}}
+{"t_unix": 1787722730.9131, "type": "ORIENT", "payload": {"yaw": 1.0, "pitch": -0.3, "body": 0.38, "err_x": 0.3519}}
+{"t_unix": 1787722730.9527, "type": "ORIENT", "payload": {"yaw": 1.05, "pitch": -0.3, "body": 0.4, "err_x": 0.3519}}
+{"t_unix": 1787722730.9957, "type": "ORIENT", "payload": {"yaw": 1.1, "pitch": -0.3, "body": 0.42, "err_x": 0.3537}}
+{"t_unix": 1787722731.0401, "type": "ORIENT", "payload": {"yaw": 1.15, "pitch": -0.3, "body": 0.44, "err_x": 0.3527}}
+{"t_unix": 1787722731.0774, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.46, "err_x": 0.3527}}
+{"t_unix": 1787722731.1216, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.48, "err_x": 0.3519}}
+{"t_unix": 1787722731.1441, "type": "STATE", "payload": {"yaw": 0.1366, "pitch": -0.0017, "body": 0.0537}}
+{"t_unix": 1787722731.1605, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.5, "err_x": 0.3532}}
+{"t_unix": 1787722731.2026, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.52, "err_x": 0.3527}}
+{"t_unix": 1787722731.2447, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.54, "err_x": 0.3516}}
+{"t_unix": 1787722731.2844, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.56, "err_x": 0.3516}}
+{"t_unix": 1787722731.3385, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.58, "err_x": 0.3516}}
+{"t_unix": 1787722731.3781, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.6, "err_x": 0.3516}}
+{"t_unix": 1787722731.4167, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.62, "err_x": 0.3516}}
+{"t_unix": 1787722731.4552, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.64, "err_x": 0.3516}}
+{"t_unix": 1787722731.4963, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.66, "err_x": 0.3516}}
+{"t_unix": 1787722731.5344, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.68, "err_x": 0.3516}}
+{"t_unix": 1787722731.5727, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.7, "err_x": 0.3516}}
+{"t_unix": 1787722731.6109, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.72, "err_x": 0.3516}}
+{"t_unix": 1787722731.6481, "type": "STATE", "payload": {"yaw": 1.1013, "pitch": -0.3079, "body": 0.4985}}
+{"t_unix": 1787722731.6524, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.74, "err_x": 0.3516}}
+{"t_unix": 1787722731.692, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.76, "err_x": 0.3516}}
+{"t_unix": 1787722731.7312, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.78, "err_x": 0.3516}}
+{"t_unix": 1787722731.7717, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.8, "err_x": 0.3516}}
+{"t_unix": 1787722731.8106, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.82, "err_x": 0.3516}}
+{"t_unix": 1787722731.8627, "type": "ORIENT", "payload": {"yaw": 1.2, "pitch": -0.3, "body": 0.84, "err_x": 0.3516}}
+{"t_unix": 1787722732.1529, "type": "STATE", "payload": {"yaw": 1.1158, "pitch": -0.3239, "body": 0.6734}}
+{"t_unix": 1787722732.6625, "type": "STATE", "payload": {"yaw": 1.1236, "pitch": -0.3239, "body": 0.6796}}
+{"t_unix": 1787722733.1633, "type": "STATE", "payload": {"yaw": 1.1236, "pitch": -0.3239, "body": 0.6796}}
+{"t_unix": 1787722733.67, "type": "STATE", "payload": {"yaw": 1.1261, "pitch": -0.3252, "body": 0.6811}}
+{"t_unix": 1787722734.1819, "type": "STATE", "payload": {"yaw": 1.1062, "pitch": -0.3373, "body": 0.6581}}
+{"t_unix": 1787722734.6906, "type": "STATE", "payload": {"yaw": 0.4981, "pitch": -0.1601, "body": 0.3375}}
+{"t_unix": 1787722735.0029, "type": "ORIENT", "payload": {"yaw": -0.0331, "pitch": -0.0216, "body": 0.0, "err_x": -0.1103}}
+{"t_unix": 1787722735.0587, "type": "ORIENT", "payload": {"yaw": -0.0618, "pitch": -0.0428, "body": 0.0, "err_x": -0.0956}}
+{"t_unix": 1787722735.1007, "type": "ORIENT", "payload": {"yaw": -0.0904, "pitch": -0.0641, "body": -0.02, "err_x": -0.0956}}
+{"t_unix": 1787722735.1444, "type": "ORIENT", "payload": {"yaw": -0.116, "pitch": -0.0876, "body": -0.04, "err_x": -0.0851}}
+{"t_unix": 1787722735.1852, "type": "ORIENT", "payload": {"yaw": -0.066, "pitch": -0.1376, "body": -0.04, "err_x": 0.3739}}
+{"t_unix": 1787722735.191, "type": "STATE", "payload": {"yaw": 0.0578, "pitch": -0.055, "body": 0.0675}}
+{"t_unix": 1787722735.2276, "type": "ORIENT", "payload": {"yaw": -0.0887, "pitch": -0.1609, "body": -0.04, "err_x": -0.0756}}
+{"t_unix": 1787722735.268, "type": "ORIENT", "payload": {"yaw": -0.1113, "pitch": -0.1843, "body": -0.04, "err_x": -0.0756}}
+{"t_unix": 1787722735.3086, "type": "ORIENT", "payload": {"yaw": -0.1298, "pitch": -0.207, "body": -0.06, "err_x": -0.0616}}
+{"t_unix": 1787722735.3486, "type": "ORIENT", "payload": {"yaw": -0.1452, "pitch": -0.2269, "body": -0.08, "err_x": -0.0512}}
+{"t_unix": 1787722735.391, "type": "ORIENT", "payload": {"yaw": -0.1585, "pitch": -0.238, "body": -0.08, "err_x": -0.0443}}
+{"t_unix": 1787722735.5709, "type": "ORIENT", "payload": {"yaw": -0.1586, "pitch": -0.2287, "body": -0.08, "err_x": -0.0006}}
+{"t_unix": 1787722735.6114, "type": "ORIENT", "payload": {"yaw": -0.1576, "pitch": -0.2183, "body": -0.08, "err_x": 0.0036}}
+{"t_unix": 1787722735.6523, "type": "ORIENT", "payload": {"yaw": -0.1554, "pitch": -0.2076, "body": -0.08, "err_x": 0.0071}}
+{"t_unix": 1787722735.6953, "type": "ORIENT", "payload": {"yaw": -0.152, "pitch": -0.1974, "body": -0.08, "err_x": 0.0115}}
+{"t_unix": 1787722735.7001, "type": "STATE", "payload": {"yaw": -0.0813, "pitch": -0.2251, "body": -0.0015}}
+{"t_unix": 1787722735.8768, "type": "ORIENT", "payload": {"yaw": -0.1388, "pitch": -0.1912, "body": -0.08, "err_x": 0.0439}}
+{"t_unix": 1787722735.9185, "type": "ORIENT", "payload": {"yaw": -0.1234, "pitch": -0.1878, "body": -0.08, "err_x": 0.0515}}
+{"t_unix": 1787722735.9579, "type": "ORIENT", "payload": {"yaw": -0.1079, "pitch": -0.1844, "body": -0.08, "err_x": 0.0515}}
+{"t_unix": 1787722735.9988, "type": "ORIENT", "payload": {"yaw": -0.0925, "pitch": -0.181, "body": -0.08, "err_x": 0.0515}}
+{"t_unix": 1787722736.052, "type": "ORIENT", "payload": {"yaw": -0.077, "pitch": -0.1776, "body": -0.08, "err_x": 0.0515}}
+{"t_unix": 1787722736.0931, "type": "ORIENT", "payload": {"yaw": -0.0616, "pitch": -0.1742, "body": -0.08, "err_x": 0.0515}}
+{"t_unix": 1787722736.133, "type": "ORIENT", "payload": {"yaw": -0.0461, "pitch": -0.1709, "body": -0.08, "err_x": 0.0515}}
+{"t_unix": 1787722736.1729, "type": "ORIENT", "payload": {"yaw": -0.0307, "pitch": -0.1675, "body": -0.08, "err_x": 0.0515}}
+{"t_unix": 1787722736.2096, "type": "STATE", "payload": {"yaw": -0.0502, "pitch": -0.2143, "body": -0.0061}}
+{"t_unix": 1787722736.2137, "type": "ORIENT", "payload": {"yaw": -0.0152, "pitch": -0.1641, "body": -0.08, "err_x": 0.0515}}
+{"t_unix": 1787722736.2482, "type": "ORIENT", "payload": {"yaw": 0.0002, "pitch": -0.1607, "body": -0.06, "err_x": 0.0515}}
+{"t_unix": 1787722736.2875, "type": "ORIENT", "payload": {"yaw": 0.0157, "pitch": -0.1573, "body": -0.06, "err_x": 0.0515}}
+{"t_unix": 1787722736.328, "type": "ORIENT", "payload": {"yaw": 0.0311, "pitch": -0.1539, "body": -0.04, "err_x": 0.0515}}
+{"t_unix": 1787722736.3667, "type": "ORIENT", "payload": {"yaw": 0.0466, "pitch": -0.1505, "body": -0.02, "err_x": 0.0515}}
+{"t_unix": 1787722736.4056, "type": "ORIENT", "payload": {"yaw": 0.062, "pitch": -0.1471, "body": 0.0, "err_x": 0.0515}}
+{"t_unix": 1787722736.4439, "type": "ORIENT", "payload": {"yaw": 0.0775, "pitch": -0.1437, "body": 0.0, "err_x": 0.0515}}
+{"t_unix": 1787722736.483, "type": "ORIENT", "payload": {"yaw": 0.0929, "pitch": -0.1403, "body": 0.02, "err_x": 0.0515}}
+{"t_unix": 1787722736.5243, "type": "ORIENT", "payload": {"yaw": 0.1084, "pitch": -0.1369, "body": 0.04, "err_x": 0.0515}}
+{"t_unix": 1787722736.7146, "type": "STATE", "payload": {"yaw": 0.0268, "pitch": -0.1943, "body": 0.0046}}
+{"t_unix": 1787722737.2209, "type": "STATE", "payload": {"yaw": 0.0268, "pitch": -0.1944, "body": 0.0046}}
+{"t_unix": 1787722737.5448, "type": "ORIENT", "payload": {"yaw": 0.0938, "pitch": -0.1421, "body": 0.04, "err_x": -0.0486}}
+{"t_unix": 1787722737.5868, "type": "ORIENT", "payload": {"yaw": 0.0781, "pitch": -0.1479, "body": 0.04, "err_x": -0.0523}}
+{"t_unix": 1787722737.6474, "type": "ORIENT", "payload": {"yaw": 0.0623, "pitch": -0.1549, "body": 0.04, "err_x": -0.0527}}
+{"t_unix": 1787722737.6905, "type": "ORIENT", "payload": {"yaw": 0.0448, "pitch": -0.1614, "body": 0.04, "err_x": -0.0584}}
+{"t_unix": 1787722737.7276, "type": "STATE", "payload": {"yaw": 0.0267, "pitch": -0.1943, "body": 0.0046}}
+{"t_unix": 1787722737.7345, "type": "ORIENT", "payload": {"yaw": 0.0308, "pitch": -0.1662, "body": 0.04, "err_x": -0.0466}}
+{"t_unix": 1787722737.7797, "type": "ORIENT", "payload": {"yaw": 0.0167, "pitch": -0.1707, "body": 0.04, "err_x": -0.047}}
+{"t_unix": 1787722737.8228, "type": "ORIENT", "payload": {"yaw": 0.0027, "pitch": -0.1754, "body": 0.04, "err_x": -0.0467}}
+{"t_unix": 1787722737.8688, "type": "ORIENT", "payload": {"yaw": -0.0116, "pitch": -0.1799, "body": 0.04, "err_x": -0.0475}}
+{"t_unix": 1787722737.9109, "type": "ORIENT", "payload": {"yaw": -0.0259, "pitch": -0.1847, "body": 0.04, "err_x": -0.0477}}
+{"t_unix": 1787722737.955, "type": "ORIENT", "payload": {"yaw": -0.0435, "pitch": -0.1916, "body": 0.02, "err_x": -0.0586}}
+{"t_unix": 1787722737.999, "type": "ORIENT", "payload": {"yaw": -0.0598, "pitch": -0.1982, "body": 0.02, "err_x": -0.0544}}
+{"t_unix": 1787722738.2285, "type": "STATE", "payload": {"yaw": -0.0268, "pitch": -0.207, "body": 0.0046}}
+{"t_unix": 1787722738.7426, "type": "STATE", "payload": {"yaw": -0.0276, "pitch": -0.2071, "body": 0.0046}}
+{"t_unix": 1787722739.2521, "type": "STATE", "payload": {"yaw": -0.0275, "pitch": -0.2072, "body": 0.0046}}
+{"t_unix": 1787722739.7654, "type": "STATE", "payload": {"yaw": -0.0275, "pitch": -0.2072, "body": 0.0046}}
+{"t_unix": 1787722739.893, "type": "ORIENT", "payload": {"yaw": -0.0431, "pitch": -0.2019, "body": 0.02, "err_x": 0.0556}}
+{"t_unix": 1787722739.935, "type": "ORIENT", "payload": {"yaw": -0.0297, "pitch": -0.2078, "body": 0.02, "err_x": 0.0448}}
+{"t_unix": 1787722739.979, "type": "ORIENT", "payload": {"yaw": -0.017, "pitch": -0.2155, "body": 0.02, "err_x": 0.0421}}
+{"t_unix": 1787722740.0224, "type": "ORIENT", "payload": {"yaw": -0.0054, "pitch": -0.2242, "body": 0.02, "err_x": 0.0389}}
+{"t_unix": 1787722740.0646, "type": "ORIENT", "payload": {"yaw": 0.0053, "pitch": -0.2337, "body": 0.02, "err_x": 0.0355}}
+{"t_unix": 1787722740.1084, "type": "ORIENT", "payload": {"yaw": 0.0141, "pitch": -0.2439, "body": 0.02, "err_x": 0.0295}}
+{"t_unix": 1787722740.1482, "type": "ORIENT", "payload": {"yaw": 0.0226, "pitch": -0.2544, "body": 0.02, "err_x": 0.0281}}
+{"t_unix": 1787722740.1896, "type": "ORIENT", "payload": {"yaw": 0.0306, "pitch": -0.2654, "body": 0.02, "err_x": 0.0266}}
+{"t_unix": 1787722740.2326, "type": "ORIENT", "payload": {"yaw": 0.038, "pitch": -0.276, "body": 0.02, "err_x": 0.0249}}
+{"t_unix": 1787722740.268, "type": "STATE", "payload": {"yaw": 0.0049, "pitch": -0.243, "body": 0.0046}}
+{"t_unix": 1787722740.7084, "type": "ORIENT", "payload": {"yaw": 0.0371, "pitch": -0.2843, "body": 0.02, "err_x": -0.0032}}
+{"t_unix": 1787722740.7494, "type": "ORIENT", "payload": {"yaw": 0.0358, "pitch": -0.2934, "body": 0.02, "err_x": -0.0042}}
+{"t_unix": 1787722740.77, "type": "STATE", "payload": {"yaw": 0.0341, "pitch": -0.274, "body": 0.0046}}
+{"t_unix": 1787722740.8082, "type": "ORIENT", "payload": {"yaw": 0.033, "pitch": -0.3, "body": 0.02, "err_x": -0.0092}}
+{"t_unix": 1787722740.8506, "type": "ORIENT", "payload": {"yaw": 0.0292, "pitch": -0.3, "body": 0.02, "err_x": -0.0129}}
+{"t_unix": 1787722740.893, "type": "ORIENT", "payload": {"yaw": 0.0234, "pitch": -0.3, "body": 0.02, "err_x": -0.0194}}
+{"t_unix": 1787722740.9358, "type": "ORIENT", "payload": {"yaw": 0.0162, "pitch": -0.3, "body": 0.02, "err_x": -0.0237}}
+{"t_unix": 1787722740.9764, "type": "ORIENT", "payload": {"yaw": 0.0073, "pitch": -0.3, "body": 0.02, "err_x": -0.0299}}
+{"t_unix": 1787722741.0189, "type": "ORIENT", "payload": {"yaw": -0.0036, "pitch": -0.3, "body": 0.02, "err_x": -0.0363}}
+{"t_unix": 1787722741.0621, "type": "ORIENT", "payload": {"yaw": -0.0162, "pitch": -0.3, "body": 0.02, "err_x": -0.0418}}
+{"t_unix": 1787722741.1047, "type": "ORIENT", "payload": {"yaw": -0.0318, "pitch": -0.3, "body": 0.02, "err_x": -0.052}}
+{"t_unix": 1787722741.1486, "type": "ORIENT", "payload": {"yaw": -0.0497, "pitch": -0.3, "body": 0.02, "err_x": -0.0597}}
+{"t_unix": 1787722741.1906, "type": "ORIENT", "payload": {"yaw": -0.0716, "pitch": -0.3, "body": 0.0, "err_x": -0.0731}}
+{"t_unix": 1787722741.2319, "type": "ORIENT", "payload": {"yaw": -0.1007, "pitch": -0.3, "body": -0.02, "err_x": -0.097}}
+{"t_unix": 1787722741.2729, "type": "ORIENT", "payload": {"yaw": -0.1339, "pitch": -0.3, "body": -0.04, "err_x": -0.1108}}
+{"t_unix": 1787722741.2778, "type": "STATE", "payload": {"yaw": -0.0125, "pitch": -0.3072, "body": 0.0015}}
+{"t_unix": 1787722741.3307, "type": "ORIENT", "payload": {"yaw": -0.1694, "pitch": -0.3, "body": -0.06, "err_x": -0.1182}}
+{"t_unix": 1787722741.3822, "type": "ORIENT", "payload": {"yaw": -0.207, "pitch": -0.3, "body": -0.08, "err_x": -0.1254}}
+{"t_unix": 1787722741.4134, "type": "ORIENT", "payload": {"yaw": -0.2451, "pitch": -0.3, "body": -0.1, "err_x": -0.1269}}
+{"t_unix": 1787722741.4545, "type": "ORIENT", "payload": {"yaw": -0.2831, "pitch": -0.3, "body": -0.12, "err_x": -0.1266}}
+{"t_unix": 1787722741.4964, "type": "ORIENT", "payload": {"yaw": -0.3213, "pitch": -0.3, "body": -0.14, "err_x": -0.1276}}
+{"t_unix": 1787722741.5377, "type": "ORIENT", "payload": {"yaw": -0.359, "pitch": -0.3, "body": -0.16, "err_x": -0.1255}}
+{"t_unix": 1787722741.5779, "type": "ORIENT", "payload": {"yaw": -0.3945, "pitch": -0.3, "body": -0.18, "err_x": -0.1183}}
+{"t_unix": 1787722741.6204, "type": "ORIENT", "payload": {"yaw": -0.427, "pitch": -0.3, "body": -0.2, "err_x": -0.1083}}
+{"t_unix": 1787722741.6631, "type": "ORIENT", "payload": {"yaw": -0.4566, "pitch": -0.3, "body": -0.22, "err_x": -0.0987}}
+{"t_unix": 1787722741.7038, "type": "ORIENT", "payload": {"yaw": -0.4783, "pitch": -0.3, "body": -0.24, "err_x": -0.0723}}
+{"t_unix": 1787722741.7444, "type": "ORIENT", "payload": {"yaw": -0.4928, "pitch": -0.3, "body": -0.26, "err_x": -0.0485}}
+{"t_unix": 1787722741.7804, "type": "STATE", "payload": {"yaw": -0.2466, "pitch": -0.3526, "body": -0.0874}}
+{"t_unix": 1787722741.7867, "type": "ORIENT", "payload": {"yaw": -0.4982, "pitch": -0.3, "body": -0.28, "err_x": -0.0179}}
+{"t_unix": 1787722741.8447, "type": "ORIENT", "payload": {"yaw": -0.4991, "pitch": -0.3, "body": -0.3, "err_x": -0.0031}}
+{"t_unix": 1787722741.8878, "type": "ORIENT", "payload": {"yaw": -0.4939, "pitch": -0.3, "body": -0.32, "err_x": 0.0174}}
+{"t_unix": 1787722741.9304, "type": "ORIENT", "payload": {"yaw": -0.4862, "pitch": -0.3, "body": -0.34, "err_x": 0.0257}}
+{"t_unix": 1787722741.9718, "type": "ORIENT", "payload": {"yaw": -0.4743, "pitch": -0.3, "body": -0.36, "err_x": 0.0397}}
+{"t_unix": 1787722742.0116, "type": "ORIENT", "payload": {"yaw": -0.4604, "pitch": -0.3, "body": -0.38, "err_x": 0.0462}}
+{"t_unix": 1787722742.0527, "type": "ORIENT", "payload": {"yaw": -0.444, "pitch": -0.3, "body": -0.38, "err_x": 0.0546}}
+{"t_unix": 1787722742.0986, "type": "ORIENT", "payload": {"yaw": -0.4241, "pitch": -0.3, "body": -0.38, "err_x": 0.0663}}
+{"t_unix": 1787722742.1415, "type": "ORIENT", "payload": {"yaw": -0.4043, "pitch": -0.3, "body": -0.38, "err_x": 0.0663}}
+{"t_unix": 1787722742.1817, "type": "ORIENT", "payload": {"yaw": -0.3845, "pitch": -0.3, "body": -0.38, "err_x": 0.0658}}
+{"t_unix": 1787722742.2226, "type": "ORIENT", "payload": {"yaw": -0.363, "pitch": -0.3, "body": -0.38, "err_x": 0.0716}}
+{"t_unix": 1787722742.2654, "type": "ORIENT", "payload": {"yaw": -0.3402, "pitch": -0.3, "body": -0.38, "err_x": 0.0761}}
+{"t_unix": 1787722742.2862, "type": "STATE", "payload": {"yaw": -0.3521, "pitch": -0.3449, "body": -0.2884}}
+{"t_unix": 1787722742.3065, "type": "ORIENT", "payload": {"yaw": -0.3188, "pitch": -0.3, "body": -0.38, "err_x": 0.0712}}
+{"t_unix": 1787722742.3627, "type": "ORIENT", "payload": {"yaw": -0.2983, "pitch": -0.3, "body": -0.36, "err_x": 0.0686}}
+{"t_unix": 1787722742.4118, "type": "ORIENT", "payload": {"yaw": -0.2827, "pitch": -0.3, "body": -0.36, "err_x": 0.0519}}
+{"t_unix": 1787722742.4453, "type": "ORIENT", "payload": {"yaw": -0.2715, "pitch": -0.3, "body": -0.34, "err_x": 0.0373}}
+{"t_unix": 1787722742.6542, "type": "ORIENT", "payload": {"yaw": -0.2842, "pitch": -0.3, "body": -0.34, "err_x": -0.0424}}
+{"t_unix": 1787722742.6966, "type": "ORIENT", "payload": {"yaw": -0.3003, "pitch": -0.3, "body": -0.34, "err_x": -0.0537}}
+{"t_unix": 1787722742.7377, "type": "ORIENT", "payload": {"yaw": -0.3215, "pitch": -0.3, "body": -0.34, "err_x": -0.0705}}
+{"t_unix": 1787722742.7786, "type": "ORIENT", "payload": {"yaw": -0.347, "pitch": -0.3, "body": -0.34, "err_x": -0.0852}}
+{"t_unix": 1787722742.7998, "type": "STATE", "payload": {"yaw": -0.2779, "pitch": -0.3762, "body": -0.2976}}
+{"t_unix": 1787722742.8223, "type": "ORIENT", "payload": {"yaw": -0.3782, "pitch": -0.3, "body": -0.34, "err_x": -0.1037}}
+{"t_unix": 1787722742.8787, "type": "ORIENT", "payload": {"yaw": -0.4129, "pitch": -0.3, "body": -0.34, "err_x": -0.1157}}
+{"t_unix": 1787722742.9231, "type": "ORIENT", "payload": {"yaw": -0.4514, "pitch": -0.3, "body": -0.36, "err_x": -0.1283}}
+{"t_unix": 1787722742.9652, "type": "ORIENT", "payload": {"yaw": -0.4895, "pitch": -0.3, "body": -0.38, "err_x": -0.1273}}
+{"t_unix": 1787722743.0063, "type": "ORIENT", "payload": {"yaw": -0.5277, "pitch": -0.3, "body": -0.4, "err_x": -0.1271}}
+{"t_unix": 1787722743.0467, "type": "ORIENT", "payload": {"yaw": -0.5669, "pitch": -0.3, "body": -0.42, "err_x": -0.1308}}
+{"t_unix": 1787722743.0905, "type": "ORIENT", "payload": {"yaw": -0.6044, "pitch": -0.3, "body": -0.44, "err_x": -0.125}}
+{"t_unix": 1787722743.1345, "type": "ORIENT", "payload": {"yaw": -0.643, "pitch": -0.3, "body": -0.46, "err_x": -0.1286}}
+{"t_unix": 1787722743.1765, "type": "ORIENT", "payload": {"yaw": -0.6825, "pitch": -0.3, "body": -0.48, "err_x": -0.1316}}
+{"t_unix": 1787722743.2186, "type": "ORIENT", "payload": {"yaw": -0.7216, "pitch": -0.3, "body": -0.5, "err_x": -0.1304}}
+{"t_unix": 1787722743.2608, "type": "ORIENT", "payload": {"yaw": -0.7615, "pitch": -0.3, "body": -0.52, "err_x": -0.1331}}
+{"t_unix": 1787722743.3037, "type": "ORIENT", "payload": {"yaw": -0.7985, "pitch": -0.3, "body": -0.54, "err_x": -0.1234}}
+{"t_unix": 1787722743.3105, "type": "STATE", "payload": {"yaw": -0.4861, "pitch": -0.3741, "body": -0.3574}}
+{"t_unix": 1787722743.3467, "type": "ORIENT", "payload": {"yaw": -0.8323, "pitch": -0.3, "body": -0.56, "err_x": -0.1124}}
+{"t_unix": 1787722743.4071, "type": "ORIENT", "payload": {"yaw": -0.8629, "pitch": -0.3, "body": -0.58, "err_x": -0.1021}}
+{"t_unix": 1787722743.4525, "type": "ORIENT", "payload": {"yaw": -0.889, "pitch": -0.3, "body": -0.6, "err_x": -0.087}}
+{"t_unix": 1787722743.4964, "type": "ORIENT", "payload": {"yaw": -0.9134, "pitch": -0.3, "body": -0.62, "err_x": -0.0814}}
+{"t_unix": 1787722743.5414, "type": "ORIENT", "payload": {"yaw": -0.9372, "pitch": -0.3, "body": -0.64, "err_x": -0.0793}}
+{"t_unix": 1787722743.5846, "type": "ORIENT", "payload": {"yaw": -0.9611, "pitch": -0.3, "body": -0.66, "err_x": -0.0797}}
+{"t_unix": 1787722743.6297, "type": "ORIENT", "payload": {"yaw": -0.9855, "pitch": -0.3, "body": -0.68, "err_x": -0.0812}}
+{"t_unix": 1787722743.6741, "type": "ORIENT", "payload": {"yaw": -1.0102, "pitch": -0.3, "body": -0.7, "err_x": -0.0823}}
+{"t_unix": 1787722743.7161, "type": "ORIENT", "payload": {"yaw": -1.0348, "pitch": -0.3, "body": -0.72, "err_x": -0.0822}}
+{"t_unix": 1787722743.7607, "type": "ORIENT", "payload": {"yaw": -1.0605, "pitch": -0.3, "body": -0.74, "err_x": -0.0857}}
+{"t_unix": 1787722743.8056, "type": "ORIENT", "payload": {"yaw": -1.0881, "pitch": -0.3, "body": -0.76, "err_x": -0.0919}}
+{"t_unix": 1787722743.8114, "type": "STATE", "payload": {"yaw": -0.8025, "pitch": -0.3565, "body": -0.566}}
+{"t_unix": 1787722743.8488, "type": "ORIENT", "payload": {"yaw": -1.1182, "pitch": -0.3, "body": -0.78, "err_x": -0.1004}}
+{"t_unix": 1787722743.9096, "type": "ORIENT", "payload": {"yaw": -1.1532, "pitch": -0.3, "body": -0.8, "err_x": -0.1165}}
+{"t_unix": 1787722743.9552, "type": "ORIENT", "payload": {"yaw": -1.1955, "pitch": -0.2982, "body": -0.82, "err_x": -0.141}}
+{"t_unix": 1787722743.9978, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.2936, "body": -0.84, "err_x": -0.1497}}
+{"t_unix": 1787722744.043, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.2809, "body": -0.86, "err_x": -0.171}}
+{"t_unix": 1787722744.088, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.2655, "body": -0.88, "err_x": -0.1718}}
+{"t_unix": 1787722744.1337, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.2437, "body": -0.9, "err_x": -0.1787}}
+{"t_unix": 1787722744.1788, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.2145, "body": -0.92, "err_x": -0.1695}}
+{"t_unix": 1787722744.223, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.1809, "body": -0.94, "err_x": -0.16}}
+{"t_unix": 1787722744.2689, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.1465, "body": -0.96, "err_x": -0.1565}}
+{"t_unix": 1787722744.3112, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.1117, "body": -0.98, "err_x": -0.1573}}
+{"t_unix": 1787722744.3174, "type": "STATE", "payload": {"yaw": -1.0383, "pitch": -0.3152, "body": -0.7808}}
+{"t_unix": 1787722744.3557, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.0786, "body": -1.0, "err_x": -0.1583}}
+{"t_unix": 1787722744.4172, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.0473, "body": -1.02, "err_x": -0.1531}}
+{"t_unix": 1787722744.4643, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.0234, "body": -1.04, "err_x": -0.15}}
+{"t_unix": 1787722744.5099, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.0058, "body": -1.06, "err_x": -0.1414}}
+{"t_unix": 1787722744.5555, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": 0.0019, "body": -1.08, "err_x": -0.1316}}
+{"t_unix": 1787722744.6027, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": 0.0026, "body": -1.1, "err_x": -0.1241}}
+{"t_unix": 1787722744.6454, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.0078, "body": -1.12, "err_x": -0.1349}}
+{"t_unix": 1787722744.6907, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.0274, "body": -1.12, "err_x": -0.1388}}
+{"t_unix": 1787722744.7349, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.0516, "body": -1.12, "err_x": -0.1328}}
+{"t_unix": 1787722744.781, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.082, "body": -1.12, "err_x": -0.1278}}
+{"t_unix": 1787722744.817, "type": "STATE", "payload": {"yaw": -1.1211, "pitch": -0.0527, "body": -1.0032}}
+{"t_unix": 1787722744.8235, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.115, "body": -1.12, "err_x": -0.1173}}
+{"t_unix": 1787722744.8643, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.1497, "body": -1.12, "err_x": -0.098}}
+{"t_unix": 1787722744.9217, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.1869, "body": -1.12, "err_x": -0.0864}}
+{"t_unix": 1787722744.964, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.2267, "body": -1.12, "err_x": -0.0763}}
+{"t_unix": 1787722745.0056, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.2649, "body": -1.12, "err_x": -0.074}}
+{"t_unix": 1787722745.046, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.3, "body": -1.12, "err_x": -0.0648}}
+{"t_unix": 1787722745.0885, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.3, "body": -1.12, "err_x": -0.0442}}
+{"t_unix": 1787722745.1312, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.3, "body": -1.12, "err_x": -0.0369}}
+{"t_unix": 1787722745.1724, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.3, "body": -1.12, "err_x": -0.0319}}
+{"t_unix": 1787722745.2125, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.3, "body": -1.12, "err_x": -0.023}}
+{"t_unix": 1787722745.255, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.3, "body": -1.12, "err_x": -0.0094}}
+{"t_unix": 1787722745.2976, "type": "ORIENT", "payload": {"yaw": -1.2, "pitch": -0.3, "body": -1.12, "err_x": -0.0023}}
+{"t_unix": 1787722745.3179, "type": "STATE", "payload": {"yaw": -1.1219, "pitch": -0.3126, "body": -1.0431}}
+{"t_unix": 1787722745.3383, "type": "ORIENT", "payload": {"yaw": -1.1979, "pitch": -0.3, "body": -1.12, "err_x": 0.007}}
+{"t_unix": 1787722745.379, "type": "ORIENT", "payload": {"yaw": -1.1791, "pitch": -0.3, "body": -1.12, "err_x": 0.0627}}
+{"t_unix": 1787722745.4568, "type": "ORIENT", "payload": {"yaw": -1.1736, "pitch": -0.3, "body": -1.12, "err_x": 0.0183}}
+{"t_unix": 1787722745.4939, "type": "ORIENT", "payload": {"yaw": -1.1673, "pitch": -0.3, "body": -1.12, "err_x": 0.0209}}
+{"t_unix": 1787722745.5343, "type": "ORIENT", "payload": {"yaw": -1.1592, "pitch": -0.3, "body": -1.12, "err_x": 0.0272}}
+{"t_unix": 1787722745.5752, "type": "ORIENT", "payload": {"yaw": -1.1503, "pitch": -0.3, "body": -1.12, "err_x": 0.0294}}
+{"t_unix": 1787722745.616, "type": "ORIENT", "payload": {"yaw": -1.1413, "pitch": -0.3, "body": -1.12, "err_x": 0.0303}}
+{"t_unix": 1787722745.6581, "type": "ORIENT", "payload": {"yaw": -1.1317, "pitch": -0.3, "body": -1.12, "err_x": 0.0318}}
+{"t_unix": 1787722745.7003, "type": "ORIENT", "payload": {"yaw": -1.1226, "pitch": -0.3, "body": -1.12, "err_x": 0.0305}}
+{"t_unix": 1787722745.7415, "type": "ORIENT", "payload": {"yaw": -1.1142, "pitch": -0.3, "body": -1.12, "err_x": 0.0278}}
+{"t_unix": 1787722745.782, "type": "ORIENT", "payload": {"yaw": -1.1062, "pitch": -0.3, "body": -1.12, "err_x": 0.0268}}
+{"t_unix": 1787722745.8259, "type": "ORIENT", "payload": {"yaw": -1.0865, "pitch": -0.3, "body": -1.12, "err_x": 0.0655}}
+{"t_unix": 1787722745.8308, "type": "STATE", "payload": {"yaw": -1.0942, "pitch": -0.3213, "body": -1.0431}}
+{"t_unix": 1787722745.8687, "type": "ORIENT", "payload": {"yaw": -1.0669, "pitch": -0.3, "body": -1.12, "err_x": 0.0655}}
+{"t_unix": 1787722745.9093, "type": "ORIENT", "payload": {"yaw": -1.0472, "pitch": -0.3, "body": -1.12, "err_x": 0.0655}}
+{"t_unix": 1787722745.9642, "type": "ORIENT", "payload": {"yaw": -1.0275, "pitch": -0.3, "body": -1.1, "err_x": 0.0655}}
+{"t_unix": 1787722746.0053, "type": "ORIENT", "payload": {"yaw": -1.0079, "pitch": -0.3, "body": -1.08, "err_x": 0.0655}}
+{"t_unix": 1787722746.0455, "type": "ORIENT", "payload": {"yaw": -0.9882, "pitch": -0.3, "body": -1.06, "err_x": 0.0655}}
+{"t_unix": 1787722746.088, "type": "ORIENT", "payload": {"yaw": -0.9685, "pitch": -0.3, "body": -1.04, "err_x": 0.0655}}
+{"t_unix": 1787722746.1317, "type": "ORIENT", "payload": {"yaw": -0.9489, "pitch": -0.3, "body": -1.02, "err_x": 0.0655}}
+{"t_unix": 1787722746.173, "type": "ORIENT", "payload": {"yaw": -0.9292, "pitch": -0.3, "body": -1.0, "err_x": 0.0655}}
+{"t_unix": 1787722746.2132, "type": "ORIENT", "payload": {"yaw": -0.9095, "pitch": -0.3, "body": -0.98, "err_x": 0.0655}}
+{"t_unix": 1787722746.2554, "type": "ORIENT", "payload": {"yaw": -0.8899, "pitch": -0.3, "body": -0.96, "err_x": 0.0655}}
+{"t_unix": 1787722746.2977, "type": "ORIENT", "payload": {"yaw": -0.8702, "pitch": -0.3, "body": -0.94, "err_x": 0.0655}}
+{"t_unix": 1787722746.3332, "type": "STATE", "payload": {"yaw": -0.9962, "pitch": -0.3536, "body": -1.0278}}
+{"t_unix": 1787722746.3376, "type": "ORIENT", "payload": {"yaw": -0.8505, "pitch": -0.3, "body": -0.92, "err_x": 0.0655}}
+{"t_unix": 1787722746.3781, "type": "ORIENT", "payload": {"yaw": -0.8309, "pitch": -0.3, "body": -0.9, "err_x": 0.0655}}
+{"t_unix": 1787722746.4205, "type": "ORIENT", "payload": {"yaw": -0.8112, "pitch": -0.3, "body": -0.88, "err_x": 0.0655}}
+{"t_unix": 1787722746.483, "type": "ORIENT", "payload": {"yaw": -0.8255, "pitch": -0.25, "body": -0.88, "err_x": -0.0475}}
+{"t_unix": 1787722746.5286, "type": "ORIENT", "payload": {"yaw": -0.8422, "pitch": -0.2, "body": -0.88, "err_x": -0.0559}}
+{"t_unix": 1787722746.571, "type": "ORIENT", "payload": {"yaw": -0.8602, "pitch": -0.15, "body": -0.88, "err_x": -0.0598}}
+{"t_unix": 1787722746.6118, "type": "ORIENT", "payload": {"yaw": -0.8794, "pitch": -0.1, "body": -0.88, "err_x": -0.064}}
+{"t_unix": 1787722746.6539, "type": "ORIENT", "payload": {"yaw": -0.9003, "pitch": -0.05, "body": -0.88, "err_x": -0.0698}}
+{"t_unix": 1787722746.6983, "type": "ORIENT", "payload": {"yaw": -0.9208, "pitch": -0.0, "body": -0.88, "err_x": -0.0683}}
+{"t_unix": 1787722746.7392, "type": "ORIENT", "payload": {"yaw": -0.9387, "pitch": 0.05, "body": -0.88, "err_x": -0.0596}}
+{"t_unix": 1787722746.7796, "type": "ORIENT", "payload": {"yaw": -0.9545, "pitch": 0.1, "body": -0.88, "err_x": -0.0527}}
+{"t_unix": 1787722746.8218, "type": "ORIENT", "payload": {"yaw": -0.9637, "pitch": 0.15, "body": -0.9, "err_x": -0.0307}}
+{"t_unix": 1787722746.8441, "type": "STATE", "payload": {"yaw": -0.9733, "pitch": -0.0884, "body": -0.9235}}
+{"t_unix": 1787722746.8642, "type": "ORIENT", "payload": {"yaw": -0.9674, "pitch": 0.1957, "body": -0.9, "err_x": -0.0122}}
+{"t_unix": 1787722746.9047, "type": "ORIENT", "payload": {"yaw": -0.9634, "pitch": 0.2262, "body": -0.9, "err_x": 0.0132}}
+{"t_unix": 1787722746.9444, "type": "ORIENT", "payload": {"yaw": -0.9564, "pitch": 0.2472, "body": -0.9, "err_x": 0.0235}}
+{"t_unix": 1787722747.0034, "type": "ORIENT", "payload": {"yaw": -0.9452, "pitch": 0.2575, "body": -0.9, "err_x": 0.0373}}
+{"t_unix": 1787722747.0451, "type": "ORIENT", "payload": {"yaw": -0.9344, "pitch": 0.2466, "body": -0.9, "err_x": 0.0359}}
+{"t_unix": 1787722747.0861, "type": "ORIENT", "payload": {"yaw": -0.9231, "pitch": 0.2262, "body": -0.9, "err_x": 0.0377}}
+{"t_unix": 1787722747.1264, "type": "ORIENT", "payload": {"yaw": -0.9117, "pitch": 0.1965, "body": -0.9, "err_x": 0.038}}
+{"t_unix": 1787722747.1694, "type": "ORIENT", "payload": {"yaw": -0.9004, "pitch": 0.1626, "body": -0.9, "err_x": 0.0377}}
+{"t_unix": 1787722747.21, "type": "ORIENT", "payload": {"yaw": -0.8899, "pitch": 0.1284, "body": -0.9, "err_x": 0.0349}}
+{"t_unix": 1787722747.252, "type": "ORIENT", "payload": {"yaw": -0.8788, "pitch": 0.0945, "body": -0.9, "err_x": 0.0371}}
+{"t_unix": 1787722747.2947, "type": "ORIENT", "payload": {"yaw": -0.8678, "pitch": 0.0631, "body": -0.9, "err_x": 0.0365}}
+{"t_unix": 1787722747.335, "type": "ORIENT", "payload": {"yaw": -0.8574, "pitch": 0.0382, "body": -0.9, "err_x": 0.0348}}
+{"t_unix": 1787722747.3562, "type": "STATE", "payload": {"yaw": -0.9457, "pitch": 0.148, "body": -0.9189}}
+{"t_unix": 1787722747.3753, "type": "ORIENT", "payload": {"yaw": -0.8479, "pitch": 0.0181, "body": -0.9, "err_x": 0.0316}}
+{"t_unix": 1787722747.4159, "type": "ORIENT", "payload": {"yaw": -0.8397, "pitch": 0.0029, "body": -0.9, "err_x": 0.0274}}
+{"t_unix": 1787722747.7683, "type": "ORIENT", "payload": {"yaw": -0.8517, "pitch": -0.0079, "body": -0.9, "err_x": -0.0401}}
+{"t_unix": 1787722747.8085, "type": "ORIENT", "payload": {"yaw": -0.8623, "pitch": -0.0214, "body": -0.9, "err_x": -0.0353}}
+{"t_unix": 1787722747.8496, "type": "ORIENT", "payload": {"yaw": -0.8726, "pitch": -0.0373, "body": -0.9, "err_x": -0.0343}}
+{"t_unix": 1787722747.8715, "type": "STATE", "payload": {"yaw": -0.8452, "pitch": 0.0347, "body": -0.9189}}
+{"t_unix": 1787722747.892, "type": "ORIENT", "payload": {"yaw": -0.8832, "pitch": -0.057, "body": -0.9, "err_x": -0.0354}}
+{"t_unix": 1787722747.9343, "type": "ORIENT", "payload": {"yaw": -0.8933, "pitch": -0.0791, "body": -0.9, "err_x": -0.0336}}
+{"t_unix": 1787722747.9754, "type": "ORIENT", "payload": {"yaw": -0.9005, "pitch": -0.1053, "body": -0.9, "err_x": -0.0239}}
+{"t_unix": 1787722748.0293, "type": "ORIENT", "payload": {"yaw": -0.9063, "pitch": -0.1353, "body": -0.9, "err_x": -0.0193}}
+{"t_unix": 1787722748.0709, "type": "ORIENT", "payload": {"yaw": -0.9103, "pitch": -0.1724, "body": -0.9, "err_x": -0.0135}}
+{"t_unix": 1787722748.114, "type": "ORIENT", "payload": {"yaw": -0.9126, "pitch": -0.2118, "body": -0.9, "err_x": -0.0075}}
+{"t_unix": 1787722748.1551, "type": "ORIENT", "payload": {"yaw": -0.9102, "pitch": -0.2562, "body": -0.9, "err_x": 0.0079}}
+{"t_unix": 1787722748.1978, "type": "ORIENT", "payload": {"yaw": -0.9048, "pitch": -0.3, "body": -0.9, "err_x": 0.018}}
+{"t_unix": 1787722748.2375, "type": "ORIENT", "payload": {"yaw": -0.8978, "pitch": -0.3, "body": -0.9, "err_x": 0.0233}}
+{"t_unix": 1787722748.2776, "type": "ORIENT", "payload": {"yaw": -0.8897, "pitch": -0.3, "body": -0.9, "err_x": 0.0269}}
+{"t_unix": 1787722748.3196, "type": "ORIENT", "payload": {"yaw": -0.8814, "pitch": -0.3, "body": -0.9, "err_x": 0.0276}}
+{"t_unix": 1787722748.3621, "type": "ORIENT", "payload": {"yaw": -0.8739, "pitch": -0.3, "body": -0.9, "err_x": 0.0252}}
+{"t_unix": 1787722748.3828, "type": "STATE", "payload": {"yaw": -0.9134, "pitch": -0.3097, "body": -0.9189}}
+{"t_unix": 1787722748.4028, "type": "ORIENT", "payload": {"yaw": -0.8673, "pitch": -0.3, "body": -0.9, "err_x": 0.022}}
+{"t_unix": 1787722748.443, "type": "ORIENT", "payload": {"yaw": -0.8612, "pitch": -0.3, "body": -0.9, "err_x": 0.0203}}
+{"t_unix": 1787722748.4845, "type": "ORIENT", "payload": {"yaw": -0.856, "pitch": -0.3, "body": -0.9, "err_x": 0.0172}}
+{"t_unix": 1787722748.5429, "type": "ORIENT", "payload": {"yaw": -0.8505, "pitch": -0.3, "body": -0.9, "err_x": 0.0186}}
+{"t_unix": 1787722748.585, "type": "ORIENT", "payload": {"yaw": -0.8449, "pitch": -0.3, "body": -0.9, "err_x": 0.0186}}
+{"t_unix": 1787722748.6275, "type": "ORIENT", "payload": {"yaw": -0.8395, "pitch": -0.3, "body": -0.9, "err_x": 0.0178}}
+{"t_unix": 1787722748.6684, "type": "ORIENT", "payload": {"yaw": -0.8341, "pitch": -0.3, "body": -0.9, "err_x": 0.0182}}
+{"t_unix": 1787722748.7095, "type": "ORIENT", "payload": {"yaw": -0.8285, "pitch": -0.3, "body": -0.9, "err_x": 0.0187}}
+{"t_unix": 1787722748.751, "type": "ORIENT", "payload": {"yaw": -0.8225, "pitch": -0.3, "body": -0.9, "err_x": 0.0198}}
+{"t_unix": 1787722748.7941, "type": "ORIENT", "payload": {"yaw": -0.8163, "pitch": -0.3, "body": -0.88, "err_x": 0.0208}}
+{"t_unix": 1787722748.8348, "type": "ORIENT", "payload": {"yaw": -0.8093, "pitch": -0.3, "body": -0.88, "err_x": 0.0234}}
+{"t_unix": 1787722748.8755, "type": "ORIENT", "payload": {"yaw": -0.8025, "pitch": -0.3, "body": -0.88, "err_x": 0.0226}}
+{"t_unix": 1787722748.8964, "type": "STATE", "payload": {"yaw": -0.8872, "pitch": -0.3234, "body": -0.9173}}
+{"t_unix": 1787722748.9162, "type": "ORIENT", "payload": {"yaw": -0.7959, "pitch": -0.3, "body": -0.86, "err_x": 0.0219}}
+{"t_unix": 1787722748.9598, "type": "ORIENT", "payload": {"yaw": -0.7898, "pitch": -0.3, "body": -0.86, "err_x": 0.0205}}
+{"t_unix": 1787722749.0023, "type": "ORIENT", "payload": {"yaw": -0.7835, "pitch": -0.3, "body": -0.86, "err_x": 0.0208}}
+{"t_unix": 1787722749.0571, "type": "ORIENT", "payload": {"yaw": -0.7774, "pitch": -0.3, "body": -0.84, "err_x": 0.0204}}
+{"t_unix": 1787722749.1003, "type": "ORIENT", "payload": {"yaw": -0.7714, "pitch": -0.3, "body": -0.84, "err_x": 0.02}}
+{"t_unix": 1787722749.1435, "type": "ORIENT", "payload": {"yaw": -0.7654, "pitch": -0.3, "body": -0.84, "err_x": 0.02}}
+{"t_unix": 1787722749.1846, "type": "ORIENT", "payload": {"yaw": -0.7594, "pitch": -0.3, "body": -0.82, "err_x": 0.0199}}
+{"t_unix": 1787722749.227, "type": "ORIENT", "payload": {"yaw": -0.7532, "pitch": -0.3, "body": -0.82, "err_x": 0.0208}}
+{"t_unix": 1787722749.2678, "type": "ORIENT", "payload": {"yaw": -0.7467, "pitch": -0.3, "body": -0.82, "err_x": 0.0218}}
+{"t_unix": 1787722749.3081, "type": "ORIENT", "payload": {"yaw": -0.74, "pitch": -0.3, "body": -0.8, "err_x": 0.0223}}
+{"t_unix": 1787722749.3493, "type": "ORIENT", "payload": {"yaw": -0.7335, "pitch": -0.3, "body": -0.8, "err_x": 0.0216}}
+{"t_unix": 1787722749.3914, "type": "ORIENT", "payload": {"yaw": -0.7272, "pitch": -0.3, "body": -0.8, "err_x": 0.0211}}
+{"t_unix": 1787722749.3964, "type": "STATE", "payload": {"yaw": -0.868, "pitch": -0.3274, "body": -0.902}}
+{"t_unix": 1787722749.432, "type": "ORIENT", "payload": {"yaw": -0.7206, "pitch": -0.3, "body": -0.8, "err_x": 0.0217}}
+{"t_unix": 1787722749.4746, "type": "ORIENT", "payload": {"yaw": -0.7164, "pitch": -0.3, "body": -0.78, "err_x": 0.0141}}
+{"t_unix": 1787722749.515, "type": "ORIENT", "payload": {"yaw": -0.7136, "pitch": -0.3, "body": -0.78, "err_x": 0.0093}}
+{"t_unix": 1787722749.5735, "type": "ORIENT", "payload": {"yaw": -0.7147, "pitch": -0.3, "body": -0.78, "err_x": -0.0037}}
+{"t_unix": 1787722749.6145, "type": "ORIENT", "payload": {"yaw": -0.7164, "pitch": -0.3, "body": -0.78, "err_x": -0.0057}}
+{"t_unix": 1787722749.6571, "type": "ORIENT", "payload": {"yaw": -0.7198, "pitch": -0.3, "body": -0.78, "err_x": -0.0112}}
+{"t_unix": 1787722749.7, "type": "ORIENT", "payload": {"yaw": -0.7238, "pitch": -0.3, "body": -0.78, "err_x": -0.0132}}
+{"t_unix": 1787722749.7405, "type": "ORIENT", "payload": {"yaw": -0.7293, "pitch": -0.3, "body": -0.78, "err_x": -0.0184}}
+{"t_unix": 1787722749.7818, "type": "ORIENT", "payload": {"yaw": -0.7352, "pitch": -0.3, "body": -0.78, "err_x": -0.0197}}
+{"t_unix": 1787722749.8259, "type": "ORIENT", "payload": {"yaw": -0.7418, "pitch": -0.3, "body": -0.78, "err_x": -0.0219}}
+{"t_unix": 1787722749.8671, "type": "ORIENT", "payload": {"yaw": -0.7485, "pitch": -0.3, "body": -0.78, "err_x": -0.0223}}
+{"t_unix": 1787722749.9034, "type": "STATE", "payload": {"yaw": -0.7965, "pitch": -0.3276, "body": -0.8314}}
+{"t_unix": 1787722749.9092, "type": "ORIENT", "payload": {"yaw": -0.7552, "pitch": -0.3, "body": -0.78, "err_x": -0.0224}}
+{"t_unix": 1787722749.9496, "type": "ORIENT", "payload": {"yaw": -0.7615, "pitch": -0.3, "body": -0.78, "err_x": -0.0211}}
+{"t_unix": 1787722749.9912, "type": "ORIENT", "payload": {"yaw": -0.7683, "pitch": -0.3, "body": -0.78, "err_x": -0.0226}}
+{"t_unix": 1787722750.0319, "type": "ORIENT", "payload": {"yaw": -0.7743, "pitch": -0.3, "body": -0.78, "err_x": -0.0201}}
+{"t_unix": 1787722750.091, "type": "ORIENT", "payload": {"yaw": -0.7797, "pitch": -0.3, "body": -0.78, "err_x": -0.0179}}
+{"t_unix": 1787722750.1319, "type": "ORIENT", "payload": {"yaw": -0.7848, "pitch": -0.3, "body": -0.78, "err_x": -0.017}}
+{"t_unix": 1787722750.1751, "type": "ORIENT", "payload": {"yaw": -0.7898, "pitch": -0.3, "body": -0.78, "err_x": -0.0166}}
+{"t_unix": 1787722750.2152, "type": "ORIENT", "payload": {"yaw": -0.7943, "pitch": -0.3, "body": -0.78, "err_x": -0.0151}}
+{"t_unix": 1787722750.2578, "type": "ORIENT", "payload": {"yaw": -0.7982, "pitch": -0.3, "body": -0.78, "err_x": -0.013}}
+{"t_unix": 1787722750.3012, "type": "ORIENT", "payload": {"yaw": -0.8023, "pitch": -0.3, "body": -0.78, "err_x": -0.0136}}
+{"t_unix": 1787722750.3412, "type": "ORIENT", "payload": {"yaw": -0.8059, "pitch": -0.3, "body": -0.78, "err_x": -0.0122}}
+{"t_unix": 1787722750.383, "type": "ORIENT", "payload": {"yaw": -0.8092, "pitch": -0.3, "body": -0.78, "err_x": -0.0109}}
+{"t_unix": 1787722750.404, "type": "STATE", "payload": {"yaw": -0.8214, "pitch": -0.3245, "body": -0.8314}}
+{"t_unix": 1787722750.4265, "type": "ORIENT", "payload": {"yaw": -0.8121, "pitch": -0.3, "body": -0.78, "err_x": -0.0097}}
+{"t_unix": 1787722750.4671, "type": "ORIENT", "payload": {"yaw": -0.8152, "pitch": -0.3, "body": -0.78, "err_x": -0.0103}}
+{"t_unix": 1787722750.5078, "type": "ORIENT", "payload": {"yaw": -0.8181, "pitch": -0.3, "body": -0.78, "err_x": -0.0095}}
+{"t_unix": 1787722750.5597, "type": "ORIENT", "payload": {"yaw": -0.8202, "pitch": -0.3, "body": -0.78, "err_x": -0.0072}}
+{"t_unix": 1787722750.6076, "type": "ORIENT", "payload": {"yaw": -0.8223, "pitch": -0.3, "body": -0.78, "err_x": -0.0069}}
+{"t_unix": 1787722750.6509, "type": "ORIENT", "payload": {"yaw": -0.8245, "pitch": -0.3, "body": -0.78, "err_x": -0.0073}}
+{"t_unix": 1787722750.6931, "type": "ORIENT", "payload": {"yaw": -0.8257, "pitch": -0.3, "body": -0.78, "err_x": -0.0042}}
+{"t_unix": 1787722750.7331, "type": "ORIENT", "payload": {"yaw": -0.8268, "pitch": -0.3, "body": -0.78, "err_x": -0.0036}}
+{"t_unix": 1787722750.7758, "type": "ORIENT", "payload": {"yaw": -0.8276, "pitch": -0.3, "body": -0.78, "err_x": -0.0026}}
+{"t_unix": 1787722750.816, "type": "ORIENT", "payload": {"yaw": -0.8284, "pitch": -0.3, "body": -0.78, "err_x": -0.0026}}
+{"t_unix": 1787722750.8567, "type": "ORIENT", "payload": {"yaw": -0.8289, "pitch": -0.3, "body": -0.78, "err_x": -0.0016}}
+{"t_unix": 1787722750.8998, "type": "ORIENT", "payload": {"yaw": -0.8287, "pitch": -0.3, "body": -0.78, "err_x": 0.0004}}
+{"t_unix": 1787722750.9052, "type": "STATE", "payload": {"yaw": -0.8344, "pitch": -0.3241, "body": -0.8314}}
+{"t_unix": 1787722750.9411, "type": "ORIENT", "payload": {"yaw": -0.828, "pitch": -0.3, "body": -0.78, "err_x": 0.0024}}
+{"t_unix": 1787722750.9833, "type": "ORIENT", "payload": {"yaw": -0.8272, "pitch": -0.3, "body": -0.78, "err_x": 0.0028}}
+{"t_unix": 1787722751.0258, "type": "ORIENT", "payload": {"yaw": -0.8262, "pitch": -0.3, "body": -0.78, "err_x": 0.0034}}
+{"t_unix": 1787722751.0693, "type": "ORIENT", "payload": {"yaw": -0.8258, "pitch": -0.3, "body": -0.78, "err_x": 0.0011}}
+{"t_unix": 1787722751.126, "type": "ORIENT", "payload": {"yaw": -0.8257, "pitch": -0.3, "body": -0.78, "err_x": 0.0004}}
+{"t_unix": 1787722751.1672, "type": "ORIENT", "payload": {"yaw": -0.8264, "pitch": -0.3, "body": -0.78, "err_x": -0.0022}}
+{"t_unix": 1787722751.2084, "type": "ORIENT", "payload": {"yaw": -0.827, "pitch": -0.3, "body": -0.78, "err_x": -0.002}}
+{"t_unix": 1787722751.25, "type": "ORIENT", "payload": {"yaw": -0.8274, "pitch": -0.3, "body": -0.78, "err_x": -0.0016}}
+{"t_unix": 1787722751.2924, "type": "ORIENT", "payload": {"yaw": -0.8284, "pitch": -0.3, "body": -0.78, "err_x": -0.0033}}
+{"t_unix": 1787722751.3374, "type": "ORIENT", "payload": {"yaw": -0.8295, "pitch": -0.3, "body": -0.78, "err_x": -0.0037}}
+{"t_unix": 1787722751.3781, "type": "ORIENT", "payload": {"yaw": -0.8307, "pitch": -0.3, "body": -0.78, "err_x": -0.004}}
+{"t_unix": 1787722751.4142, "type": "STATE", "payload": {"yaw": -0.8344, "pitch": -0.3241, "body": -0.8314}}
+{"t_unix": 1787722751.4204, "type": "ORIENT", "payload": {"yaw": -0.8326, "pitch": -0.3, "body": -0.78, "err_x": -0.0063}}
+{"t_unix": 1787722751.4603, "type": "ORIENT", "payload": {"yaw": -0.8347, "pitch": -0.3, "body": -0.78, "err_x": -0.0068}}
+{"t_unix": 1787722751.504, "type": "ORIENT", "payload": {"yaw": -0.8369, "pitch": -0.3, "body": -0.78, "err_x": -0.0074}}
+{"t_unix": 1787722751.5448, "type": "ORIENT", "payload": {"yaw": -0.8394, "pitch": -0.3, "body": -0.78, "err_x": -0.0085}}
+{"t_unix": 1787722751.5915, "type": "ORIENT", "payload": {"yaw": -0.8416, "pitch": -0.3, "body": -0.78, "err_x": -0.0072}}
+{"t_unix": 1787722751.6456, "type": "ORIENT", "payload": {"yaw": -0.8439, "pitch": -0.3, "body": -0.78, "err_x": -0.0075}}
+{"t_unix": 1787722751.6881, "type": "ORIENT", "payload": {"yaw": -0.8463, "pitch": -0.3, "body": -0.78, "err_x": -0.008}}
+{"t_unix": 1787722751.7308, "type": "ORIENT", "payload": {"yaw": -0.8484, "pitch": -0.3, "body": -0.78, "err_x": -0.0072}}
+{"t_unix": 1787722751.7725, "type": "ORIENT", "payload": {"yaw": -0.8506, "pitch": -0.3, "body": -0.78, "err_x": -0.0073}}
+{"t_unix": 1787722751.813, "type": "ORIENT", "payload": {"yaw": -0.8524, "pitch": -0.3, "body": -0.78, "err_x": -0.0061}}
+{"t_unix": 1787722751.8559, "type": "ORIENT", "payload": {"yaw": -0.8532, "pitch": -0.3, "body": -0.78, "err_x": -0.0025}}
+{"t_unix": 1787722751.8966, "type": "ORIENT", "payload": {"yaw": -0.8526, "pitch": -0.3, "body": -0.78, "err_x": 0.0018}}
+{"t_unix": 1787722751.9171, "type": "STATE", "payload": {"yaw": -0.8436, "pitch": -0.3218, "body": -0.8314}}
+{"t_unix": 1787722751.9402, "type": "ORIENT", "payload": {"yaw": -0.8514, "pitch": -0.3, "body": -0.78, "err_x": 0.0041}}
+{"t_unix": 1787722751.981, "type": "ORIENT", "payload": {"yaw": -0.8488, "pitch": -0.3, "body": -0.78, "err_x": 0.0086}}
+{"t_unix": 1787722752.0231, "type": "ORIENT", "payload": {"yaw": -0.8448, "pitch": -0.3, "body": -0.78, "err_x": 0.0135}}
+{"t_unix": 1787722752.0657, "type": "ORIENT", "payload": {"yaw": -0.8401, "pitch": -0.3, "body": -0.78, "err_x": 0.0155}}
+{"t_unix": 1787722752.1064, "type": "ORIENT", "payload": {"yaw": -0.8342, "pitch": -0.3, "body": -0.78, "err_x": 0.0198}}
+{"t_unix": 1787722752.1632, "type": "ORIENT", "payload": {"yaw": -0.8286, "pitch": -0.3, "body": -0.78, "err_x": 0.0187}}
+{"t_unix": 1787722752.2049, "type": "ORIENT", "payload": {"yaw": -0.8224, "pitch": -0.3, "body": -0.78, "err_x": 0.0207}}
+{"t_unix": 1787722752.2451, "type": "ORIENT", "payload": {"yaw": -0.8155, "pitch": -0.3, "body": -0.78, "err_x": 0.0228}}
+{"t_unix": 1787722752.2871, "type": "ORIENT", "payload": {"yaw": -0.8085, "pitch": -0.3, "body": -0.78, "err_x": 0.0235}}
+{"t_unix": 1787722752.3287, "type": "ORIENT", "payload": {"yaw": -0.8014, "pitch": -0.3, "body": -0.78, "err_x": 0.0235}}
+{"t_unix": 1787722752.3698, "type": "ORIENT", "payload": {"yaw": -0.7939, "pitch": -0.3, "body": -0.78, "err_x": 0.0252}}
+{"t_unix": 1787722752.4108, "type": "ORIENT", "payload": {"yaw": -0.786, "pitch": -0.3, "body": -0.78, "err_x": 0.0262}}
+{"t_unix": 1787722752.4313, "type": "STATE", "payload": {"yaw": -0.8447, "pitch": -0.3225, "body": -0.8314}}
+{"t_unix": 1787722752.4537, "type": "ORIENT", "payload": {"yaw": -0.7786, "pitch": -0.3, "body": -0.78, "err_x": 0.0247}}
+{"t_unix": 1787722752.4959, "type": "ORIENT", "payload": {"yaw": -0.7712, "pitch": -0.3, "body": -0.78, "err_x": 0.0246}}
+{"t_unix": 1787722752.5382, "type": "ORIENT", "payload": {"yaw": -0.7641, "pitch": -0.3, "body": -0.78, "err_x": 0.0236}}
+{"t_unix": 1787722752.5775, "type": "ORIENT", "payload": {"yaw": -0.7582, "pitch": -0.3, "body": -0.78, "err_x": 0.0199}}
+{"t_unix": 1787722752.6206, "type": "ORIENT", "payload": {"yaw": -0.753, "pitch": -0.3, "body": -0.78, "err_x": 0.0171}}
+{"t_unix": 1787722752.6785, "type": "ORIENT", "payload": {"yaw": -0.7495, "pitch": -0.3, "body": -0.78, "err_x": 0.0118}}
+{"t_unix": 1787722752.7213, "type": "ORIENT", "payload": {"yaw": -0.7488, "pitch": -0.3, "body": -0.78, "err_x": 0.0025}}
+{"t_unix": 1787722752.7639, "type": "ORIENT", "payload": {"yaw": -0.7488, "pitch": -0.3, "body": -0.78, "err_x": -0.0003}}
+{"t_unix": 1787722752.8052, "type": "ORIENT", "payload": {"yaw": -0.7518, "pitch": -0.3, "body": -0.78, "err_x": -0.0098}}
+{"t_unix": 1787722752.8456, "type": "ORIENT", "payload": {"yaw": -0.7557, "pitch": -0.3, "body": -0.78, "err_x": -0.013}}
+{"t_unix": 1787722752.8898, "type": "ORIENT", "payload": {"yaw": -0.7593, "pitch": -0.3, "body": -0.78, "err_x": -0.0121}}
+{"t_unix": 1787722752.9321, "type": "ORIENT", "payload": {"yaw": -0.7627, "pitch": -0.3, "body": -0.78, "err_x": -0.0114}}
+{"t_unix": 1787722752.9373, "type": "STATE", "payload": {"yaw": -0.8219, "pitch": -0.3284, "body": -0.8314}}
+{"t_unix": 1787722752.9731, "type": "ORIENT", "payload": {"yaw": -0.766, "pitch": -0.3, "body": -0.78, "err_x": -0.0108}}
+{"t_unix": 1787722753.0133, "type": "ORIENT", "payload": {"yaw": -0.7677, "pitch": -0.3, "body": -0.78, "err_x": -0.0057}}
+{"t_unix": 1787722753.0542, "type": "ORIENT", "payload": {"yaw": -0.7682, "pitch": -0.3, "body": -0.78, "err_x": -0.0018}}
+{"t_unix": 1787722753.0969, "type": "ORIENT", "payload": {"yaw": -0.7667, "pitch": -0.3, "body": -0.78, "err_x": 0.0051}}
+{"t_unix": 1787722753.1384, "type": "ORIENT", "payload": {"yaw": -0.7617, "pitch": -0.3, "body": -0.78, "err_x": 0.0165}}
+{"t_unix": 1787722753.1946, "type": "ORIENT", "payload": {"yaw": -0.7533, "pitch": -0.3, "body": -0.78, "err_x": 0.0283}}
+{"t_unix": 1787722753.2345, "type": "ORIENT", "payload": {"yaw": -0.7368, "pitch": -0.3, "body": -0.78, "err_x": 0.0548}}
+{"t_unix": 1787722753.2748, "type": "ORIENT", "payload": {"yaw": -0.7164, "pitch": -0.3, "body": -0.78, "err_x": 0.068}}
+{"t_unix": 1787722753.3169, "type": "ORIENT", "payload": {"yaw": -0.6882, "pitch": -0.3, "body": -0.76, "err_x": 0.094}}
+{"t_unix": 1787722753.3597, "type": "ORIENT", "payload": {"yaw": -0.6552, "pitch": -0.3, "body": -0.74, "err_x": 0.11}}
+{"t_unix": 1787722753.4008, "type": "ORIENT", "payload": {"yaw": -0.6143, "pitch": -0.3, "body": -0.72, "err_x": 0.1364}}
+{"t_unix": 1787722753.441, "type": "ORIENT", "payload": {"yaw": -0.5693, "pitch": -0.3, "body": -0.7, "err_x": 0.1499}}
+{"t_unix": 1787722753.446, "type": "STATE", "payload": {"yaw": -0.8012, "pitch": -0.328, "body": -0.8283}}
+{"t_unix": 1787722753.4817, "type": "ORIENT", "payload": {"yaw": -0.5208, "pitch": -0.3, "body": -0.68, "err_x": 0.1617}}
+{"t_unix": 1787722753.5245, "type": "ORIENT", "payload": {"yaw": -0.4708, "pitch": -0.3, "body": -0.66, "err_x": 0.1709}}
+{"t_unix": 1787722754.2464, "type": "ORIENT", "payload": {"yaw": -0.4208, "pitch": -0.3, "body": -0.64, "err_x": 0.2941}}
+{"t_unix": 1787722754.2506, "type": "STATE", "payload": {"yaw": -0.6835, "pitch": -0.4429, "body": -0.7869}}
+{"t_unix": 1787722754.2824, "type": "ORIENT", "payload": {"yaw": -0.3708, "pitch": -0.3, "body": -0.62, "err_x": 0.3086}}
+{"t_unix": 1787722754.3251, "type": "ORIENT", "payload": {"yaw": -0.3208, "pitch": -0.3, "body": -0.6, "err_x": 0.3364}}
+{"t_unix": 1787722754.3669, "type": "ORIENT", "payload": {"yaw": -0.2708, "pitch": -0.3, "body": -0.58, "err_x": 0.3555}}
+{"t_unix": 1787722754.4053, "type": "ORIENT", "payload": {"yaw": -0.2208, "pitch": -0.3, "body": -0.56, "err_x": 0.3735}}
+{"t_unix": 1787722754.4449, "type": "ORIENT", "payload": {"yaw": -0.1708, "pitch": -0.3, "body": -0.54, "err_x": 0.3735}}
+{"t_unix": 1787722754.4825, "type": "ORIENT", "payload": {"yaw": -0.1208, "pitch": -0.3, "body": -0.52, "err_x": 0.3735}}
+{"t_unix": 1787722754.5244, "type": "ORIENT", "payload": {"yaw": -0.0708, "pitch": -0.3, "body": -0.5, "err_x": 0.3735}}
+{"t_unix": 1787722754.5661, "type": "ORIENT", "payload": {"yaw": -0.0208, "pitch": -0.3, "body": -0.48, "err_x": 0.4231}}
+{"t_unix": 1787722754.6072, "type": "ORIENT", "payload": {"yaw": 0.0292, "pitch": -0.3, "body": -0.46, "err_x": 0.4231}}
+{"t_unix": 1787722754.6439, "type": "ORIENT", "payload": {"yaw": 0.0792, "pitch": -0.3, "body": -0.44, "err_x": 0.4231}}
+{"t_unix": 1787722754.6871, "type": "ORIENT", "payload": {"yaw": 0.1292, "pitch": -0.3, "body": -0.42, "err_x": 0.3776}}
+{"t_unix": 1787722754.7433, "type": "ORIENT", "payload": {"yaw": 0.1792, "pitch": -0.3, "body": -0.4, "err_x": 0.3551}}
+{"t_unix": 1787722754.7636, "type": "STATE", "payload": {"yaw": -0.2128, "pitch": -0.3792, "body": -0.5768}}
+{"t_unix": 1787722754.785, "type": "ORIENT", "payload": {"yaw": 0.2292, "pitch": -0.3, "body": -0.38, "err_x": 0.3007}}
+{"t_unix": 1787722754.8294, "type": "ORIENT", "payload": {"yaw": 0.2792, "pitch": -0.3, "body": -0.36, "err_x": 0.4017}}
+{"t_unix": 1787722754.87, "type": "ORIENT", "payload": {"yaw": 0.3292, "pitch": -0.3, "body": -0.34, "err_x": 0.3419}}
+{"t_unix": 1787722754.9105, "type": "ORIENT", "payload": {"yaw": 0.3792, "pitch": -0.3, "body": -0.32, "err_x": 0.3093}}
+{"t_unix": 1787722754.9507, "type": "ORIENT", "payload": {"yaw": 0.4292, "pitch": -0.3, "body": -0.3, "err_x": 0.2839}}
+{"t_unix": 1787722754.9924, "type": "ORIENT", "payload": {"yaw": 0.4792, "pitch": -0.3, "body": -0.28, "err_x": 0.2481}}
+{"t_unix": 1787722755.0353, "type": "ORIENT", "payload": {"yaw": 0.5292, "pitch": -0.3, "body": -0.26, "err_x": 0.2303}}
+{"t_unix": 1787722755.0754, "type": "ORIENT", "payload": {"yaw": 0.5792, "pitch": -0.3, "body": -0.24, "err_x": 0.1999}}
+{"t_unix": 1787722755.1181, "type": "ORIENT", "payload": {"yaw": 0.6292, "pitch": -0.3, "body": -0.22, "err_x": 0.1728}}
+{"t_unix": 1787722755.1586, "type": "ORIENT", "payload": {"yaw": 0.6758, "pitch": -0.3, "body": -0.2, "err_x": 0.1554}}
+{"t_unix": 1787722755.199, "type": "ORIENT", "payload": {"yaw": 0.7109, "pitch": -0.3, "body": -0.18, "err_x": 0.117}}
+{"t_unix": 1787722755.2566, "type": "ORIENT", "payload": {"yaw": 0.7378, "pitch": -0.3, "body": -0.16, "err_x": 0.0896}}
+{"t_unix": 1787722755.2779, "type": "STATE", "payload": {"yaw": 0.4651, "pitch": -0.3053, "body": -0.3145}}
+{"t_unix": 1787722755.2972, "type": "ORIENT", "payload": {"yaw": 0.7507, "pitch": -0.3, "body": -0.14, "err_x": 0.043}}
+{"t_unix": 1787722755.3396, "type": "ORIENT", "payload": {"yaw": 0.7493, "pitch": -0.3, "body": -0.12, "err_x": -0.0047}}
+{"t_unix": 1787722755.3797, "type": "ORIENT", "payload": {"yaw": 0.7383, "pitch": -0.3, "body": -0.1, "err_x": -0.0365}}
+{"t_unix": 1787722755.4225, "type": "ORIENT", "payload": {"yaw": 0.7213, "pitch": -0.3, "body": -0.08, "err_x": -0.0566}}
+{"t_unix": 1787722755.4648, "type": "ORIENT", "payload": {"yaw": 0.6998, "pitch": -0.3, "body": -0.06, "err_x": -0.0717}}
+{"t_unix": 1787722755.5056, "type": "ORIENT", "payload": {"yaw": 0.673, "pitch": -0.3, "body": -0.04, "err_x": -0.0896}}
+{"t_unix": 1787722755.5458, "type": "ORIENT", "payload": {"yaw": 0.6455, "pitch": -0.3, "body": -0.02, "err_x": -0.0916}}
+{"t_unix": 1787722755.5879, "type": "ORIENT", "payload": {"yaw": 0.6102, "pitch": -0.3, "body": 0.0, "err_x": -0.1175}}
+{"t_unix": 1787722755.6301, "type": "ORIENT", "payload": {"yaw": 0.5716, "pitch": -0.3, "body": 0.02, "err_x": -0.1288}}
+{"t_unix": 1787722755.6709, "type": "ORIENT", "payload": {"yaw": 0.5275, "pitch": -0.3, "body": 0.04, "err_x": -0.1468}}
+{"t_unix": 1787722755.7113, "type": "ORIENT", "payload": {"yaw": 0.4804, "pitch": -0.3, "body": 0.06, "err_x": -0.1572}}
+{"t_unix": 1787722755.7698, "type": "ORIENT", "payload": {"yaw": 0.4304, "pitch": -0.3, "body": 0.08, "err_x": -0.1705}}
+{"t_unix": 1787722755.7904, "type": "STATE", "payload": {"yaw": 0.5469, "pitch": -0.3075, "body": -0.0736}}
+{"t_unix": 1787722755.827, "type": "ORIENT", "payload": {"yaw": 0.3804, "pitch": -0.3, "body": 0.1, "err_x": -0.1744}}
+{"t_unix": 1787722756.5475, "type": "ORIENT", "payload": {"yaw": 0.3501, "pitch": -0.3, "body": 0.12, "err_x": -0.1008}}
+{"t_unix": 1787722756.5523, "type": "STATE", "payload": {"yaw": 0.4138, "pitch": -0.3697, "body": -0.0245}}
+{"t_unix": 1787722756.5855, "type": "ORIENT", "payload": {"yaw": 0.3222, "pitch": -0.3, "body": 0.14, "err_x": -0.0932}}
+{"t_unix": 1787722756.6296, "type": "ORIENT", "payload": {"yaw": 0.3012, "pitch": -0.3, "body": 0.16, "err_x": -0.0701}}
+{"t_unix": 1787722756.6727, "type": "ORIENT", "payload": {"yaw": 0.2799, "pitch": -0.3, "body": 0.18, "err_x": -0.0708}}
+{"t_unix": 1787722756.7115, "type": "ORIENT", "payload": {"yaw": 0.258, "pitch": -0.3, "body": 0.18, "err_x": -0.0731}}
+{"t_unix": 1787722756.754, "type": "ORIENT", "payload": {"yaw": 0.2354, "pitch": -0.3, "body": 0.18, "err_x": -0.0752}}
+{"t_unix": 1787722756.8097, "type": "ORIENT", "payload": {"yaw": 0.214, "pitch": -0.3, "body": 0.18, "err_x": -0.0715}}
+{"t_unix": 1787722756.8514, "type": "ORIENT", "payload": {"yaw": 0.1981, "pitch": -0.3, "body": 0.18, "err_x": -0.0528}}
+{"t_unix": 1787722756.8949, "type": "ORIENT", "payload": {"yaw": 0.1815, "pitch": -0.3, "body": 0.18, "err_x": -0.0553}}
+{"t_unix": 1787722756.9365, "type": "ORIENT", "payload": {"yaw": 0.1716, "pitch": -0.3, "body": 0.18, "err_x": -0.0331}}
+{"t_unix": 1787722756.9764, "type": "ORIENT", "payload": {"yaw": 0.1749, "pitch": -0.3, "body": 0.18, "err_x": 0.0108}}
+{"t_unix": 1787722757.0184, "type": "ORIENT", "payload": {"yaw": 0.1936, "pitch": -0.3, "body": 0.18, "err_x": 0.0625}}
+{"t_unix": 1787722757.0544, "type": "STATE", "payload": {"yaw": 0.1385, "pitch": -0.415, "body": 0.0721}}
+{"t_unix": 1787722757.0602, "type": "ORIENT", "payload": {"yaw": 0.2222, "pitch": -0.3, "body": 0.18, "err_x": 0.0953}}
+{"t_unix": 1787722757.1012, "type": "ORIENT", "payload": {"yaw": 0.2607, "pitch": -0.3, "body": 0.2, "err_x": 0.1285}}
+{"t_unix": 1787722757.1415, "type": "ORIENT", "payload": {"yaw": 0.3031, "pitch": -0.3, "body": 0.22, "err_x": 0.1413}}
+{"t_unix": 1787722757.1822, "type": "ORIENT", "payload": {"yaw": 0.347, "pitch": -0.3, "body": 0.24, "err_x": 0.1461}}
+{"t_unix": 1787722757.2242, "type": "ORIENT", "payload": {"yaw": 0.3882, "pitch": -0.3, "body": 0.26, "err_x": 0.1376}}
+{"t_unix": 1787722757.2666, "type": "ORIENT", "payload": {"yaw": 0.4278, "pitch": -0.3, "body": 0.28, "err_x": 0.1318}}
+{"t_unix": 1787722757.3231, "type": "ORIENT", "payload": {"yaw": 0.4653, "pitch": -0.3, "body": 0.3, "err_x": 0.125}}
+{"t_unix": 1787722757.3642, "type": "ORIENT", "payload": {"yaw": 0.5046, "pitch": -0.3, "body": 0.32, "err_x": 0.1309}}
+{"t_unix": 1787722757.4076, "type": "ORIENT", "payload": {"yaw": 0.5387, "pitch": -0.3, "body": 0.34, "err_x": 0.1137}}
+{"t_unix": 1787722757.4475, "type": "ORIENT", "payload": {"yaw": 0.5691, "pitch": -0.3, "body": 0.36, "err_x": 0.1016}}
+{"t_unix": 1787722757.4894, "type": "ORIENT", "payload": {"yaw": 0.6191, "pitch": -0.3, "body": 0.38, "err_x": 0.2012}}
+{"t_unix": 1787722757.5319, "type": "ORIENT", "payload": {"yaw": 0.6592, "pitch": -0.3, "body": 0.4, "err_x": 0.1335}}
+{"t_unix": 1787722757.568, "type": "STATE", "payload": {"yaw": 0.3794, "pitch": -0.4163, "body": 0.2117}}
+{"t_unix": 1787722757.5727, "type": "ORIENT", "payload": {"yaw": 0.6549, "pitch": -0.3, "body": 0.42, "err_x": -0.0143}}
+{"t_unix": 1787722757.613, "type": "ORIENT", "payload": {"yaw": 0.6482, "pitch": -0.3, "body": 0.44, "err_x": -0.0223}}
+{"t_unix": 1787722757.6553, "type": "ORIENT", "payload": {"yaw": 0.6354, "pitch": -0.3, "body": 0.46, "err_x": -0.0427}}
+{"t_unix": 1787722757.6974, "type": "ORIENT", "payload": {"yaw": 0.6186, "pitch": -0.3, "body": 0.48, "err_x": -0.056}}
+{"t_unix": 1787722757.7405, "type": "ORIENT", "payload": {"yaw": 0.5961, "pitch": -0.3, "body": 0.5, "err_x": -0.075}}
+{"t_unix": 1787722757.7765, "type": "ORIENT", "payload": {"yaw": 0.6304, "pitch": -0.3, "body": 0.52, "err_x": 0.1144}}
+{"t_unix": 1787722757.8342, "type": "ORIENT", "payload": {"yaw": 0.5993, "pitch": -0.3, "body": 0.52, "err_x": -0.1039}}
+{"t_unix": 1787722758.5584, "type": "ORIENT", "payload": {"yaw": 0.56, "pitch": -0.2895, "body": 0.52, "err_x": -0.1308}}
+{"t_unix": 1787722758.563, "type": "STATE", "payload": {"yaw": 0.4945, "pitch": -0.4645, "body": 0.3513}}
+{"t_unix": 1787722758.5707, "type": "ORIENT", "payload": {"yaw": 0.5163, "pitch": -0.2797, "body": 0.52, "err_x": -0.1459}}
+{"t_unix": 1787722758.6055, "type": "ORIENT", "payload": {"yaw": 0.4738, "pitch": -0.2682, "body": 0.52, "err_x": -0.1417}}
+{"t_unix": 1787722758.6617, "type": "ORIENT", "payload": {"yaw": 0.4298, "pitch": -0.2542, "body": 0.5, "err_x": -0.1467}}
+{"t_unix": 1787722758.7054, "type": "ORIENT", "payload": {"yaw": 0.3798, "pitch": -0.2431, "body": 0.48, "err_x": -0.1895}}
+{"t_unix": 1787722758.7454, "type": "ORIENT", "payload": {"yaw": 0.3298, "pitch": -0.2333, "body": 0.46, "err_x": -0.2037}}
+{"t_unix": 1787722758.7842, "type": "ORIENT", "payload": {"yaw": 0.2798, "pitch": -0.2227, "body": 0.44, "err_x": -0.2067}}
+{"t_unix": 1787722758.8273, "type": "ORIENT", "payload": {"yaw": 0.2298, "pitch": -0.2081, "body": 0.42, "err_x": -0.2125}}
+{"t_unix": 1787722758.8834, "type": "ORIENT", "payload": {"yaw": 0.1798, "pitch": -0.1954, "body": 0.4, "err_x": -0.2288}}
+{"t_unix": 1787722758.9255, "type": "ORIENT", "payload": {"yaw": 0.1298, "pitch": -0.1879, "body": 0.38, "err_x": -0.2577}}
+{"t_unix": 1787722758.9684, "type": "ORIENT", "payload": {"yaw": 0.0798, "pitch": -0.1813, "body": 0.36, "err_x": -0.2229}}
+{"t_unix": 1787722759.0086, "type": "ORIENT", "payload": {"yaw": 0.0298, "pitch": -0.1767, "body": 0.34, "err_x": -0.1764}}
+{"t_unix": 1787722759.0505, "type": "ORIENT", "payload": {"yaw": -0.0017, "pitch": -0.1782, "body": 0.32, "err_x": -0.1048}}
+{"t_unix": 1787722759.0713, "type": "STATE", "payload": {"yaw": 0.1291, "pitch": -0.2678, "body": 0.3543}}
+{"t_unix": 1787722759.0953, "type": "ORIENT", "payload": {"yaw": -0.0228, "pitch": -0.1838, "body": 0.3, "err_x": -0.0706}}
+{"t_unix": 1787722759.1365, "type": "ORIENT", "payload": {"yaw": -0.0314, "pitch": -0.1927, "body": 0.28, "err_x": -0.0286}}
+{"t_unix": 1787722759.1761, "type": "ORIENT", "payload": {"yaw": -0.0344, "pitch": -0.2018, "body": 0.26, "err_x": -0.01}}
+{"t_unix": 1787722759.2165, "type": "ORIENT", "payload": {"yaw": -0.036, "pitch": -0.212, "body": 0.24, "err_x": -0.0051}}
+{"t_unix": 1787722759.2593, "type": "ORIENT", "payload": {"yaw": -0.0377, "pitch": -0.2217, "body": 0.22, "err_x": -0.0059}}
+{"t_unix": 1787722759.3165, "type": "ORIENT", "payload": {"yaw": -0.0401, "pitch": -0.2307, "body": 0.2, "err_x": -0.0079}}
+{"t_unix": 1787722759.359, "type": "ORIENT", "payload": {"yaw": -0.0401, "pitch": -0.2307, "body": 0.18, "err_x": -0.0171}}
+{"t_unix": 1787722759.4159, "type": "ORIENT", "payload": {"yaw": -0.0401, "pitch": -0.2307, "body": 0.16, "err_x": -0.0205}}
+{"t_unix": 1787722759.4589, "type": "ORIENT", "payload": {"yaw": -0.0401, "pitch": -0.2307, "body": 0.14, "err_x": -0.0246}}
+{"t_unix": 1787722759.4998, "type": "ORIENT", "payload": {"yaw": -0.0401, "pitch": -0.2307, "body": 0.12, "err_x": -0.0279}}
+{"t_unix": 1787722759.5427, "type": "ORIENT", "payload": {"yaw": -0.0401, "pitch": -0.2307, "body": 0.1, "err_x": -0.0343}}
+{"t_unix": 1787722759.5798, "type": "STATE", "payload": {"yaw": 0.0821, "pitch": -0.237, "body": 0.3068}}
+{"t_unix": 1787722759.5845, "type": "ORIENT", "payload": {"yaw": -0.0401, "pitch": -0.2307, "body": 0.08, "err_x": -0.0381}}
+{"t_unix": 1787722759.6238, "type": "ORIENT", "payload": {"yaw": -0.0644, "pitch": -0.233, "body": 0.06, "err_x": -0.0811}}
+{"t_unix": 1787722759.6661, "type": "ORIENT", "payload": {"yaw": -0.0892, "pitch": -0.2344, "body": 0.04, "err_x": -0.0825}}
+{"t_unix": 1787722759.7064, "type": "ORIENT", "payload": {"yaw": -0.0392, "pitch": -0.2777, "body": 0.04, "err_x": 0.4607}}
+{"t_unix": 1787722759.7471, "type": "ORIENT", "payload": {"yaw": -0.0631, "pitch": -0.2779, "body": 0.02, "err_x": -0.0798}}
+{"t_unix": 1787722759.7902, "type": "ORIENT", "payload": {"yaw": -0.0831, "pitch": -0.2787, "body": 0.0, "err_x": -0.0667}}
+{"t_unix": 1787722759.8306, "type": "ORIENT", "payload": {"yaw": -0.0994, "pitch": -0.2791, "body": -0.02, "err_x": -0.0542}}
+{"t_unix": 1787722759.8733, "type": "ORIENT", "payload": {"yaw": -0.1117, "pitch": -0.2765, "body": -0.04, "err_x": -0.0409}}
+{"t_unix": 1787722759.9289, "type": "ORIENT", "payload": {"yaw": -0.1243, "pitch": -0.2701, "body": -0.06, "err_x": -0.0421}}
+{"t_unix": 1787722759.9701, "type": "ORIENT", "payload": {"yaw": -0.1363, "pitch": -0.2617, "body": -0.06, "err_x": -0.0401}}
+{"t_unix": 1787722760.0103, "type": "ORIENT", "payload": {"yaw": -0.1466, "pitch": -0.2515, "body": -0.08, "err_x": -0.0343}}
+{"t_unix": 1787722760.052, "type": "ORIENT", "payload": {"yaw": -0.154, "pitch": -0.2409, "body": -0.08, "err_x": -0.0247}}
+{"t_unix": 1787722760.0881, "type": "STATE", "payload": {"yaw": -0.0307, "pitch": -0.3033, "body": 0.0552}}
+{"t_unix": 1787722760.0943, "type": "ORIENT", "payload": {"yaw": -0.159, "pitch": -0.2307, "body": -0.08, "err_x": -0.0165}}
+{"t_unix": 1787722760.1351, "type": "ORIENT", "payload": {"yaw": -0.1616, "pitch": -0.2208, "body": -0.1, "err_x": -0.0087}}
+{"t_unix": 1787722760.1757, "type": "ORIENT", "payload": {"yaw": -0.1622, "pitch": -0.2109, "body": -0.1, "err_x": -0.0022}}
+{"t_unix": 1787722760.2186, "type": "ORIENT", "payload": {"yaw": -0.161, "pitch": -0.2008, "body": -0.1, "err_x": 0.004}}
+{"t_unix": 1787722760.2604, "type": "ORIENT", "payload": {"yaw": -0.1577, "pitch": -0.1909, "body": -0.1, "err_x": 0.011}}
+{"t_unix": 1787722760.3012, "type": "ORIENT", "payload": {"yaw": -0.1539, "pitch": -0.1816, "body": -0.1, "err_x": 0.0127}}
+{"t_unix": 1787722760.3415, "type": "ORIENT", "payload": {"yaw": -0.151, "pitch": -0.1731, "body": -0.1, "err_x": 0.0097}}
+{"t_unix": 1787722760.3821, "type": "ORIENT", "payload": {"yaw": -0.1467, "pitch": -0.1644, "body": -0.1, "err_x": 0.0145}}
+{"t_unix": 1787722760.4401, "type": "ORIENT", "payload": {"yaw": -0.1417, "pitch": -0.155, "body": -0.1, "err_x": 0.0164}}
+{"t_unix": 1787722760.4815, "type": "ORIENT", "payload": {"yaw": -0.1378, "pitch": -0.1464, "body": -0.1, "err_x": 0.0133}}
+{"t_unix": 1787722760.5231, "type": "ORIENT", "payload": {"yaw": -0.1336, "pitch": -0.138, "body": -0.1, "err_x": 0.014}}
+{"t_unix": 1787722760.5674, "type": "ORIENT", "payload": {"yaw": -0.1303, "pitch": -0.1291, "body": -0.1, "err_x": 0.0109}}
+{"t_unix": 1787722760.5893, "type": "STATE", "payload": {"yaw": -0.0763, "pitch": -0.271, "body": -0.0261}}
+{"t_unix": 1787722760.6062, "type": "ORIENT", "payload": {"yaw": -0.1292, "pitch": -0.121, "body": -0.1, "err_x": 0.0037}}
+{"t_unix": 1787722761.0986, "type": "STATE", "payload": {"yaw": -0.0522, "pitch": -0.2432, "body": -0.0261}}
+{"t_unix": 1787722761.3841, "type": "ORIENT", "payload": {"yaw": -0.1148, "pitch": -0.1165, "body": -0.1, "err_x": 0.048}}
+{"t_unix": 1787722761.4262, "type": "ORIENT", "payload": {"yaw": -0.1007, "pitch": -0.112, "body": -0.1, "err_x": 0.0468}}
+{"t_unix": 1787722761.4821, "type": "ORIENT", "payload": {"yaw": -0.0847, "pitch": -0.1088, "body": -0.1, "err_x": 0.0534}}
+{"t_unix": 1787722761.5239, "type": "ORIENT", "payload": {"yaw": -0.0716, "pitch": -0.1069, "body": -0.1, "err_x": 0.0436}}
+{"t_unix": 1787722761.5665, "type": "ORIENT", "payload": {"yaw": -0.0542, "pitch": -0.1066, "body": -0.1, "err_x": 0.058}}
+{"t_unix": 1787722761.6026, "type": "STATE", "payload": {"yaw": -0.025, "pitch": -0.23, "body": -0.0261}}
+{"t_unix": 1787722761.6066, "type": "ORIENT", "payload": {"yaw": -0.0377, "pitch": -0.1066, "body": -0.1, "err_x": 0.055}}
+{"t_unix": 1787722761.6475, "type": "ORIENT", "payload": {"yaw": -0.0215, "pitch": -0.1074, "body": -0.1, "err_x": 0.054}}
+{"t_unix": 1787722761.6902, "type": "ORIENT", "payload": {"yaw": -0.0079, "pitch": -0.1107, "body": -0.08, "err_x": 0.0453}}
+{"t_unix": 1787722761.7302, "type": "ORIENT", "payload": {"yaw": 0.0048, "pitch": -0.114, "body": -0.06, "err_x": 0.0425}}
+{"t_unix": 1787722761.8573, "type": "ORIENT", "payload": {"yaw": 0.0103, "pitch": -0.122, "body": -0.06, "err_x": 0.0184}}
+{"t_unix": 1787722761.8999, "type": "ORIENT", "payload": {"yaw": 0.0162, "pitch": -0.1305, "body": -0.06, "err_x": 0.0195}}
+{"t_unix": 1787722762.0548, "type": "ORIENT", "payload": {"yaw": 0.0185, "pitch": -0.1401, "body": -0.06, "err_x": 0.0076}}
+{"t_unix": 1787722762.0963, "type": "ORIENT", "payload": {"yaw": 0.0206, "pitch": -0.15, "body": -0.04, "err_x": 0.007}}
+{"t_unix": 1787722762.1197, "type": "STATE", "payload": {"yaw": 0.0325, "pitch": -0.2027, "body": -0.0261}}
+{"t_unix": 1787722762.1412, "type": "ORIENT", "payload": {"yaw": 0.0218, "pitch": -0.1604, "body": -0.04, "err_x": 0.0041}}
+{"t_unix": 1787722762.1817, "type": "ORIENT", "payload": {"yaw": 0.0203, "pitch": -0.1717, "body": -0.04, "err_x": -0.0049}}
+{"t_unix": 1787722762.224, "type": "ORIENT", "payload": {"yaw": 0.0166, "pitch": -0.1844, "body": -0.04, "err_x": -0.0125}}
+{"t_unix": 1787722762.2646, "type": "ORIENT", "payload": {"yaw": 0.0122, "pitch": -0.1983, "body": -0.04, "err_x": -0.0146}}
+{"t_unix": 1787722762.305, "type": "ORIENT", "payload": {"yaw": 0.0066, "pitch": -0.2132, "body": -0.04, "err_x": -0.0186}}
+{"t_unix": 1787722762.3447, "type": "ORIENT", "payload": {"yaw": 0.0002, "pitch": -0.2275, "body": -0.04, "err_x": -0.0213}}
+{"t_unix": 1787722762.3866, "type": "ORIENT", "payload": {"yaw": -0.0068, "pitch": -0.2424, "body": -0.04, "err_x": -0.0235}}
+{"t_unix": 1787722762.429, "type": "ORIENT", "payload": {"yaw": -0.0126, "pitch": -0.2586, "body": -0.04, "err_x": -0.0193}}
+{"t_unix": 1787722762.4695, "type": "ORIENT", "payload": {"yaw": -0.0203, "pitch": -0.2741, "body": -0.04, "err_x": -0.0256}}
+{"t_unix": 1787722762.5257, "type": "ORIENT", "payload": {"yaw": -0.0272, "pitch": -0.2893, "body": -0.04, "err_x": -0.0231}}
+{"t_unix": 1787722762.5661, "type": "ORIENT", "payload": {"yaw": -0.0316, "pitch": -0.3, "body": -0.04, "err_x": -0.0144}}
+{"t_unix": 1787722762.6063, "type": "ORIENT", "payload": {"yaw": -0.0339, "pitch": -0.3, "body": -0.04, "err_x": -0.0077}}
+{"t_unix": 1787722762.6272, "type": "STATE", "payload": {"yaw": -0.0153, "pitch": -0.2836, "body": -0.0261}}
+{"t_unix": 1787722763.0901, "type": "ORIENT", "payload": {"yaw": -0.0203, "pitch": -0.3, "body": -0.04, "err_x": 0.0452}}
+{"t_unix": 1787722763.1383, "type": "ORIENT", "payload": {"yaw": -0.0058, "pitch": -0.3, "body": -0.04, "err_x": 0.0485}}
+{"t_unix": 1787722763.1441, "type": "STATE", "payload": {"yaw": -0.014, "pitch": -0.3089, "body": -0.0261}}
+{"t_unix": 1787722763.189, "type": "ORIENT", "payload": {"yaw": 0.0098, "pitch": -0.3, "body": -0.04, "err_x": 0.0518}}
+{"t_unix": 1787722763.2319, "type": "ORIENT", "payload": {"yaw": 0.026, "pitch": -0.3, "body": -0.04, "err_x": 0.054}}
+{"t_unix": 1787722763.2751, "type": "ORIENT", "payload": {"yaw": 0.0427, "pitch": -0.3, "body": -0.02, "err_x": 0.0556}}
+{"t_unix": 1787722763.316, "type": "ORIENT", "payload": {"yaw": 0.0591, "pitch": -0.3, "body": -0.02, "err_x": 0.0548}}
+{"t_unix": 1787722763.3579, "type": "ORIENT", "payload": {"yaw": 0.0754, "pitch": -0.3, "body": 0.0, "err_x": 0.0543}}
+{"t_unix": 1787722763.4019, "type": "ORIENT", "payload": {"yaw": 0.0891, "pitch": -0.3, "body": 0.02, "err_x": 0.0457}}
+{"t_unix": 1787722763.4419, "type": "ORIENT", "payload": {"yaw": 0.1024, "pitch": -0.3, "body": 0.04, "err_x": 0.0443}}
+{"t_unix": 1787722763.659, "type": "STATE", "payload": {"yaw": 0.0527, "pitch": -0.3383, "body": -0.0138}}
+{"t_unix": 1787722764.0179, "type": "ORIENT", "payload": {"yaw": 0.0996, "pitch": -0.3, "body": 0.04, "err_x": -0.0093}}
+{"t_unix": 1787722764.0763, "type": "ORIENT", "payload": {"yaw": 0.0962, "pitch": -0.3, "body": 0.04, "err_x": -0.0114}}
+{"t_unix": 1787722764.1188, "type": "ORIENT", "payload": {"yaw": 0.0903, "pitch": -0.3, "body": 0.04, "err_x": -0.0196}}
+{"t_unix": 1787722764.1614, "type": "ORIENT", "payload": {"yaw": 0.0836, "pitch": -0.3, "body": 0.04, "err_x": -0.0222}}
+{"t_unix": 1787722764.1663, "type": "STATE", "payload": {"yaw": 0.0525, "pitch": -0.3371, "body": -0.0138}}
+{"t_unix": 1787722764.2019, "type": "ORIENT", "payload": {"yaw": 0.0756, "pitch": -0.3, "body": 0.04, "err_x": -0.0267}}
+{"t_unix": 1787722764.2422, "type": "ORIENT", "payload": {"yaw": 0.0668, "pitch": -0.3, "body": 0.04, "err_x": -0.0293}}
+{"t_unix": 1787722764.284, "type": "ORIENT", "payload": {"yaw": 0.057, "pitch": -0.3, "body": 0.04, "err_x": -0.0329}}
+{"t_unix": 1787722764.3269, "type": "ORIENT", "payload": {"yaw": 0.0473, "pitch": -0.3, "body": 0.04, "err_x": -0.0324}}
+{"t_unix": 1787722764.3698, "type": "ORIENT", "payload": {"yaw": 0.0383, "pitch": -0.3, "body": 0.04, "err_x": -0.0299}}
+{"t_unix": 1787722764.4125, "type": "ORIENT", "payload": {"yaw": 0.0294, "pitch": -0.3, "body": 0.04, "err_x": -0.0295}}
+{"t_unix": 1787722764.4552, "type": "ORIENT", "payload": {"yaw": 0.0226, "pitch": -0.3, "body": 0.04, "err_x": -0.0227}}
+{"t_unix": 1787722764.4961, "type": "ORIENT", "payload": {"yaw": 0.0161, "pitch": -0.3, "body": 0.04, "err_x": -0.0218}}
+{"t_unix": 1787722764.5384, "type": "ORIENT", "payload": {"yaw": 0.0115, "pitch": -0.3, "body": 0.04, "err_x": -0.0152}}
+{"t_unix": 1787722764.5931, "type": "ORIENT", "payload": {"yaw": 0.008, "pitch": -0.3, "body": 0.04, "err_x": -0.0118}}
+{"t_unix": 1787722764.6339, "type": "ORIENT", "payload": {"yaw": 0.0061, "pitch": -0.3, "body": 0.04, "err_x": -0.0064}}
+{"t_unix": 1787722764.6697, "type": "STATE", "payload": {"yaw": 0.0121, "pitch": -0.3319, "body": -0.0138}}
+{"t_unix": 1787722764.6744, "type": "ORIENT", "payload": {"yaw": 0.0053, "pitch": -0.3, "body": 0.04, "err_x": -0.0026}}
+{"t_unix": 1787722764.7155, "type": "ORIENT", "payload": {"yaw": 0.0053, "pitch": -0.3, "body": 0.04, "err_x": -0.0001}}
+{"t_unix": 1787722764.7589, "type": "ORIENT", "payload": {"yaw": 0.0072, "pitch": -0.3, "body": 0.04, "err_x": 0.0065}}
+{"t_unix": 1787722764.8024, "type": "ORIENT", "payload": {"yaw": 0.0122, "pitch": -0.3, "body": 0.04, "err_x": 0.0165}}
+{"t_unix": 1787722764.8443, "type": "ORIENT", "payload": {"yaw": 0.0179, "pitch": -0.3, "body": 0.04, "err_x": 0.0192}}
+{"t_unix": 1787722764.8833, "type": "ORIENT", "payload": {"yaw": 0.0259, "pitch": -0.3, "body": 0.04, "err_x": 0.0265}}
+{"t_unix": 1787722764.9259, "type": "ORIENT", "payload": {"yaw": 0.0353, "pitch": -0.3, "body": 0.04, "err_x": 0.0313}}
+{"t_unix": 1787722764.9665, "type": "ORIENT", "payload": {"yaw": 0.0468, "pitch": -0.3, "body": 0.04, "err_x": 0.0385}}
+{"t_unix": 1787722765.007, "type": "ORIENT", "payload": {"yaw": 0.0596, "pitch": -0.3, "body": 0.04, "err_x": 0.0428}}
+{"t_unix": 1787722765.0479, "type": "ORIENT", "payload": {"yaw": 0.0731, "pitch": -0.3, "body": 0.04, "err_x": 0.045}}
+{"t_unix": 1787722765.1067, "type": "ORIENT", "payload": {"yaw": 0.0879, "pitch": -0.3, "body": 0.04, "err_x": 0.0493}}
+{"t_unix": 1787722765.1478, "type": "ORIENT", "payload": {"yaw": 0.1024, "pitch": -0.3, "body": 0.04, "err_x": 0.0483}}
+{"t_unix": 1787722765.1852, "type": "STATE", "payload": {"yaw": 0.0313, "pitch": -0.3339, "body": -0.0138}}
+{"t_unix": 1787722765.1897, "type": "ORIENT", "payload": {"yaw": 0.1157, "pitch": -0.3, "body": 0.04, "err_x": 0.0441}}
+{"t_unix": 1787722765.2317, "type": "ORIENT", "payload": {"yaw": 0.1281, "pitch": -0.3, "body": 0.06, "err_x": 0.0416}}
+{"t_unix": 1787722765.2728, "type": "ORIENT", "payload": {"yaw": 0.1369, "pitch": -0.3, "body": 0.06, "err_x": 0.0292}}
+{"t_unix": 1787722765.3128, "type": "ORIENT", "payload": {"yaw": 0.1462, "pitch": -0.3, "body": 0.08, "err_x": 0.0311}}
+{"t_unix": 1787722765.3548, "type": "ORIENT", "payload": {"yaw": 0.1506, "pitch": -0.3, "body": 0.08, "err_x": 0.0146}}
+{"t_unix": 1787722765.3979, "type": "ORIENT", "payload": {"yaw": 0.153, "pitch": -0.3, "body": 0.08, "err_x": 0.0079}}
+{"t_unix": 1787722765.4544, "type": "ORIENT", "payload": {"yaw": 0.1567, "pitch": -0.3, "body": 0.08, "err_x": 0.0125}}
+{"t_unix": 1787722765.4964, "type": "ORIENT", "payload": {"yaw": 0.1537, "pitch": -0.3, "body": 0.08, "err_x": -0.0102}}
+{"t_unix": 1787722765.5389, "type": "ORIENT", "payload": {"yaw": 0.1481, "pitch": -0.3, "body": 0.08, "err_x": -0.0187}}
+{"t_unix": 1787722766.259, "type": "ORIENT", "payload": {"yaw": 0.1316, "pitch": -0.3, "body": 0.08, "err_x": -0.055}}
+{"t_unix": 1787722766.2633, "type": "STATE", "payload": {"yaw": 0.0805, "pitch": -0.4566, "body": -0.0061}}
+{"t_unix": 1787722766.2937, "type": "ORIENT", "payload": {"yaw": 0.1154, "pitch": -0.3, "body": 0.08, "err_x": -0.0539}}
+{"t_unix": 1787722766.3373, "type": "ORIENT", "payload": {"yaw": 0.1048, "pitch": -0.3, "body": 0.08, "err_x": -0.0354}}
+{"t_unix": 1787722766.375, "type": "ORIENT", "payload": {"yaw": 0.0965, "pitch": -0.3, "body": 0.08, "err_x": -0.0275}}
+{"t_unix": 1787722766.4167, "type": "ORIENT", "payload": {"yaw": 0.0848, "pitch": -0.3, "body": 0.08, "err_x": -0.039}}
+{"t_unix": 1787722766.4574, "type": "ORIENT", "payload": {"yaw": 0.0746, "pitch": -0.3, "body": 0.08, "err_x": -0.034}}
+{"t_unix": 1787722766.5007, "type": "ORIENT", "payload": {"yaw": 0.0646, "pitch": -0.3, "body": 0.08, "err_x": -0.0335}}
+{"t_unix": 1787722766.5416, "type": "ORIENT", "payload": {"yaw": 0.0564, "pitch": -0.3, "body": 0.08, "err_x": -0.0273}}
+{"t_unix": 1787722766.5832, "type": "ORIENT", "payload": {"yaw": 0.0466, "pitch": -0.3, "body": 0.08, "err_x": -0.0326}}
+{"t_unix": 1787722766.6413, "type": "ORIENT", "payload": {"yaw": 0.0362, "pitch": -0.3, "body": 0.08, "err_x": -0.0348}}
+{"t_unix": 1787722766.6832, "type": "ORIENT", "payload": {"yaw": 0.0312, "pitch": -0.3, "body": 0.08, "err_x": -0.0166}}
+{"t_unix": 1787722766.726, "type": "ORIENT", "payload": {"yaw": 0.0272, "pitch": -0.3, "body": 0.08, "err_x": -0.0134}}
+{"t_unix": 1787722766.7668, "type": "ORIENT", "payload": {"yaw": 0.0258, "pitch": -0.3, "body": 0.08, "err_x": -0.0045}}
+{"t_unix": 1787722766.7714, "type": "STATE", "payload": {"yaw": 0.0287, "pitch": -0.4356, "body": 0.0061}}
+{"t_unix": 1787722766.807, "type": "ORIENT", "payload": {"yaw": 0.0254, "pitch": -0.3, "body": 0.08, "err_x": -0.0014}}
+{"t_unix": 1787722766.8481, "type": "ORIENT", "payload": {"yaw": 0.025, "pitch": -0.3, "body": 0.08, "err_x": -0.0014}}
+{"t_unix": 1787722766.8909, "type": "ORIENT", "payload": {"yaw": 0.0247, "pitch": -0.3, "body": 0.08, "err_x": -0.001}}
+{"t_unix": 1787722766.932, "type": "ORIENT", "payload": {"yaw": 0.0249, "pitch": -0.3, "body": 0.08, "err_x": 0.0008}}
+{"t_unix": 1787722766.9754, "type": "ORIENT", "payload": {"yaw": 0.0252, "pitch": -0.3, "body": 0.08, "err_x": 0.001}}
+{"t_unix": 1787722767.0178, "type": "ORIENT", "payload": {"yaw": 0.0251, "pitch": -0.3, "body": 0.08, "err_x": -0.0004}}
+{"t_unix": 1787722767.0601, "type": "ORIENT", "payload": {"yaw": 0.0243, "pitch": -0.3, "body": 0.08, "err_x": -0.0025}}
+{"t_unix": 1787722767.1005, "type": "ORIENT", "payload": {"yaw": 0.0236, "pitch": -0.3, "body": 0.08, "err_x": -0.0023}}
+{"t_unix": 1787722767.1572, "type": "ORIENT", "payload": {"yaw": 0.0229, "pitch": -0.3, "body": 0.08, "err_x": -0.0024}}
+{"t_unix": 1787722767.1982, "type": "ORIENT", "payload": {"yaw": 0.0225, "pitch": -0.3, "body": 0.08, "err_x": -0.0015}}
+{"t_unix": 1787722767.239, "type": "ORIENT", "payload": {"yaw": 0.0219, "pitch": -0.3, "body": 0.08, "err_x": -0.002}}
+{"t_unix": 1787722767.2746, "type": "STATE", "payload": {"yaw": 0.0218, "pitch": -0.4341, "body": 0.0061}}
+{"t_unix": 1787722767.2801, "type": "ORIENT", "payload": {"yaw": 0.0209, "pitch": -0.3, "body": 0.08, "err_x": -0.0034}}
+{"t_unix": 1787722767.3221, "type": "ORIENT", "payload": {"yaw": 0.0206, "pitch": -0.3, "body": 0.08, "err_x": -0.0007}}
+{"t_unix": 1787722767.3643, "type": "ORIENT", "payload": {"yaw": 0.0191, "pitch": -0.3, "body": 0.08, "err_x": -0.0052}}
+{"t_unix": 1787722767.4049, "type": "ORIENT", "payload": {"yaw": 0.0166, "pitch": -0.3, "body": 0.08, "err_x": -0.0084}}
+{"t_unix": 1787722767.4447, "type": "ORIENT", "payload": {"yaw": 0.0139, "pitch": -0.3, "body": 0.08, "err_x": -0.0088}}
+{"t_unix": 1787722767.4859, "type": "ORIENT", "payload": {"yaw": 0.0121, "pitch": -0.3, "body": 0.08, "err_x": -0.0061}}
+{"t_unix": 1787722767.5285, "type": "ORIENT", "payload": {"yaw": 0.0093, "pitch": -0.3, "body": 0.08, "err_x": -0.0094}}
+{"t_unix": 1787722768.2486, "type": "STATE", "payload": {"yaw": -0.0063, "pitch": -0.5316, "body": 0.0015}}
+{"t_unix": 1787722768.942, "type": "STATE", "payload": {"yaw": -0.0296, "pitch": -0.56, "body": -0.0015}}
+{"t_unix": 1787722769.4531, "type": "STATE", "payload": {"yaw": -0.0333, "pitch": -0.5608, "body": -0.0015}}
+{"t_unix": 1787722769.967, "type": "STATE", "payload": {"yaw": -0.0342, "pitch": -0.5631, "body": -0.0015}}
+{"t_unix": 1787722770.0373, "type": "ORIENT", "payload": {"yaw": 0.0068, "pitch": -0.3, "body": 0.08, "err_x": -0.0084}}
+{"t_unix": 1787722770.0865, "type": "ORIENT", "payload": {"yaw": 0.0047, "pitch": -0.3, "body": 0.08, "err_x": -0.0067}}
+{"t_unix": 1787722770.1313, "type": "ORIENT", "payload": {"yaw": 0.0041, "pitch": -0.3, "body": 0.08, "err_x": -0.0021}}
+{"t_unix": 1787722770.1792, "type": "ORIENT", "payload": {"yaw": 0.0054, "pitch": -0.3, "body": 0.08, "err_x": 0.0042}}
+{"t_unix": 1787722770.226, "type": "ORIENT", "payload": {"yaw": 0.0096, "pitch": -0.3, "body": 0.08, "err_x": 0.0141}}
+{"t_unix": 1787722770.2687, "type": "ORIENT", "payload": {"yaw": 0.0165, "pitch": -0.3, "body": 0.08, "err_x": 0.0229}}
+{"t_unix": 1787722770.3233, "type": "ORIENT", "payload": {"yaw": 0.0277, "pitch": -0.3, "body": 0.08, "err_x": 0.0375}}
+{"t_unix": 1787722770.3643, "type": "ORIENT", "payload": {"yaw": 0.0457, "pitch": -0.3, "body": 0.08, "err_x": 0.0599}}
+{"t_unix": 1787722770.4086, "type": "ORIENT", "payload": {"yaw": 0.0695, "pitch": -0.3, "body": 0.08, "err_x": 0.0795}}
+{"t_unix": 1787722770.45, "type": "ORIENT", "payload": {"yaw": 0.0985, "pitch": -0.3, "body": 0.08, "err_x": 0.0965}}
+{"t_unix": 1787722770.4706, "type": "STATE", "payload": {"yaw": -0.0201, "pitch": -0.4718, "body": 0.0184}}
+{"t_unix": 1787722770.4906, "type": "ORIENT", "payload": {"yaw": 0.1367, "pitch": -0.3, "body": 0.08, "err_x": 0.1273}}
+{"t_unix": 1787722770.5319, "type": "ORIENT", "payload": {"yaw": 0.1796, "pitch": -0.3, "body": 0.1, "err_x": 0.1431}}
+{"t_unix": 1787722770.5722, "type": "ORIENT", "payload": {"yaw": 0.2223, "pitch": -0.3, "body": 0.12, "err_x": 0.1423}}
+{"t_unix": 1787722770.6145, "type": "ORIENT", "payload": {"yaw": 0.2723, "pitch": -0.3, "body": 0.14, "err_x": 0.1782}}
+{"t_unix": 1787722770.6573, "type": "ORIENT", "payload": {"yaw": 0.3223, "pitch": -0.3, "body": 0.16, "err_x": 0.1717}}
+{"t_unix": 1787722770.6969, "type": "ORIENT", "payload": {"yaw": 0.3711, "pitch": -0.3, "body": 0.18, "err_x": 0.1628}}
+{"t_unix": 1787722770.7375, "type": "ORIENT", "payload": {"yaw": 0.4209, "pitch": -0.3, "body": 0.2, "err_x": 0.1658}}
+{"t_unix": 1787722770.7779, "type": "ORIENT", "payload": {"yaw": 0.4693, "pitch": -0.3, "body": 0.22, "err_x": 0.1613}}
+{"t_unix": 1787722770.8358, "type": "ORIENT", "payload": {"yaw": 0.5151, "pitch": -0.3, "body": 0.24, "err_x": 0.1527}}
+{"t_unix": 1787722770.877, "type": "ORIENT", "payload": {"yaw": 0.5572, "pitch": -0.3, "body": 0.26, "err_x": 0.1404}}
+{"t_unix": 1787722770.9198, "type": "ORIENT", "payload": {"yaw": 0.5963, "pitch": -0.3, "body": 0.28, "err_x": 0.1303}}
+{"t_unix": 1787722770.9618, "type": "ORIENT", "payload": {"yaw": 0.6318, "pitch": -0.3, "body": 0.3, "err_x": 0.1184}}
+{"t_unix": 1787722770.9825, "type": "STATE", "payload": {"yaw": 0.2651, "pitch": -0.4421, "body": 0.1212}}
+{"t_unix": 1787722771.002, "type": "ORIENT", "payload": {"yaw": 0.6627, "pitch": -0.3, "body": 0.32, "err_x": 0.1029}}
+{"t_unix": 1787722771.0421, "type": "ORIENT", "payload": {"yaw": 0.6914, "pitch": -0.3, "body": 0.34, "err_x": 0.0958}}
+{"t_unix": 1787722771.0848, "type": "ORIENT", "payload": {"yaw": 0.715, "pitch": -0.3, "body": 0.36, "err_x": 0.0786}}
+{"t_unix": 1787722771.1277, "type": "ORIENT", "payload": {"yaw": 0.7344, "pitch": -0.3, "body": 0.38, "err_x": 0.0647}}
+{"t_unix": 1787722771.1684, "type": "ORIENT", "payload": {"yaw": 0.7493, "pitch": -0.3, "body": 0.4, "err_x": 0.0495}}
+{"t_unix": 1787722771.2084, "type": "ORIENT", "payload": {"yaw": 0.7556, "pitch": -0.3, "body": 0.42, "err_x": 0.0212}}
+{"t_unix": 1787722771.252, "type": "ORIENT", "payload": {"yaw": 0.7584, "pitch": -0.3, "body": 0.44, "err_x": 0.0092}}
+{"t_unix": 1787722771.2943, "type": "ORIENT", "payload": {"yaw": 0.7562, "pitch": -0.3, "body": 0.46, "err_x": -0.0073}}
+{"t_unix": 1787722771.3478, "type": "ORIENT", "payload": {"yaw": 0.749, "pitch": -0.3, "body": 0.48, "err_x": -0.0238}}
+{"t_unix": 1787722771.3899, "type": "ORIENT", "payload": {"yaw": 0.7423, "pitch": -0.3, "body": 0.5, "err_x": -0.0224}}
+{"t_unix": 1787722771.4324, "type": "ORIENT", "payload": {"yaw": 0.733, "pitch": -0.3, "body": 0.52, "err_x": -0.0309}}
+{"t_unix": 1787722771.4727, "type": "ORIENT", "payload": {"yaw": 0.7244, "pitch": -0.3, "body": 0.54, "err_x": -0.0289}}
+{"t_unix": 1787722771.4941, "type": "STATE", "payload": {"yaw": 0.525, "pitch": -0.4239, "body": 0.339}}
+{"t_unix": 1787722771.5158, "type": "ORIENT", "payload": {"yaw": 0.7179, "pitch": -0.3, "body": 0.56, "err_x": -0.0216}}
+{"t_unix": 1787722771.5584, "type": "ORIENT", "payload": {"yaw": 0.7114, "pitch": -0.3, "body": 0.58, "err_x": -0.0215}}
+{"t_unix": 1787722771.5993, "type": "ORIENT", "payload": {"yaw": 0.7049, "pitch": -0.3, "body": 0.6, "err_x": -0.0219}}
+{"t_unix": 1787722771.6388, "type": "ORIENT", "payload": {"yaw": 0.6971, "pitch": -0.3, "body": 0.62, "err_x": -0.0258}}
+{"t_unix": 1787722771.6794, "type": "ORIENT", "payload": {"yaw": 0.6906, "pitch": -0.3, "body": 0.62, "err_x": -0.0219}}
+{"t_unix": 1787722771.7201, "type": "ORIENT", "payload": {"yaw": 0.6838, "pitch": -0.3, "body": 0.62, "err_x": -0.0224}}
+{"t_unix": 1787722771.7625, "type": "ORIENT", "payload": {"yaw": 0.678, "pitch": -0.3, "body": 0.62, "err_x": -0.0194}}
+{"t_unix": 1787722771.8029, "type": "ORIENT", "payload": {"yaw": 0.6746, "pitch": -0.3, "body": 0.62, "err_x": -0.0114}}
+{"t_unix": 1787722771.86, "type": "ORIENT", "payload": {"yaw": 0.6741, "pitch": -0.3, "body": 0.62, "err_x": -0.0016}}
+{"t_unix": 1787722771.9013, "type": "ORIENT", "payload": {"yaw": 0.6752, "pitch": -0.3, "body": 0.62, "err_x": 0.0035}}
+{"t_unix": 1787722771.9407, "type": "ORIENT", "payload": {"yaw": 0.6757, "pitch": -0.3, "body": 0.62, "err_x": 0.0016}}
+{"t_unix": 1787722771.9829, "type": "ORIENT", "payload": {"yaw": 0.6757, "pitch": -0.3, "body": 0.62, "err_x": 0.0001}}
+{"t_unix": 1787722772.0037, "type": "STATE", "payload": {"yaw": 0.5772, "pitch": -0.4151, "body": 0.4694}}
+{"t_unix": 1787722772.0247, "type": "ORIENT", "payload": {"yaw": 0.6742, "pitch": -0.3, "body": 0.62, "err_x": -0.005}}
+{"t_unix": 1787722772.0661, "type": "ORIENT", "payload": {"yaw": 0.674, "pitch": -0.3, "body": 0.62, "err_x": -0.0006}}
+{"t_unix": 1787722772.1069, "type": "ORIENT", "payload": {"yaw": 0.6747, "pitch": -0.3, "body": 0.62, "err_x": 0.0024}}
+{"t_unix": 1787722772.149, "type": "ORIENT", "payload": {"yaw": 0.6744, "pitch": -0.3, "body": 0.62, "err_x": -0.001}}
+{"t_unix": 1787722772.192, "type": "ORIENT", "payload": {"yaw": 0.6755, "pitch": -0.3, "body": 0.62, "err_x": 0.0036}}
+{"t_unix": 1787722772.2324, "type": "ORIENT", "payload": {"yaw": 0.6768, "pitch": -0.3, "body": 0.62, "err_x": 0.0043}}
+{"t_unix": 1787722772.2732, "type": "ORIENT", "payload": {"yaw": 0.6781, "pitch": -0.3, "body": 0.62, "err_x": 0.0043}}
+{"t_unix": 1787722772.3303, "type": "ORIENT", "payload": {"yaw": 0.6753, "pitch": -0.3, "body": 0.62, "err_x": -0.0092}}
+{"t_unix": 1787722772.3899, "type": "ORIENT", "payload": {"yaw": 0.6705, "pitch": -0.3, "body": 0.62, "err_x": -0.0161}}
+{"t_unix": 1787722772.4339, "type": "ORIENT", "payload": {"yaw": 0.6668, "pitch": -0.3, "body": 0.62, "err_x": -0.0124}}
+{"t_unix": 1787722772.4778, "type": "ORIENT", "payload": {"yaw": 0.6637, "pitch": -0.3, "body": 0.62, "err_x": -0.0102}}
+{"t_unix": 1787722772.5137, "type": "STATE", "payload": {"yaw": 0.5852, "pitch": -0.4153, "body": 0.4786}}
+{"t_unix": 1787722772.5195, "type": "ORIENT", "payload": {"yaw": 0.6613, "pitch": -0.3, "body": 0.62, "err_x": -0.0082}}
+{"t_unix": 1787722772.5637, "type": "ORIENT", "payload": {"yaw": 0.6593, "pitch": -0.3, "body": 0.62, "err_x": -0.0065}}
+{"t_unix": 1787722772.6041, "type": "ORIENT", "payload": {"yaw": 0.6606, "pitch": -0.3, "body": 0.62, "err_x": 0.0043}}
+{"t_unix": 1787722772.6451, "type": "ORIENT", "payload": {"yaw": 0.7106, "pitch": -0.3, "body": 0.64, "err_x": 0.2287}}
+{"t_unix": 1787722772.6873, "type": "ORIENT", "payload": {"yaw": 0.7106, "pitch": -0.3, "body": 0.64, "err_x": 0.0}}
+{"t_unix": 1787722772.7277, "type": "ORIENT", "payload": {"yaw": 0.7118, "pitch": -0.3, "body": 0.64, "err_x": 0.004}}
+{"t_unix": 1787722772.7705, "type": "ORIENT", "payload": {"yaw": 0.71, "pitch": -0.3, "body": 0.64, "err_x": -0.0062}}
+{"t_unix": 1787722772.8109, "type": "ORIENT", "payload": {"yaw": 0.7112, "pitch": -0.3, "body": 0.64, "err_x": 0.004}}
+{"t_unix": 1787722772.8532, "type": "ORIENT", "payload": {"yaw": 0.7097, "pitch": -0.3, "body": 0.64, "err_x": -0.005}}
+{"t_unix": 1787722772.9085, "type": "ORIENT", "payload": {"yaw": 0.7081, "pitch": -0.3, "body": 0.64, "err_x": -0.0053}}
+{"t_unix": 1787722772.9519, "type": "ORIENT", "payload": {"yaw": 0.7065, "pitch": -0.3, "body": 0.64, "err_x": -0.0053}}
+{"t_unix": 1787722772.9941, "type": "ORIENT", "payload": {"yaw": 0.7565, "pitch": -0.3, "body": 0.66, "err_x": 0.1812}}
+{"t_unix": 1787722773.0147, "type": "STATE", "payload": {"yaw": 0.5917, "pitch": -0.414, "body": 0.4863}}
+{"t_unix": 1787722773.0356, "type": "ORIENT", "payload": {"yaw": 0.7583, "pitch": -0.3, "body": 0.68, "err_x": 0.006}}
+{"t_unix": 1787722773.0808, "type": "ORIENT", "payload": {"yaw": 0.7593, "pitch": -0.3, "body": 0.68, "err_x": 0.0034}}
+{"t_unix": 1787722773.1193, "type": "ORIENT", "payload": {"yaw": 0.8093, "pitch": -0.3, "body": 0.7, "err_x": 0.2395}}
+{"t_unix": 1787722773.1618, "type": "ORIENT", "payload": {"yaw": 0.8093, "pitch": -0.3, "body": 0.72, "err_x": 0.0}}
+{"t_unix": 1787722773.2024, "type": "ORIENT", "payload": {"yaw": 0.8103, "pitch": -0.3, "body": 0.74, "err_x": 0.0031}}
+{"t_unix": 1787722773.2432, "type": "ORIENT", "payload": {"yaw": 0.8103, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.2854, "type": "ORIENT", "payload": {"yaw": 0.8103, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.3258, "type": "ORIENT", "payload": {"yaw": 0.8137, "pitch": -0.3, "body": 0.74, "err_x": 0.0114}}
+{"t_unix": 1787722773.3692, "type": "ORIENT", "payload": {"yaw": 0.8137, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.4227, "type": "ORIENT", "payload": {"yaw": 0.8137, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.4638, "type": "ORIENT", "payload": {"yaw": 0.8137, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.5043, "type": "ORIENT", "payload": {"yaw": 0.8137, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.5249, "type": "STATE", "payload": {"yaw": 0.6874, "pitch": -0.4168, "body": 0.5737}}
+{"t_unix": 1787722773.5462, "type": "ORIENT", "payload": {"yaw": 0.8137, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.5902, "type": "ORIENT", "payload": {"yaw": 0.8137, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.6273, "type": "ORIENT", "payload": {"yaw": 0.8137, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.6693, "type": "ORIENT", "payload": {"yaw": 0.8137, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.7092, "type": "ORIENT", "payload": {"yaw": 0.8137, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.7523, "type": "ORIENT", "payload": {"yaw": 0.8137, "pitch": -0.3, "body": 0.74, "err_x": 0.0}}
+{"t_unix": 1787722773.7949, "type": "ORIENT", "payload": {"yaw": 0.8637, "pitch": -0.3, "body": 0.76, "err_x": 0.3203}}
+{"t_unix": 1787722773.8349, "type": "ORIENT", "payload": {"yaw": 0.8659, "pitch": -0.3, "body": 0.78, "err_x": 0.0076}}
+{"t_unix": 1787722773.878, "type": "ORIENT", "payload": {"yaw": 0.9159, "pitch": -0.3, "body": 0.8, "err_x": 0.2796}}
+{"t_unix": 1787722773.9361, "type": "ORIENT", "payload": {"yaw": 0.9182, "pitch": -0.3, "body": 0.82, "err_x": 0.0074}}
+{"t_unix": 1787722773.9774, "type": "ORIENT", "payload": {"yaw": 0.917, "pitch": -0.3, "body": 0.84, "err_x": -0.0038}}
+{"t_unix": 1787722774.0193, "type": "ORIENT", "payload": {"yaw": 0.967, "pitch": -0.3, "body": 0.86, "err_x": 0.2521}}
+{"t_unix": 1787722774.0399, "type": "STATE", "payload": {"yaw": 0.7378, "pitch": -0.4173, "body": 0.6228}}
+{"t_unix": 1787722774.0624, "type": "ORIENT", "payload": {"yaw": 0.9657, "pitch": -0.3, "body": 0.88, "err_x": -0.0044}}
+{"t_unix": 1787722774.1071, "type": "ORIENT", "payload": {"yaw": 0.9643, "pitch": -0.3, "body": 0.9, "err_x": -0.0044}}
+{"t_unix": 1787722774.1446, "type": "ORIENT", "payload": {"yaw": 0.963, "pitch": -0.3, "body": 0.9, "err_x": -0.0044}}
+{"t_unix": 1787722774.1863, "type": "ORIENT", "payload": {"yaw": 0.9617, "pitch": -0.3, "body": 0.9, "err_x": -0.0044}}
+{"t_unix": 1787722774.2288, "type": "ORIENT", "payload": {"yaw": 0.9603, "pitch": -0.3, "body": 0.9, "err_x": -0.0044}}
+{"t_unix": 1787722774.2697, "type": "ORIENT", "payload": {"yaw": 0.959, "pitch": -0.3, "body": 0.9, "err_x": -0.0044}}
+{"t_unix": 1787722774.3103, "type": "ORIENT", "payload": {"yaw": 0.9577, "pitch": -0.3, "body": 0.9, "err_x": -0.0044}}
+{"t_unix": 1787722774.352, "type": "ORIENT", "payload": {"yaw": 0.9563, "pitch": -0.3, "body": 0.9, "err_x": -0.0044}}
+{"t_unix": 1787722774.3957, "type": "ORIENT", "payload": {"yaw": 0.955, "pitch": -0.3, "body": 0.9, "err_x": -0.0044}}
+{"t_unix": 1787722774.4496, "type": "ORIENT", "payload": {"yaw": 0.9537, "pitch": -0.3, "body": 0.9, "err_x": -0.0044}}
+{"t_unix": 1787722774.4913, "type": "ORIENT", "payload": {"yaw": 0.9523, "pitch": -0.3, "body": 0.9, "err_x": -0.0044}}
+{"t_unix": 1787722774.5341, "type": "ORIENT", "payload": {"yaw": 0.9234, "pitch": -0.3, "body": 0.9, "err_x": -0.0964}}
+{"t_unix": 1787722774.555, "type": "STATE", "payload": {"yaw": 0.8527, "pitch": -0.4174, "body": 0.7409}}
+{"t_unix": 1787722774.5751, "type": "ORIENT", "payload": {"yaw": 0.8945, "pitch": -0.3, "body": 0.9, "err_x": -0.0964}}
+{"t_unix": 1787722774.6181, "type": "ORIENT", "payload": {"yaw": 0.8656, "pitch": -0.3, "body": 0.9, "err_x": -0.0964}}
+{"t_unix": 1787722774.6611, "type": "ORIENT", "payload": {"yaw": 0.8367, "pitch": -0.3, "body": 0.9, "err_x": -0.0964}}
+{"t_unix": 1787722774.7018, "type": "ORIENT", "payload": {"yaw": 0.8077, "pitch": -0.3, "body": 0.88, "err_x": -0.0964}}
+{"t_unix": 1787722774.7414, "type": "ORIENT", "payload": {"yaw": 0.7788, "pitch": -0.3, "body": 0.86, "err_x": -0.0964}}
+{"t_unix": 1787722774.7831, "type": "ORIENT", "payload": {"yaw": 0.7499, "pitch": -0.3, "body": 0.84, "err_x": -0.0964}}
+{"t_unix": 1787722774.8247, "type": "ORIENT", "payload": {"yaw": 0.721, "pitch": -0.3, "body": 0.82, "err_x": -0.0964}}
+{"t_unix": 1787722774.8657, "type": "ORIENT", "payload": {"yaw": 0.6921, "pitch": -0.3, "body": 0.8, "err_x": -0.0964}}
+{"t_unix": 1787722774.906, "type": "ORIENT", "payload": {"yaw": 0.6631, "pitch": -0.3, "body": 0.78, "err_x": -0.0964}}
+{"t_unix": 1787722774.9633, "type": "ORIENT", "payload": {"yaw": 0.6603, "pitch": -0.3, "body": 0.76, "err_x": -0.0095}}
+{"t_unix": 1787722775.005, "type": "ORIENT", "payload": {"yaw": 0.6567, "pitch": -0.3, "body": 0.74, "err_x": -0.0119}}
+{"t_unix": 1787722775.0465, "type": "ORIENT", "payload": {"yaw": 0.6515, "pitch": -0.3, "body": 0.72, "err_x": -0.0175}}
+{"t_unix": 1787722775.0678, "type": "STATE", "payload": {"yaw": 0.7298, "pitch": -0.4155, "body": 0.7455}}
+{"t_unix": 1787722775.0898, "type": "ORIENT", "payload": {"yaw": 0.6452, "pitch": -0.3, "body": 0.72, "err_x": -0.0211}}
+{"t_unix": 1787722775.1345, "type": "ORIENT", "payload": {"yaw": 0.6399, "pitch": -0.3, "body": 0.7, "err_x": -0.0177}}
+{"t_unix": 1787722775.1727, "type": "ORIENT", "payload": {"yaw": 0.6354, "pitch": -0.3, "body": 0.7, "err_x": -0.015}}
+{"t_unix": 1787722775.2139, "type": "ORIENT", "payload": {"yaw": 0.6301, "pitch": -0.3, "body": 0.7, "err_x": -0.0175}}
+{"t_unix": 1787722775.256, "type": "ORIENT", "payload": {"yaw": 0.6113, "pitch": -0.3, "body": 0.68, "err_x": -0.0628}}
+{"t_unix": 1787722775.297, "type": "ORIENT", "payload": {"yaw": 0.5901, "pitch": -0.3, "body": 0.66, "err_x": -0.0706}}
+{"t_unix": 1787722775.338, "type": "ORIENT", "payload": {"yaw": 0.569, "pitch": -0.3, "body": 0.64, "err_x": -0.0703}}
+{"t_unix": 1787722775.3786, "type": "ORIENT", "payload": {"yaw": 0.5418, "pitch": -0.3, "body": 0.62, "err_x": -0.0907}}
+{"t_unix": 1787722775.4204, "type": "ORIENT", "payload": {"yaw": 0.5193, "pitch": -0.3, "body": 0.6, "err_x": -0.0749}}
+{"t_unix": 1787722775.4781, "type": "ORIENT", "payload": {"yaw": 0.4884, "pitch": -0.3, "body": 0.58, "err_x": -0.103}}
+{"t_unix": 1787722775.5204, "type": "ORIENT", "payload": {"yaw": 0.4477, "pitch": -0.3, "body": 0.56, "err_x": -0.1359}}
+{"t_unix": 1787722775.5643, "type": "ORIENT", "payload": {"yaw": 0.4036, "pitch": -0.3, "body": 0.54, "err_x": -0.1471}}
+{"t_unix": 1787722775.5702, "type": "STATE", "payload": {"yaw": 0.7203, "pitch": -0.4156, "body": 0.7225}}
+{"t_unix": 1787722775.6053, "type": "ORIENT", "payload": {"yaw": 0.3589, "pitch": -0.3, "body": 0.52, "err_x": -0.1488}}
+{"t_unix": 1787722775.6462, "type": "ORIENT", "payload": {"yaw": 0.3143, "pitch": -0.3, "body": 0.5, "err_x": -0.1487}}
+{"t_unix": 1787722775.6886, "type": "ORIENT", "payload": {"yaw": 0.2693, "pitch": -0.3, "body": 0.48, "err_x": -0.15}}
+{"t_unix": 1787722775.7292, "type": "ORIENT", "payload": {"yaw": 0.2193, "pitch": -0.3, "body": 0.46, "err_x": -0.2212}}
+{"t_unix": 1787722775.7699, "type": "ORIENT", "payload": {"yaw": 0.1693, "pitch": -0.3, "body": 0.44, "err_x": -0.2333}}
+{"t_unix": 1787722775.8112, "type": "ORIENT", "payload": {"yaw": 0.1193, "pitch": -0.3, "body": 0.42, "err_x": -0.2382}}
+{"t_unix": 1787722775.8534, "type": "ORIENT", "payload": {"yaw": 0.0693, "pitch": -0.3, "body": 0.4, "err_x": -0.248}}
+{"t_unix": 1787722775.8961, "type": "ORIENT", "payload": {"yaw": 0.0193, "pitch": -0.3, "body": 0.38, "err_x": -0.2475}}
+{"t_unix": 1787722775.9365, "type": "ORIENT", "payload": {"yaw": -0.0307, "pitch": -0.3, "body": 0.36, "err_x": -0.209}}
+{"t_unix": 1787722775.9923, "type": "ORIENT", "payload": {"yaw": -0.0807, "pitch": -0.3, "body": 0.34, "err_x": -0.2081}}
+{"t_unix": 1787722776.0338, "type": "ORIENT", "payload": {"yaw": -0.1307, "pitch": -0.3, "body": 0.32, "err_x": -0.1953}}
+{"t_unix": 1787722776.0749, "type": "ORIENT", "payload": {"yaw": -0.1807, "pitch": -0.3, "body": 0.3, "err_x": -0.1766}}
+{"t_unix": 1787722776.0808, "type": "STATE", "payload": {"yaw": 0.2497, "pitch": -0.3654, "body": 0.5507}}
+{"t_unix": 1787722776.1169, "type": "ORIENT", "payload": {"yaw": -0.2271, "pitch": -0.3, "body": 0.28, "err_x": -0.1549}}
+{"t_unix": 1787722776.1598, "type": "ORIENT", "payload": {"yaw": -0.2686, "pitch": -0.3, "body": 0.26, "err_x": -0.1382}}
+{"t_unix": 1787722776.2006, "type": "ORIENT", "payload": {"yaw": -0.3022, "pitch": -0.3, "body": 0.24, "err_x": -0.1121}}
+{"t_unix": 1787722776.2406, "type": "ORIENT", "payload": {"yaw": -0.3313, "pitch": -0.3, "body": 0.22, "err_x": -0.0969}}
+{"t_unix": 1787722776.2827, "type": "ORIENT", "payload": {"yaw": -0.3529, "pitch": -0.3, "body": 0.2, "err_x": -0.0719}}
+{"t_unix": 1787722776.3254, "type": "ORIENT", "payload": {"yaw": -0.3687, "pitch": -0.3, "body": 0.18, "err_x": -0.0528}}
+{"t_unix": 1787722776.3664, "type": "ORIENT", "payload": {"yaw": -0.3753, "pitch": -0.3, "body": 0.16, "err_x": -0.0219}}
+{"t_unix": 1787722776.4071, "type": "ORIENT", "payload": {"yaw": -0.3757, "pitch": -0.3, "body": 0.14, "err_x": -0.0014}}
+{"t_unix": 1787722776.4505, "type": "ORIENT", "payload": {"yaw": -0.3685, "pitch": -0.3, "body": 0.12, "err_x": 0.024}}
+{"t_unix": 1787722776.5077, "type": "ORIENT", "payload": {"yaw": -0.3563, "pitch": -0.3, "body": 0.1, "err_x": 0.0408}}
+{"t_unix": 1787722776.5493, "type": "ORIENT", "payload": {"yaw": -0.3345, "pitch": -0.3, "body": 0.08, "err_x": 0.0726}}
+{"t_unix": 1787722776.5856, "type": "STATE", "payload": {"yaw": -0.1546, "pitch": -0.3296, "body": 0.2838}}
+{"t_unix": 1787722776.5932, "type": "ORIENT", "payload": {"yaw": -0.3092, "pitch": -0.3, "body": 0.06, "err_x": 0.0841}}
+{"t_unix": 1787722776.6346, "type": "ORIENT", "payload": {"yaw": -0.2783, "pitch": -0.3, "body": 0.04, "err_x": 0.1032}}
+{"t_unix": 1787722776.675, "type": "ORIENT", "payload": {"yaw": -0.2432, "pitch": -0.3, "body": 0.02, "err_x": 0.117}}
+{"t_unix": 1787722776.7172, "type": "ORIENT", "payload": {"yaw": -0.2036, "pitch": -0.3, "body": 0.0, "err_x": 0.1318}}
+{"t_unix": 1787722776.7594, "type": "ORIENT", "payload": {"yaw": -0.1608, "pitch": -0.3, "body": -0.02, "err_x": 0.1429}}
+{"t_unix": 1787722776.8, "type": "ORIENT", "payload": {"yaw": -0.1144, "pitch": -0.3, "body": -0.04, "err_x": 0.1546}}
+{"t_unix": 1787722776.8398, "type": "ORIENT", "payload": {"yaw": -0.0675, "pitch": -0.3, "body": -0.04, "err_x": 0.1562}}
+{"t_unix": 1787722776.8823, "type": "ORIENT", "payload": {"yaw": -0.0232, "pitch": -0.3, "body": -0.04, "err_x": 0.1477}}
+{"t_unix": 1787722776.925, "type": "ORIENT", "payload": {"yaw": 0.0173, "pitch": -0.3, "body": -0.04, "err_x": 0.1352}}
+{"t_unix": 1787722776.9655, "type": "ORIENT", "payload": {"yaw": 0.0519, "pitch": -0.3, "body": -0.02, "err_x": 0.1152}}
+{"t_unix": 1787722777.0218, "type": "ORIENT", "payload": {"yaw": 0.0816, "pitch": -0.3, "body": 0.0, "err_x": 0.0989}}
+{"t_unix": 1787722777.0626, "type": "ORIENT", "payload": {"yaw": 0.1019, "pitch": -0.3, "body": 0.02, "err_x": 0.0678}}
+{"t_unix": 1787722777.1002, "type": "STATE", "payload": {"yaw": 0.0693, "pitch": -0.4021, "body": 0.0629}}
+{"t_unix": 1787722777.1053, "type": "ORIENT", "payload": {"yaw": 0.1184, "pitch": -0.2979, "body": 0.04, "err_x": 0.0549}}
+{"t_unix": 1787722777.1453, "type": "ORIENT", "payload": {"yaw": 0.1309, "pitch": -0.2921, "body": 0.06, "err_x": 0.0416}}
+{"t_unix": 1787722777.1877, "type": "ORIENT", "payload": {"yaw": 0.1403, "pitch": -0.2836, "body": 0.08, "err_x": 0.0314}}
+{"t_unix": 1787722777.2303, "type": "ORIENT", "payload": {"yaw": 0.1501, "pitch": -0.2732, "body": 0.08, "err_x": 0.0328}}
+{"t_unix": 1787722777.2715, "type": "ORIENT", "payload": {"yaw": 0.1598, "pitch": -0.2601, "body": 0.08, "err_x": 0.0323}}
+{"t_unix": 1787722777.3125, "type": "ORIENT", "payload": {"yaw": 0.1687, "pitch": -0.2463, "body": 0.1, "err_x": 0.0296}}
+{"t_unix": 1787722777.3548, "type": "ORIENT", "payload": {"yaw": 0.1773, "pitch": -0.2311, "body": 0.1, "err_x": 0.0288}}
+{"t_unix": 1787722777.3977, "type": "ORIENT", "payload": {"yaw": 0.1858, "pitch": -0.2155, "body": 0.12, "err_x": 0.0281}}
+{"t_unix": 1787722777.4383, "type": "ORIENT", "payload": {"yaw": 0.1907, "pitch": -0.1988, "body": 0.12, "err_x": 0.0164}}
+{"t_unix": 1787722777.4818, "type": "ORIENT", "payload": {"yaw": 0.1925, "pitch": -0.181, "body": 0.12, "err_x": 0.0061}}
+{"t_unix": 1787722777.5393, "type": "ORIENT", "payload": {"yaw": 0.1929, "pitch": -0.1635, "body": 0.12, "err_x": 0.0013}}
+{"t_unix": 1787722777.5833, "type": "ORIENT", "payload": {"yaw": 0.19, "pitch": -0.1479, "body": 0.12, "err_x": -0.0098}}
+{"t_unix": 1787722777.6055, "type": "STATE", "payload": {"yaw": 0.1333, "pitch": -0.3256, "body": 0.0767}}
+{"t_unix": 1787722777.6263, "type": "ORIENT", "payload": {"yaw": 0.185, "pitch": -0.1339, "body": 0.12, "err_x": -0.0164}}
+{"t_unix": 1787722777.6674, "type": "ORIENT", "payload": {"yaw": 0.1745, "pitch": -0.1227, "body": 0.12, "err_x": -0.0352}}
+{"t_unix": 1787722777.7075, "type": "ORIENT", "payload": {"yaw": 0.1594, "pitch": -0.113, "body": 0.12, "err_x": -0.0502}}
+{"t_unix": 1787722777.7499, "type": "ORIENT", "payload": {"yaw": 0.1434, "pitch": -0.1059, "body": 0.12, "err_x": -0.0533}}
+{"t_unix": 1787722777.7922, "type": "ORIENT", "payload": {"yaw": 0.1269, "pitch": -0.1018, "body": 0.12, "err_x": -0.055}}
+{"t_unix": 1787722777.8332, "type": "ORIENT", "payload": {"yaw": 0.1104, "pitch": -0.0986, "body": 0.12, "err_x": -0.055}}
+{"t_unix": 1787722777.8738, "type": "ORIENT", "payload": {"yaw": 0.0942, "pitch": -0.0953, "body": 0.12, "err_x": -0.054}}
+{"t_unix": 1787722778.076, "type": "ORIENT", "payload": {"yaw": 0.0948, "pitch": -0.1063, "body": 0.12, "err_x": 0.0018}}
+{"t_unix": 1787722778.1134, "type": "STATE", "payload": {"yaw": 0.0468, "pitch": -0.1953, "body": 0.0767}}
+{"t_unix": 1787722778.1808, "type": "ORIENT", "payload": {"yaw": 0.1021, "pitch": -0.1149, "body": 0.12, "err_x": 0.0244}}
+{"t_unix": 1787722778.2181, "type": "ORIENT", "payload": {"yaw": 0.1089, "pitch": -0.1231, "body": 0.12, "err_x": 0.0226}}
+{"t_unix": 1787722778.2607, "type": "ORIENT", "payload": {"yaw": 0.1153, "pitch": -0.1316, "body": 0.12, "err_x": 0.0214}}
+{"t_unix": 1787722778.3017, "type": "ORIENT", "payload": {"yaw": 0.1218, "pitch": -0.1399, "body": 0.12, "err_x": 0.0219}}
+{"t_unix": 1787722778.3427, "type": "ORIENT", "payload": {"yaw": 0.1283, "pitch": -0.1482, "body": 0.12, "err_x": 0.0215}}
+{"t_unix": 1787722778.3851, "type": "ORIENT", "payload": {"yaw": 0.1338, "pitch": -0.1564, "body": 0.12, "err_x": 0.0182}}
+{"t_unix": 1787722778.4278, "type": "ORIENT", "payload": {"yaw": 0.138, "pitch": -0.1647, "body": 0.12, "err_x": 0.0142}}
+{"t_unix": 1787722778.469, "type": "ORIENT", "payload": {"yaw": 0.1416, "pitch": -0.1727, "body": 0.12, "err_x": 0.012}}
+{"t_unix": 1787722778.6265, "type": "STATE", "payload": {"yaw": 0.0607, "pitch": -0.2066, "body": 0.0767}}
+{"t_unix": 1787722778.9441, "type": "ORIENT", "payload": {"yaw": 0.1296, "pitch": -0.1783, "body": 0.12, "err_x": -0.0401}}
+{"t_unix": 1787722778.9864, "type": "ORIENT", "payload": {"yaw": 0.1163, "pitch": -0.1834, "body": 0.12, "err_x": -0.0442}}
+{"t_unix": 1787722779.0291, "type": "ORIENT", "payload": {"yaw": 0.1026, "pitch": -0.1883, "body": 0.12, "err_x": -0.0459}}
+{"t_unix": 1787722779.071, "type": "ORIENT", "payload": {"yaw": 0.0888, "pitch": -0.1927, "body": 0.12, "err_x": -0.046}}
+{"t_unix": 1787722779.1273, "type": "ORIENT", "payload": {"yaw": 0.0747, "pitch": -0.1966, "body": 0.12, "err_x": -0.0469}}
+{"t_unix": 1787722779.1326, "type": "STATE", "payload": {"yaw": 0.0678, "pitch": -0.2105, "body": 0.0767}}
+{"t_unix": 1787722779.169, "type": "ORIENT", "payload": {"yaw": 0.0602, "pitch": -0.1993, "body": 0.12, "err_x": -0.0485}}
+{"t_unix": 1787722779.2094, "type": "ORIENT", "payload": {"yaw": 0.0476, "pitch": -0.2012, "body": 0.12, "err_x": -0.0419}}
+{"t_unix": 1787722779.6477, "type": "STATE", "payload": {"yaw": 0.024, "pitch": -0.2234, "body": 0.0767}}
+{"t_unix": 1787722779.7433, "type": "ORIENT", "payload": {"yaw": 0.0451, "pitch": -0.1929, "body": 0.12, "err_x": -0.0081}}
+{"t_unix": 1787722779.7858, "type": "ORIENT", "payload": {"yaw": 0.0426, "pitch": -0.1841, "body": 0.12, "err_x": -0.0087}}
+{"t_unix": 1787722779.8285, "type": "ORIENT", "payload": {"yaw": 0.0399, "pitch": -0.1749, "body": 0.1, "err_x": -0.009}}
+{"t_unix": 1787722779.8696, "type": "ORIENT", "payload": {"yaw": 0.0357, "pitch": -0.1654, "body": 0.1, "err_x": -0.0137}}
+{"t_unix": 1787722779.9105, "type": "ORIENT", "payload": {"yaw": 0.031, "pitch": -0.1554, "body": 0.1, "err_x": -0.0158}}
+{"t_unix": 1787722779.953, "type": "ORIENT", "payload": {"yaw": 0.0257, "pitch": -0.1451, "body": 0.1, "err_x": -0.0177}}
+{"t_unix": 1787722779.9959, "type": "ORIENT", "payload": {"yaw": 0.0183, "pitch": -0.1344, "body": 0.08, "err_x": -0.0247}}
+{"t_unix": 1787722780.0371, "type": "ORIENT", "payload": {"yaw": 0.0097, "pitch": -0.1231, "body": 0.08, "err_x": -0.0287}}
+{"t_unix": 1787722780.0794, "type": "ORIENT", "payload": {"yaw": 0.0013, "pitch": -0.1123, "body": 0.08, "err_x": -0.028}}
+{"t_unix": 1787722780.1241, "type": "ORIENT", "payload": {"yaw": -0.0065, "pitch": -0.1041, "body": 0.06, "err_x": -0.0261}}
+{"t_unix": 1787722780.1604, "type": "STATE", "payload": {"yaw": 0.0114, "pitch": -0.2076, "body": 0.0767}}
+{"t_unix": 1787722780.1786, "type": "ORIENT", "payload": {"yaw": -0.0171, "pitch": -0.096, "body": 0.06, "err_x": -0.0353}}
+{"t_unix": 1787722780.2208, "type": "ORIENT", "payload": {"yaw": -0.0269, "pitch": -0.0868, "body": 0.04, "err_x": -0.0324}}
+{"t_unix": 1787722780.2654, "type": "ORIENT", "payload": {"yaw": -0.0356, "pitch": -0.0769, "body": 0.04, "err_x": -0.0291}}
+{"t_unix": 1787722780.3061, "type": "ORIENT", "payload": {"yaw": -0.0475, "pitch": -0.0673, "body": 0.02, "err_x": -0.0397}}
+{"t_unix": 1787722780.3473, "type": "ORIENT", "payload": {"yaw": -0.0612, "pitch": -0.0593, "body": 0.0, "err_x": -0.0455}}
+{"t_unix": 1787722780.3894, "type": "ORIENT", "payload": {"yaw": -0.0746, "pitch": -0.0521, "body": 0.0, "err_x": -0.0447}}
+{"t_unix": 1787722780.4298, "type": "ORIENT", "payload": {"yaw": -0.0887, "pitch": -0.0464, "body": -0.02, "err_x": -0.0469}}
+{"t_unix": 1787722780.4706, "type": "ORIENT", "payload": {"yaw": -0.1015, "pitch": -0.0434, "body": -0.04, "err_x": -0.043}}
+{"t_unix": 1787722780.5127, "type": "ORIENT", "payload": {"yaw": -0.1153, "pitch": -0.0422, "body": -0.04, "err_x": -0.0459}}
+{"t_unix": 1787722780.6712, "type": "STATE", "payload": {"yaw": -0.0406, "pitch": -0.1278, "body": 0.0414}}
+{"t_unix": 1787722781.1747, "type": "STATE", "payload": {"yaw": -0.0535, "pitch": -0.1269, "body": 0.0276}}
+{"t_unix": 1787722781.6809, "type": "STATE", "payload": {"yaw": -0.0535, "pitch": -0.1269, "body": 0.0261}}
+{"t_unix": 1787722782.1827, "type": "STATE", "payload": {"yaw": -0.0535, "pitch": -0.1269, "body": 0.0276}}
+{"t_unix": 1787722782.6861, "type": "STATE", "payload": {"yaw": -0.0551, "pitch": -0.1269, "body": 0.0261}}
+{"t_unix": 1787722782.8715, "type": "ORIENT", "payload": {"yaw": -0.1039, "pitch": -0.0505, "body": -0.04, "err_x": 0.0381}}
+{"t_unix": 1787722782.9175, "type": "ORIENT", "payload": {"yaw": -0.0935, "pitch": -0.06, "body": -0.04, "err_x": 0.0347}}
+{"t_unix": 1787722782.9654, "type": "ORIENT", "payload": {"yaw": -0.0837, "pitch": -0.0709, "body": -0.04, "err_x": 0.0328}}
+{"t_unix": 1787722783.0072, "type": "ORIENT", "payload": {"yaw": -0.0744, "pitch": -0.0825, "body": -0.04, "err_x": 0.0308}}
+{"t_unix": 1787722783.0492, "type": "ORIENT", "payload": {"yaw": -0.0657, "pitch": -0.0944, "body": -0.04, "err_x": 0.0291}}
+{"t_unix": 1787722783.0923, "type": "ORIENT", "payload": {"yaw": -0.0573, "pitch": -0.1065, "body": -0.04, "err_x": 0.028}}
+{"t_unix": 1787722783.1337, "type": "ORIENT", "payload": {"yaw": -0.0491, "pitch": -0.1189, "body": -0.04, "err_x": 0.0272}}
+{"t_unix": 1787722783.1741, "type": "ORIENT", "payload": {"yaw": -0.0411, "pitch": -0.131, "body": -0.04, "err_x": 0.027}}
+{"t_unix": 1787722783.1945, "type": "STATE", "payload": {"yaw": -0.0495, "pitch": -0.1269, "body": 0.0261}}
+{"t_unix": 1787722783.2153, "type": "ORIENT", "payload": {"yaw": -0.0327, "pitch": -0.1414, "body": -0.04, "err_x": 0.028}}
+{"t_unix": 1787722783.2739, "type": "ORIENT", "payload": {"yaw": -0.024, "pitch": -0.1497, "body": -0.04, "err_x": 0.0289}}
+{"t_unix": 1787722783.316, "type": "ORIENT", "payload": {"yaw": -0.0157, "pitch": -0.1596, "body": -0.04, "err_x": 0.0275}}
+{"t_unix": 1787722783.3593, "type": "ORIENT", "payload": {"yaw": -0.0083, "pitch": -0.1694, "body": -0.04, "err_x": 0.0248}}
+{"t_unix": 1787722783.4001, "type": "ORIENT", "payload": {"yaw": -0.0024, "pitch": -0.1784, "body": -0.04, "err_x": 0.0195}}
+{"t_unix": 1787722783.4408, "type": "ORIENT", "payload": {"yaw": 0.0027, "pitch": -0.1872, "body": -0.04, "err_x": 0.0171}}
+{"t_unix": 1787722783.7092, "type": "STATE", "payload": {"yaw": 0.0609, "pitch": -0.1951, "body": 0.0276}}
+{"t_unix": 1787722783.997, "type": "ORIENT", "payload": {"yaw": 0.0024, "pitch": -0.1976, "body": -0.04, "err_x": -0.001}}
+{"t_unix": 1787722784.038, "type": "ORIENT", "payload": {"yaw": -0.0005, "pitch": -0.2091, "body": -0.04, "err_x": -0.0095}}
+{"t_unix": 1787722784.0795, "type": "ORIENT", "payload": {"yaw": -0.0034, "pitch": -0.2206, "body": -0.04, "err_x": -0.0099}}
+{"t_unix": 1787722784.1229, "type": "ORIENT", "payload": {"yaw": -0.0067, "pitch": -0.2329, "body": -0.04, "err_x": -0.011}}
+{"t_unix": 1787722784.1636, "type": "ORIENT", "payload": {"yaw": -0.0104, "pitch": -0.2466, "body": -0.04, "err_x": -0.0124}}
+{"t_unix": 1787722784.204, "type": "ORIENT", "payload": {"yaw": -0.014, "pitch": -0.2611, "body": -0.04, "err_x": -0.0117}}
+{"t_unix": 1787722784.2095, "type": "STATE", "payload": {"yaw": 0.0665, "pitch": -0.2104, "body": 0.0261}}
+{"t_unix": 1787722784.2444, "type": "ORIENT", "payload": {"yaw": -0.0188, "pitch": -0.2754, "body": -0.04, "err_x": -0.016}}
+{"t_unix": 1787722784.3031, "type": "ORIENT", "payload": {"yaw": -0.0235, "pitch": -0.288, "body": -0.04, "err_x": -0.0157}}
+{"t_unix": 1787722784.3604, "type": "ORIENT", "payload": {"yaw": -0.0272, "pitch": -0.298, "body": -0.04, "err_x": -0.0123}}
+{"t_unix": 1787722784.7117, "type": "STATE", "payload": {"yaw": 0.0444, "pitch": -0.3007, "body": 0.0261}}
+{"t_unix": 1787722785.8112, "type": "STATE", "payload": {"yaw": 0.0558, "pitch": -0.3995, "body": 0.0261}}
+{"t_unix": 1787722786.0123, "type": "ORIENT", "payload": {"yaw": -0.0409, "pitch": -0.2902, "body": -0.04, "err_x": -0.0457}}
+{"t_unix": 1787722786.0553, "type": "ORIENT", "payload": {"yaw": -0.0533, "pitch": -0.2825, "body": -0.04, "err_x": -0.0414}}
+{"t_unix": 1787722786.0993, "type": "ORIENT", "payload": {"yaw": -0.0669, "pitch": -0.2753, "body": -0.04, "err_x": -0.0454}}
+{"t_unix": 1787722786.1387, "type": "ORIENT", "payload": {"yaw": -0.0846, "pitch": -0.2682, "body": -0.04, "err_x": -0.0591}}
+{"t_unix": 1787722786.18, "type": "ORIENT", "payload": {"yaw": -0.1031, "pitch": -0.2627, "body": -0.04, "err_x": -0.0614}}
+{"t_unix": 1787722786.2228, "type": "ORIENT", "payload": {"yaw": -0.1179, "pitch": -0.2572, "body": -0.04, "err_x": -0.0496}}
+{"t_unix": 1787722786.2638, "type": "ORIENT", "payload": {"yaw": -0.1326, "pitch": -0.2529, "body": -0.06, "err_x": -0.0489}}
+{"t_unix": 1787722786.3055, "type": "ORIENT", "payload": {"yaw": -0.1468, "pitch": -0.249, "body": -0.08, "err_x": -0.0474}}
+{"t_unix": 1787722786.3273, "type": "STATE", "payload": {"yaw": 0.0158, "pitch": -0.4181, "body": 0.0199}}
+{"t_unix": 1787722786.5322, "type": "ORIENT", "payload": {"yaw": -0.1448, "pitch": -0.2579, "body": -0.08, "err_x": 0.0067}}
+{"t_unix": 1787722786.5758, "type": "ORIENT", "payload": {"yaw": -0.1416, "pitch": -0.2669, "body": -0.08, "err_x": 0.0107}}
+{"t_unix": 1787722786.6209, "type": "ORIENT", "payload": {"yaw": -0.1375, "pitch": -0.2763, "body": -0.08, "err_x": 0.0138}}
+{"t_unix": 1787722786.6699, "type": "ORIENT", "payload": {"yaw": -0.1328, "pitch": -0.2855, "body": -0.08, "err_x": 0.0155}}
+{"t_unix": 1787722786.713, "type": "ORIENT", "payload": {"yaw": -0.1276, "pitch": -0.2951, "body": -0.08, "err_x": 0.0173}}
+{"t_unix": 1787722786.7569, "type": "ORIENT", "payload": {"yaw": -0.1224, "pitch": -0.3, "body": -0.08, "err_x": 0.0173}}
+{"t_unix": 1787722786.8, "type": "ORIENT", "payload": {"yaw": -0.1168, "pitch": -0.3, "body": -0.08, "err_x": 0.0189}}
+{"t_unix": 1787722786.8362, "type": "STATE", "payload": {"yaw": -0.0261, "pitch": -0.3965, "body": -0.0061}}
+{"t_unix": 1787722786.8402, "type": "ORIENT", "payload": {"yaw": -0.1109, "pitch": -0.3, "body": -0.08, "err_x": 0.0197}}
+{"t_unix": 1787722786.8832, "type": "ORIENT", "payload": {"yaw": -0.1047, "pitch": -0.3, "body": -0.08, "err_x": 0.0205}}
+{"t_unix": 1787722786.941, "type": "ORIENT", "payload": {"yaw": -0.0985, "pitch": -0.3, "body": -0.08, "err_x": 0.0208}}
+{"t_unix": 1787722787.3514, "type": "STATE", "payload": {"yaw": -0.0129, "pitch": -0.4007, "body": -0.0123}}
+{"t_unix": 1787722787.8588, "type": "STATE", "payload": {"yaw": -0.0144, "pitch": -0.4005, "body": -0.0138}}
+{"t_unix": 1787722788.3636, "type": "STATE", "payload": {"yaw": -0.0154, "pitch": -0.4017, "body": -0.0138}}
+{"t_unix": 1787722788.8675, "type": "STATE", "payload": {"yaw": -0.0145, "pitch": -0.4007, "body": -0.0138}}
+{"t_unix": 1787722789.6617, "type": "ORIENT", "payload": {"yaw": -0.0887, "pitch": -0.2846, "body": -0.08, "err_x": 0.0327}}
+{"t_unix": 1787722789.6663, "type": "STATE", "payload": {"yaw": -0.016, "pitch": -0.5215, "body": -0.0107}}
+{"t_unix": 1787722789.6956, "type": "ORIENT", "payload": {"yaw": -0.0773, "pitch": -0.2696, "body": -0.08, "err_x": 0.038}}
+{"t_unix": 1787722789.735, "type": "ORIENT", "payload": {"yaw": -0.0618, "pitch": -0.2537, "body": -0.08, "err_x": 0.0515}}
+{"t_unix": 1787722789.7776, "type": "ORIENT", "payload": {"yaw": -0.0467, "pitch": -0.2358, "body": -0.08, "err_x": 0.0505}}
+{"t_unix": 1787722789.8222, "type": "ORIENT", "payload": {"yaw": -0.0323, "pitch": -0.2181, "body": -0.08, "err_x": 0.0478}}
+{"t_unix": 1787722789.8611, "type": "ORIENT", "payload": {"yaw": -0.0166, "pitch": -0.2002, "body": -0.08, "err_x": 0.0523}}
+{"t_unix": 1787722789.9027, "type": "ORIENT", "payload": {"yaw": -0.0, "pitch": -0.1817, "body": -0.08, "err_x": 0.0554}}
+{"t_unix": 1787722789.9433, "type": "ORIENT", "payload": {"yaw": 0.0159, "pitch": -0.1613, "body": -0.06, "err_x": 0.0529}}
+{"t_unix": 1787722789.9858, "type": "ORIENT", "payload": {"yaw": 0.0289, "pitch": -0.1433, "body": -0.04, "err_x": 0.0435}}
+{"t_unix": 1787722790.0264, "type": "ORIENT", "payload": {"yaw": 0.041, "pitch": -0.1268, "body": -0.02, "err_x": 0.0403}}
+{"t_unix": 1787722790.0847, "type": "ORIENT", "payload": {"yaw": 0.0529, "pitch": -0.1139, "body": -0.02, "err_x": 0.0397}}

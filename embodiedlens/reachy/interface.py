@@ -47,6 +47,30 @@ class ReachyController(ABC):
         """Best-effort cancel of every running move; returns how many were
         actually cancelled (a move finishing mid-cancel is not an error)."""
 
+    # Vendor-choreographed plays (daemon-side trajectories, not composable
+    # from goto): wake = init pose + sound + roll flourish; sleep = fold to
+    # the vendor sleep pose, antennas tucked, then motors go LIMP (like a
+    # fresh boot) — the end-of-day state. No per-command clamp is possible
+    # or needed: the trajectory is the vendor's own, inside its documented
+    # workspace (same trust basis as the daemon's IK).
+    @abstractmethod
+    def wake_up(self) -> str:
+        """Play the vendor wake-up choreography; returns the move id."""
+
+    @abstractmethod
+    def goto_sleep(self) -> str:
+        """Play the vendor go-to-sleep choreography (ends limp); returns
+        the move id."""
+
+    @abstractmethod
+    def set_motor_mode(self, mode: str) -> None:
+        """Torque-state transition — a MOTION command (hard invariant #2,
+        earned 2026-08-26 by a live jerk): enabling torque snaps the
+        motors to whatever target the control loop holds. Callers MUST
+        align the target to the current measured pose first
+        (hold-in-place enable — scripts/head_up.py is the reference), and
+        must honor the human-proximity rule."""
+
     @abstractmethod
     def get_state(self) -> RobotState: ...
 

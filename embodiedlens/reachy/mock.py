@@ -37,6 +37,17 @@ class MockReachyController(ReachyController):
         self.calls.append(("stop",))
         return n
 
+    def set_motor_mode(self, mode: str) -> None:
+        self.calls.append(("set_motor_mode", mode))
+
+    def wake_up(self) -> str:
+        self.calls.append(("wake_up",))
+        return "mock-wake"
+
+    def goto_sleep(self) -> str:
+        self.calls.append(("goto_sleep",))
+        return "mock-sleep"
+
     def get_state(self) -> RobotState:
         self.calls.append(("get_state",))
         return self.state

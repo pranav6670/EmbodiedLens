@@ -280,11 +280,26 @@ telemetry + dashboard are live (gate artifact in docs/results). No AI, as
 specified. Second commit at this gate.
 
 ## Week 2 — Real-time perception + reflex (blueprint §45 wk2)
+**CLOSED 2026-08-26 by Pranav ("close week 2 with all detailed
+observations") with one item explicitly carried forward: Day 12's truth
+half (propped-phone 240 fps redo — the walking-shot video could not show
+the waving hand). Everything else delivered; week-gate commit made at
+this close. Detailed observations: worklog days 8–12a + the Week 2
+closing entry in the retrospective.**
 
 Goal of the week: the §58 week-1 demo — walk in, be noticed, wave, get an
 immediate antenna wave — with every number logged.
 
-### ⬜ Day 8 — Camera capture process
+### ✅ Day 8 — Camera capture process (DONE — acceptance PASS)
+
+**Result (2026-08-23):** Capture process shipped
+(`embodiedlens/perception/camera.py`) with a double-buffered seqlock
+frame store (frames never ride the bus; latest-wins). Rows #16–#17 frozen
+(run_0015, 10 min): **60.02 FPS mean / 59.81 min window, 1 drop in 36011
+frames** (≥25 FPS acceptance ×2.4); cross-process consumer frame age p50
+12.3 ms / p95 19.6 ms, 0 torn reads in 2927 samples. shm write 1.7 ms
+(naive copy, measured before optimizing). Sensor-to-read latency declared
+unknown. Tests 40 → 44. See worklog day 8.
 
 - Capture thread + frame scheduler (timestamps, frame age, dropped frames) as
   the real-time plane's first resident process; publishes to the bus.
@@ -294,7 +309,19 @@ immediate antenna wave — with every number logged.
 - **Freeze:** sustained camera FPS + frame age.
 - **Effort:** M
 
-### ⬜ Day 9 — Person detector + tracker
+### ✅ Day 9 — Person detector + tracker (DONE)
+
+**Result (2026-08-23):** Rows #18–#21 frozen. Detector in-pipeline p50
+31.2 ms concurrent with 60 FPS capture (+2.6 ms contention cost, measured);
+**tracker p95 0.072 ms — SLO ≤20 ms PASS ×278** (margin = tracker
+simplicity, stated); both residents: 2.4 GB / 25 % GPU / 55 °C / 9.4 W.
+Protocol P1 v2 (methodology doc, live subject, robot-as-viewfinder antenna
+indicator): 1 m 1.00 · 2 m 0.78 · 3–4 m 0.11 · <0.5 m 0.00 (AE trap
+confirmed n=599) · walk 0.96; ID-churn findings feed the tracker eval.
+P1 v1's all-zero failure (subject outside FOV) and my false-kill of a
+healthy run (buffered log) are both in the record. Tests 44 → 54.
+Backlog: manual-exposure evaluation still open (lighting fixed the mid
+range; near-field remains dead). See worklog day 9.
 
 - Off-the-shelf person detector accelerated for the Jetson (TensorRT
   conversion is in scope only as needed to run — selection criteria per spec
@@ -306,7 +333,21 @@ immediate antenna wave — with every number logged.
 - **Freeze:** detector latency; tracker p95; RAM/GPU with both loaded.
 - **Effort:** L
 
-### ⬜ Day 10 — Wave detector
+### ✅ Day 10 — Wave detector (DONE — first live session 6/6)
+
+**Result (2026-08-23):** Detector now runs YOLO11n-pose (one inference →
+boxes for the tracker + wrists/elbows for the wave logic). Pure oscillation
+detector (`gesture.py`), constants evidence-noted against P2; 9 new tests
+(63 total). Row #22: pose pipeline p50 34.5 ms (+3.3 vs boxes-only),
+gesture logic 0.5 ms, ~24 FPS. **Spec tension flagged for Pranav:** "wave
+onset → antenna motion < 150 ms" is unreachable by construction (a wave is
+a temporal pattern, ~1 period to recognize); proposed split = recognition
+lag (measured) + reflex latency (150 ms budget from WAVE_DETECTED) —
+**approved, spec Addendum B.** The failed sessions exposed and fixed a
+phantom-person false positive (keypoint-gated personhood, 396/396 gated on
+an empty scene). After Pranav repositioned the robot: **first live session
+6/6 waves at conf 0.94–0.97 (row #23, n = 6)**, the gate rejecting 238
+phantoms in the same session. Full 20-wave P2 run stays a declared unknown.
 
 - Wave gesture detector (start deliberately small, §11) → WAVE_DETECTED with
   confidence; threshold carries its evidence comment.
@@ -317,7 +358,31 @@ immediate antenna wave — with every number logged.
 - **Freeze:** gesture pipeline latency; wave hit-rate (n, conditions).
 - **Effort:** M
 
-### ⬜ Day 11 — Reflex engine v0
+### ✅ Day 11 — Reflex engine (DONE — closed by Pranav's live verdict on
+v7: "feels natural now, body moves smoothly with the head." History: a
+first close was rejected the same evening for deferring body
+participation without his sign-off; the reopen produced the frame fact
+and v7 — see Result below and worklog addendum 2.)
+
+**Result (2026-08-25, revised after reopen):** Reflexes live with no model
+in the path: wave → antenna flutter, person → face-targeted orient (nose
+keypoint), gone → neutral; dispatch proxy frozen (row #26: p50 0.6 ms,
+n=7). The orient went through SIX live-judged iterations (full table in
+worklog day 11); a premature close deferring body participation was
+rejected by Pranav the same evening. The reopen produced the FRAME FACT
+(worklog addendum 2): commanded head pose is WORLD-frame — body motion
+never moves the gaze (verified physically: body swept 21° under a fixed
+head target, measured head yaw held within ~3°). v7 = v1's verified head
+tracking + a decoupled lazy body channel slewing toward the world gaze
+(engine.py header). Closed by Pranav's live verdict on run_0037 ("feels
+natural now, body moves smoothly with the head"); fluidity metrics frozen
+as row #27 (body in 99 % of orient events, saturation dwell 6 % vs v3's
+53 %, no hunting, gaze glued during square-ups).
+Also shipped en route: YOLO26 swap (row #25), crash-proof streaming Bench,
+daemon systemd service + readiness guard, angle telemetry (ORIENT/STATE
+timeseries). FP mode #3 (phone-in-hand) and churn-resets-cooldown found in
+the final session, backlogged. Original plan's WAVE→reflex mapping
+demonstrated live many times over.
 
 - Deterministic event→action map (§12): WAVE→ANTENNA_WAVE, PERSON_ENTERED→
   smooth orient, PERSON_LOST→neutral; minimal priority check (safety stop
@@ -330,7 +395,42 @@ immediate antenna wave — with every number logged.
   today.
 - **Effort:** M
 
-### ⬜ Day 12 — First truth session (the 150 ms number)
+### ✅ Day 12a — Correlation instrument, phase 1 (approved by Pranav
+2026-08-26 — spec Addendum C; RESTRUCTURED same day into the per-decision
+pair per the process amendment: authoritative plan is
+`docs/plans/2026-08-26-correlation-instrument.md`. Slice A delivered and
+measured (rows #28–#30); gate closed by Pranav running the live sessions
+himself and closing the week ("close week 2..."). Slice B built the same
+night, provisional 220–240 ms tracking lag, quotability blocked on the
+truth redo. Entry below frozen as written.)
+
+Prep that makes Day 12's truth session calibrable: internal timelines on
+both sides of the chain, recorded in the same run artifact.
+
+- `t_frame` (capture t_mono) added to all perception event payloads
+  (TRACK_UPDATED, WAVE_DETECTED, ENTERED, EXITED).
+- StatePoller: dedicated thread streaming measured angles to
+  `state_fast.csv` at a measured-not-assumed rate — gate: sustained poll
+  cost + achieved Hz + disturbance check (set_target p95 with/without
+  poller) frozen BEFORE the truth session uses it.
+- Session-start antenna double-flick as the phone↔host clock sync marker.
+- Discrete wave delta analysis: WAVE_DETECTED (t_frame + publish) → first
+  antenna deviation in state_fast.csv.
+- **Deliverable:** a wave session run dir from which per-wave internal
+  latency is computable offline; kill-safe.
+- **Acceptance:** synthetic-lag unit test recovers a known lag; a live
+  smoke run (can be solo/scripted motion) yields a plausible delta.
+- **Freeze:** poll rate + cost + disturbance rows.
+- **Effort:** M
+
+### 🟡 Day 12 — First truth session (the 150 ms number) — INTERNAL HALF
+DONE (row #30: publish→antenna p50 99.9 / p95 108.0 ms, n=15 real waves,
+run_0042); TRUTH HALF CARRIED FORWARD past the Week-2 close (Pranav,
+2026-08-26): the session video was a handheld walking shot with the
+waving hand never in frame — annotation impossible, protocol deviation
+recorded in row #30's conditions. Owed: a 1-minute PROPPED-phone 240 fps
+take, subject in frame, ~8 waves; then the truth rows + proxy-vs-truth
+offset + slice B validation unblock. Demo clip also still owed.
 
 - iPhone 17 Pro 240 fps session per spec pin #3: n = 20–30 waves, hand and
   antennas in frame; annotate onset frames; compute wave-onset→antenna-onset.
@@ -645,6 +745,63 @@ stable (§46).
   own `embodiedlens/reachy/envelope.py` (documented limits incl. the 65°
   head-body yaw delta; added after real head-body contact); evaluate
   enabling the daemon's `check_collision` option as defense-in-depth.
+- (2026-08-25, Day 11) ~~**Head-body gaze coordination — a designed task,
+  not a tuning knob.** Six live iterations proved: naive body-follow either
+  gates unnaturally, limit-cycles (run_0030), never rests, or lurches
+  opposite (absolute retargeting from stale pixels in a moving frame).
+  Proper design needs pose-timestamped frame↔pose alignment feeding the
+  vendor gaze geometry (`reachy/gaze.py`, verified working).~~
+  **SUPERSEDED same day** (worklog day 11 addendum 2): the diagnosis was
+  wrong — the commanded head pose is WORLD-frame (daemon `ik(pose,
+  body_yaw)` source + physical sweep verification), so body follow needs
+  no frame alignment at all; v3/v6 failed on a frame-convention bug, not
+  stale pixels. Shipped as engine v7 inside the reopened Day 11.
+  Pose-timestamped alignment stays relevant ONLY if absolute pixel→pose
+  retargeting (`reachy/gaze.py` in the control loop) is revived.
+  Evidence file: worklog day 11's iteration table + addendum 2.
+- (2026-08-26, per Pranav — spec Addendum C, approved; now slice B of
+  `docs/plans/2026-08-26-correlation-instrument.md`) **Correlation
+  instrument, phase 2:** episode extraction (enter/enter_raw, movement
+  onset/offset via the engine's own target-x signal with hysteresis,
+  exit) + continuous cross-correlation (lag at peak = end-to-end tracking
+  latency, peak coefficient = signal quality) from run artifacts alone,
+  run in every session. Quotable only after Day 12's truth calibration
+  validates it. Slot: immediately after Day 12. Optical flow stays a
+  declared non-goal unless the frozen coefficient row is weak.
+- (2026-08-26, per Pranav) **Idle sleep / VAD wake — a final-product
+  behavior.** "When no activity detected, head will be down and a
+  low-power VAD for activity around robot; wake with the same sound the
+  Reachy Mini control app uses, same for going to sleep." Verified
+  foundations already in place: controller `wake_up()`/`goto_sleep()` wrap
+  the daemon's own choreographed plays, which play the app's exact sounds
+  (`wake_up.wav`/`go_sleep.wav`, daemon source 2026-08-25, heard live) and
+  end sleep with motors LIMP (real servo-side power saving);
+  `RobotState.doa.speech_detected` is a ready-made daemon-side VAD signal
+  readable at 3–7 ms via REST. Design sketch to spec later: an idle timer
+  in the social/arbitration layer (Day 13/14 territory) drops perception
+  to a low-power watch loop (camera + detector OFF, poll doa at ~1–2 Hz)
+  and plays goto_sleep; speech_detected wakes via wake_up() and restarts
+  perception. Measure before building (R13): sleep-state power draw vs
+  the ~9.4 W of run_0037, and whether the daemon's audio pipeline stays
+  cheap with everything else off — those rows decide if "low-power" is
+  real. Natural home: the blueprint's power/thermal-aware scheduler week,
+  or paired with Day 14's SocialState.
+- (2026-08-23/25, Days 10–11; +2026-08-26) Wave-gesture + person
+  discrimination: 4 photo-
+  confirmed FP modes — thumbs-up, dab (row #24), phone-in-raised-hand
+  (Day-11 addendum), and **jacket-draped-on-chair confirmed as person
+  0.54 and ORIENTED AT for a whole session** (2026-08-26, run_0041 +
+  `captures/debug/20260826-195311/`) — it beat the keypoint gate while
+  never once producing a nose, churning 18 track IDs in 24 s.
+  Evidence-backed lever: tracks that never produce a nose are dubious
+  gaze targets. (This entry's opening line was accidentally deleted by a
+  2026-08-26 edit and restored the same day.)
+  Levers to evaluate WITH instruments (add trailing
+  x-trajectory to WAVE_DETECTED payloads first): sustained periodicity,
+  min oscillation duration, gesture classifier when THUMBS_UP_DETECTED
+  becomes its own event, AND cooldown made churn-aware (per-track cooldown
+  resets on every ID switch — dark-scene churn multiplied false fires).
+  Not a blind tune.
 - (2026-08-23, Day 5 addendum 2) Day 15 (ExpressionEngine): Pollen's
   emotion apps play 81 curated recorded trajectories
   (`reachy-mini-emotions-library`, 50 Hz JSON + audio) via the daemon's

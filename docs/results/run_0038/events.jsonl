@@ -1,0 +1,2 @@
+{"t_unix": 1787796942.2104, "type": "POLLER", "payload": {"target_hz": 50.0, "samples": 1500, "errors": 0, "achieved_hz": 50.0}}
+{"t_unix": 1787796982.3067, "type": "POLLER_D", "payload": {"achieved_hz": 50.0, "errors": 0}}

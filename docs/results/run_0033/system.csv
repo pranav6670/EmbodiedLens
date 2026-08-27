@@ -1,0 +1,2 @@
+t_unix,ram_used_mb,ram_total_mb,cpu_pct_mean,gpu_pct,temp_max_c,power_in_mw,temps_json,power_json
+1787709473.403,2393,7546,38.5,26,51.718,9388,"{""cpu"": 51.718, ""soc2"": 49.406, ""soc0"": 50.687, ""gpu"": 51.218, ""tj"": 51.718, ""soc1"": 51.062}","{""VDD_IN"": 9388, ""VDD_CPU_GPU_CV"": 4232, ""VDD_SOC"": 1782}"

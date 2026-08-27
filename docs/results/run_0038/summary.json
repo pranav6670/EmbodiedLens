@@ -1,0 +1,42 @@
+{
+  "duration_s": 70.86,
+  "completed_cleanly": true,
+  "stages": {
+    "set_target_alone": {
+      "count": 361,
+      "p50": 5.0061,
+      "p95": 6.6671,
+      "p99": 13.7827,
+      "mean": 5.3967,
+      "min": 3.6728,
+      "max": 17.6969
+    },
+    "set_target_with_poller": {
+      "count": 353,
+      "p50": 6.1955,
+      "p95": 9.9047,
+      "p99": 11.5928,
+      "mean": 6.6864,
+      "min": 3.4256,
+      "max": 18.6283
+    },
+    "state_read": {
+      "count": 200,
+      "p50": 3.5264,
+      "p95": 4.8062,
+      "p99": 6.6617,
+      "mean": 3.8044,
+      "min": 3.1373,
+      "max": 12.1562
+    }
+  },
+  "counters": {},
+  "events": 2,
+  "system": {
+    "samples": 71,
+    "ram_used_mb_max": 1055,
+    "gpu_pct_mean": 0.0,
+    "temp_max_c": 48.062,
+    "power_in_mw_mean": 5843.845070422535
+  }
+}

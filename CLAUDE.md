@@ -58,6 +58,21 @@ supersede it as requirements get pinned down.
      `scripts/day4/` are frozen reproduction paths for numbers.md rows —
      historical artifacts, not precedent.)
 
+  2. **Torque-state transitions are motion commands** (earned 2026-08-26
+     by a sudden jerk with Pranav standing at the robot — Claude enabled
+     motor torque in the sleep pose via a raw REST call to a
+     just-discovered route, with an unknown control target; daemon/service
+     restarts drop and re-apply torque the same way). They go through
+     `ReachyController` like any motion, and torque is NEVER enabled
+     without first aligning the control target to the robot's CURRENT
+     measured pose (hold-in-place enable — see `scripts/head_up.py`), or
+     using the vendor's own boot/wake flow exclusively.
+  3. **Human-proximity rule** (same incident): when Pranav is physically
+     at the robot, no torque, bring-up, restart, or recovery command is
+     issued without telling him first and getting his go — debugging
+     happens WITH him, not AT him. Routine enveloped motion inside a
+     session he started is exempt; state transitions are not.
+
   Remaining blueprint candidates (the real-time plane never waits on the
   VLM; models never output joint angles; nothing bypasses safety
   arbitration; identity persists only with explicit consent) graduate here
@@ -66,12 +81,33 @@ supersede it as requirements get pinned down.
   people; face embeddings or any PersonMemory contents; home network details
   (hostnames/IPs beyond a placeholder). Enforced by `.gitignore` plus reading
   the diff before any push.
-- **Process:** brainstorm → dated spec → dated plan → execute, with Pranav
-  gating spec and plan. Reversible steps inside an approved direction: act,
-  then report faithfully. Irreversible or outward-facing actions: propose
-  first. Plans are task-ordered with phase gates — no calendar dates; tasks
-  are cut to real session sizes (1–2 h weekday evenings, longer weekend
-  blocks).
+- **Process (adopted from ../ondevice, 2026-08-26 — Pranav: "approve the
+  amendment"):** brainstorm → dated per-decision spec
+  (`docs/specs/YYYY-MM-DD-<slug>-design.md`) → paired plan
+  (`docs/plans/YYYY-MM-DD-<slug>.md`, same date+slug) → execute, with
+  Pranav gating spec and plan. Mechanics:
+  - The spec's Status line quotes Pranav's approval **verbatim**; pinned
+    decisions name the rejected alternatives.
+  - Every spec has `## Out of scope`, `## Phasing`, and an **adversarial
+    checklist written at design time** (ondevice retro: writing it late
+    cost four device round-trips).
+  - Every plan's final step is a **named human gate** — Pranav runs/judges
+    the artifact on the real robot; no task closes on self-verification.
+  - Specs are amended in place with dated sections; wrong decisions stay
+    next to their refutations. Never replaced, never deleted.
+  - **Threshold (full cycle required):** new subsystem or process; new
+    measurement methodology or anything producing quotable numbers;
+    event/payload contract changes; behavior Pranav judges live; new
+    dependency. **Direct execution + worklog entry suffices for:**
+    composing already-verified behavior on direct request, fixes inside an
+    approved spec's scope, record-keeping.
+  - Rules ruled on once get a standing token (e.g.
+    `pref_commit_week_gates_only`) cited by later specs instead of
+    re-litigating.
+  Reversible steps inside an approved direction: act, then report
+  faithfully. Irreversible or outward-facing actions: propose first. Plans
+  are task-ordered with phase gates — no calendar dates; tasks are cut to
+  real session sizes (1–2 h weekday evenings, longer weekend blocks).
 - **Pipelines:** any multi-step pipeline that took iteration to get right
   (deploy-to-Jetson, bench capture, replay) is written down with its gotchas in
   the worklog the moment it first works.
