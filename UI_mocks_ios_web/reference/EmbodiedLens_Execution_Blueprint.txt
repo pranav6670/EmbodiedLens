@@ -1,0 +1,1083 @@
+                                                                                             EMBODIEDLENS | EXECUTION BLUEPRINT
+
+
+
+
+                         EMBODIEDLENS
+                                  Execution Blueprint
+                              Event-Driven, Memory-Aware Embodied AI
+                              on Reachy Mini + Jetson Orin Nano Super
+NORTH STAR Build a production-quality edge robotics runtime where perception, reasoning, memory, resource
+scheduling, motion, privacy, remote observability, and telepresence operate as one coherent system.
+
+
+
+
+                Portfolio MVP -> Senior Systems Build -> Research-Grade Extensions
+                                Prepared as the implementation plan for EmbodiedLens
+
+
+
+
+                                 Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                      EMBODIEDLENS | EXECUTION BLUEPRINT
+
+0. Project North Star
+EmbodiedLens is a fully local embodied-AI runtime that enables Reachy Mini to perceive people and events, react with
+expressive social behaviors, remember consensual interactions, actively acquire new visual evidence when uncertain, and
+expose its internal state through a secure iOS observability and telepresence application.
+
+     DO NOT BUILD A "VLM on a robot" demo. Build a systems project whose model choice is only one implementation detail.
+
+
+
+
+1. Final Demo: Three Hero Scenarios
+Hero Demo A - First Encounter
+1.     Detect a new person and assign a temporary anonymous track.
+2.     Smoothly orient toward the person and enter a CURIOUS social state.
+3.     Recognize a wave and respond immediately without a VLM round trip.
+4.     Greet the person and determine that no consenting persistent identity exists.
+5.     Ask whether the person wants to be remembered.
+6.     Persist identity only after explicit consent, then perform a positive greeting expression.
+
+     Person enters -> Reachy notices -> head turn + tilt
+     Person waves -> antenna wave (fast reflex path)
+     Reachy: "Hi! I don't think we've met before."
+     Person: "I'm Alex."
+     Reachy: "Would you like me to remember you?"
+     Alex: "Sure."
+     Reachy: "Nice to meet you, Alex."
+
+
+This one scenario should visibly demonstrate real-time CV, tracking, fast reflexes, speech, social state, expression, identity,
+privacy, memory, and orchestration.
+
+Hero Demo B - Returning Person + Episodic Memory
+     PERSON_ENTERED
+        -> track
+        -> identity match
+        -> Alex
+        -> familiarity policy
+        -> HAPPY / FRIENDLY
+
+     Reachy: "Hey Alex! Good to see you again."
+
+
+If a relevant prior episode exists, Reachy can surface it naturally: for example, "Did you end up fixing that camera?" The key is
+to demonstrate persistent embodied relationship state rather than simple face recognition.
+
+Hero Demo C - Remote Telepresence + Active Perception
+From the iOS app on an external network, the user can securely view Reachy status, acquire a remote head-control lease, tilt
+or pan the head, inspect live video, and issue a visual query such as "check whether I left my laptop on the couch."
+
+     Remote query
+        -> orient toward target area
+        -> acquire visual evidence
+        -> if uncertain: move head and reobserve
+        -> invoke expensive model only if needed
+        -> return answer + confidence + evidence
+
+     Laptop found
+     Living-room couch
+     Confidence: 94%
+     Observed: 3:24 PM
+
+
+
+
+                                          Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                  EMBODIEDLENS | EXECUTION BLUEPRINT
+
+2. Scope Boundaries
+Core portfolio scope - must ship
+   Reachy control from Jetson; camera/audio access; person detection and tracking.
+   Gesture recognition, event bus, deterministic actions, and expressive social behaviors.
+   VAD, local ASR, local TTS, and a local VLM.
+   Consensual person memory and episodic event memory with evidence retrieval.
+   Local iOS dashboard plus secure remote iOS access and live telemetry.
+   Deterministic replay, benchmarking, graceful degradation, and fault-aware operation.
+
+Excellent-build additions
+   Active perception and uncertainty calibration.
+   Inference scheduling with power/thermal-aware policies.
+   Model shadow mode and hierarchical memory consolidation.
+   Remote WebRTC video, contextual notifications, failure injection, and sustained two-hour evaluation.
+
+Research extensions
+   Learned event-importance model.
+   Learned active-view policy and information-gain-driven motion.
+   Adaptive model selection and memory usefulness prediction.
+   Multi-camera iPhone + Reachy perception.
+   Task-level compute budgeting.
+
+
+3. Non-Goals
+   General-purpose humanoid autonomy or manipulation.
+   Arbitrary motor commands from an LLM/VLM.
+   Cloud-first intelligence.
+   Autonomous navigation or full SLAM.
+   Huge long-context multimodal models or training a foundation model from scratch.
+   Continuous facial identity collection or continuous home-video storage.
+   VLM inference on every frame.
+
+
+
+
+                                      Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                  EMBODIEDLENS | EXECUTION BLUEPRINT
+
+
+4. System Architecture
+                      iOS CONTROL PLANE
+               Status / Live / Memory / Timeline
+                      Telepresence / Replay
+                                |
+                       secure network API
+                                |
+  +-------------------------------------------------------------+
+  |                 JETSON ORIN NANO SUPER                       |
+  |                                                              |
+  | 1. REAL-TIME PERCEPTION PLANE                                |
+  |     Camera -> Detector -> Tracker -> Gesture -> Events       |
+  |                               |                              |
+  |                           Event Bus                          |
+  |                               |                              |
+  | 2. COGNITIVE PLANE                                         |
+  |     Memory -> Retrieval -> VLM -> Intent / Semantic Action |
+  |                               |                              |
+  | 3. SOCIAL STATE / EXPRESSION                               |
+  |     EmotionState -> ExpressionEngine -> movement / TTS       |
+  |                               |                              |
+  | 4. ACTION / SAFETY PLANE                                   |
+  |     Arbitration -> Compiler -> Safety -> Reachy              |
+  |                                                              |
+  | 5. RUNTIME / RESOURCE PLANE                                |
+  |     Scheduling / queues / thermal / GPU / replay             |
+  |                                                              |
+  | 6. DATA / MEMORY PLANE                                     |
+  |     Events / identities / episodes / traces / metrics        |
+  +-----------------------------+-------------------------------+
+                                |
+                           Reachy SDK
+                                |
+                           Reachy Mini
+
+
+
+
+5. Critical Architectural Rule: Two Latency Classes
+Real-time plane
+Person detection, tracking, face localization, wave detection, gaze target, safety, and motor control belong to a bounded-
+latency path. Initial target: roughly 10-100 ms depending on the operation. This plane must never wait for a VLM.
+
+Cognitive plane
+Contextual scene understanding, memory retrieval, complex visual queries, episodic summarization, and VLM reasoning
+belong to an asynchronous path where hundreds of milliseconds to several seconds may be acceptable.
+
+  DESIGN RULE The robot must remain responsive while cognition is running. This separation is one of the core senior-
+  level design decisions in the project.
+
+
+
+
+6. Core Event Model
+  struct Event {
+      EventId id;
+      Timestamp timestamp;
+      EventType type;
+      EntityId source;
+      float confidence;
+      Priority priority;
+      Payload payload;
+  };
+
+                                      Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                              EMBODIEDLENS | EXECUTION BLUEPRINT
+
+
+     PERSON_ENTERED / PERSON_EXITED / PERSON_TRACK_UPDATED
+     UNKNOWN_PERSON_DETECTED / KNOWN_PERSON_DETECTED
+     WAVE_DETECTED / THUMBS_UP_DETECTED
+     SPEECH_STARTED / SPEECH_ENDED / WAKE_WORD / USER_QUERY
+     OBJECT_APPEARED / OBJECT_DISAPPEARED / OBJECT_MOVED
+     VLM_REQUESTED / VLM_COMPLETED
+     MEMORY_RETRIEVED / MEMORY_CREATED
+     SOCIAL_STATE_CHANGED
+     ACTION_REQUESTED / ACTION_STARTED / ACTION_COMPLETED / ACTION_REJECTED
+     THERMAL_WARNING
+     REMOTE_SESSION_STARTED / REMOTE_SESSION_ENDED
+
+
+7. Repository Layout
+    embodiedlens/
+    |-- README.md
+    |-- docs/
+    |   |-- 00_project_vision.md
+    |   |-- 01_demo_spec.md
+    |   |-- 02_system_architecture.md
+    |   |-- 03_realtime_pipeline.md
+    |   |-- 04_event_system.md
+    |   |-- 05_social_behavior.md
+    |   |-- 06_memory_architecture.md
+    |   |-- 07_active_perception.md
+    |   |-- 08_inference_scheduler.md
+    |   |-- 09_ios_architecture.md
+    |   |-- 10_security_privacy.md
+    |   |-- 11_failure_modes.md
+    |   |-- 12_benchmark_methodology.md
+    |   |-- 13_experiments.md
+    |   |-- 14_results.md
+    |   `-- 15_resume_story.md
+    |-- runtime/{core,events,scheduler,tracing,health}/
+    |-- reachy/{transport,controller,actions,expressions,safety}/
+    |-- perception/{camera,person,tracking,face,gesture,objects,uncertainty}/
+    |-- audio/{vad,asr,tts,doa}/
+    |-- cognition/{vlm,router,planner,prompts}/
+    |-- memory/{sensory,working,episodic,semantic,identity,retrieval}/
+    |-- server/{api,websocket,webrtc,auth}/
+    |-- ios/EmbodiedLens/
+    |-- experiments/{latency,scheduling,active_perception,memory,power}/
+    `-- tests/
+
+
+
+
+                                  Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                  EMBODIEDLENS | EXECUTION BLUEPRINT
+
+
+8. Phase 0 - Lock the Demo and Measurement Methodology
+Before writing AI code, define exactly what success looks like and how every important subsystem will be measured.
+
+Create first
+     docs/00_project_vision.md
+     docs/01_demo_spec.md
+     docs/12_benchmark_methodology.md
+
+Functional metrics
+     Person detection success and tracking continuity.
+     Gesture accuracy and identity recognition accuracy.
+     Memory retrieval accuracy and false-memory rate.
+     Visual-query answer accuracy and action completion rate.
+     Active-perception success.
+
+Systems metrics
+     Camera FPS and dropped frames.
+     p50/p95/p99 latency for critical paths.
+     VLM and ASR latency.
+     Peak RAM, CPU/GPU utilization, queue depth.
+     Power, temperature, and VLM invocations/minute.
+
+    PHASE GATE You should be able to describe the experiment and expected outputs before implementing the subsystem.
+
+
+
+
+9. Phase 1 - Reachy Hardware Bring-Up
+Wrap the vendor SDK/daemon behind your own ReachyController interface so the rest of EmbodiedLens never depends
+directly on Reachy-specific calls.
+
+    ReachyController
+      lookAt()
+      setHeadPose()
+      nod()
+      shakeHead()
+      setAntennas()
+      setBodyYaw()
+      neutralPose()
+      stop()
+
+    State APIs
+      getRobotState()
+      getMotorState()
+      getAudioState()
+      getCameraFrame()
+
+
+Later implementations can include MockReachyController, SimulationReachyController, and RecordedReachyController
+without rewriting cognition.
+
+    PHASE GATE Keyboard arrows on the Jetson move Reachy while robot state is printed continuously.
+
+
+
+
+10. Phase 2 - Observability Before Intelligence
+Every subsystem emits timestamp, component, operation, latency, queue wait, confidence, and status. Every interaction carries
+a trace_id across perception, memory, cognition, and action.
+
+
+
+                                      Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                  EMBODIEDLENS | EXECUTION BLUEPRINT
+
+    12:34:05.231 detector start
+    12:34:05.242 detector complete 11ms
+    12:34:05.243 tracker update 2ms
+    12:34:05.251 gesture wave 0.92
+
+
+     Capture CPU, GPU, RAM, temperature, power, camera FPS, and queue depths.
+     Support reconstruction of person-entered -> wave -> action -> VLM -> memory paths.
+
+    PHASE GATE A terminal dashboard shows FPS, GPU, RAM, events/sec, last action, and Reachy state.
+
+
+
+
+11. Phase 3 - Fast Visual Perception
+    Reachy Camera -> capture thread -> frame scheduler
+                 -> person detector -> tracker -> gesture detector
+                 -> event generation
+
+
+Start deliberately small: person, face, wave, thumbs-up. Do not begin with general scene understanding.
+
+    Camera       30 FPS
+    Tracker      30 FPS
+    Detector     10-15 FPS
+    Gesture      10 FPS
+    VLM          event-driven only
+
+
+
+    PHASE GATE HUD shows track ID, confidence, gesture, and track age with no VLM involved.
+
+
+
+
+12. Phase 4 - Reflex Action Engine
+Reachy should feel alive before it becomes smart. Map high-confidence, low-level social events directly to deterministic
+reactions.
+
+    WAVE_DETECTED -> ANTENNA_WAVE
+    PERSON_ENTERED -> smooth orientation
+    SPEECH_STARTED -> orient toward audio direction
+    THUMBS_UP      -> small nod
+    PERSON_LOST    -> neutral pose
+
+
+
+    PHASE GATE Measure wave onset -> antenna motion onset. Target p95 under 150 ms; stretch goal under 100 ms.
+
+
+
+
+13. Phase 5 - Action Arbitration
+Create deliberate conflicts: tracker wants LOOK_LEFT, iOS wants LOOK_RIGHT, VLM wants NOD, idle wants TILT_HEAD,
+safety wants STOP. The system must resolve these deterministically.
+
+    Priority
+    100 EMERGENCY_STOP
+     90 SAFETY
+     80 REMOTE_MANUAL
+     70 DIRECT_USER_COMMAND
+     60 CONVERSATION
+     50 SOCIAL_REFLEX
+     40 AUTONOMOUS_PERCEPTION
+     20 IDLE
+
+
+                                      Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                   EMBODIEDLENS | EXECUTION BLUEPRINT
+Resources include HEAD, BODY, ANTENNA_LEFT, ANTENNA_RIGHT, SPEAKER, and CAMERA. Ownership is represented
+as time-bounded leases with owner, resource, priority, start, and expiration.
+
+    PHASE GATE Conflict tests prove the same input sequence always produces the same safe outcome.
+
+
+
+
+14. Phase 6 - Social State + Emotion Engine
+Emotion is a deterministic robot social-policy state, not free-form LLM output.
+
+    SocialState
+      IDLE
+      AWARE
+      CURIOUS
+      LISTENING
+      FRIENDLY
+      HAPPY
+      CONFUSED
+      CAUTIOUS
+      SLEEPY
+
+    Latent variables
+      valence
+      arousal
+      confidence
+      familiarity
+      engagement
+
+
+ExpressionEngine maps state into head tilt, motion speed/amplitude, antenna amplitude/frequency, body yaw, pauses, and
+TTS prosody.
+
+    PHASE GATE Record idle, curious, happy, confused, and listening. A viewer should identify most states without labels.
+
+
+
+
+15. Phase 7 - Local Speech Pipeline
+    microphones -> VAD -> ASR -> intent/router -> response -> TTS -> Reachy speaker
+
+
+Before adding an LLM, support deterministic commands such as look at me, look left, go to sleep, wake up, what do you see,
+and who am I.
+     Measure speech end -> ASR result.
+     Measure speech end -> action start.
+     Measure speech end -> first TTS audio.
+
+
+16. Phase 8 - Identity + Consent
+Every newly tracked person begins as a temporary identity such as person_17. A name is never persisted by default.
+
+    person detector -> tracker -> temporary identity
+                   -> optional face embedding
+                   -> identity-memory search
+                   -> UNKNOWN
+
+    After explicit consent:
+    person_17 -> supplied name -> consent=true -> persistent PersonMemory
+
+
+     PersonMemory: person_id, preferred_name, embeddings, created_at, last_seen, encounter_count, consent, familiarity.
+     Support "forget Alex" and "forget all people" from Reachy and iOS.
+
+    PHASE GATE Unknown -> consent -> remembered -> return -> recognized -> deleted -> unknown again.
+
+                                       Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                   EMBODIEDLENS | EXECUTION BLUEPRINT
+
+
+
+
+17. Phase 9 - Event Memory
+Sensory memory
+Keep a short rolling buffer, roughly 5-10 seconds, containing frames, detections, audio metadata, and recent events.
+
+Working memory
+Track people currently present, visible objects, active conversation, and recent events.
+
+Episodic memory
+    Episode 00482
+    15:31:04 Pranav entered.
+    15:31:06 Keys observed in right hand.
+    15:31:12 Keys placed on desk.
+    15:31:16 Conversation started.
+
+
+Store structured events plus selected evidence, embeddings, and confidence. Do not save every frame.
+
+
+18. Phase 10 - Memory Retrieval
+    "Where did I leave my keys?"
+      -> intent
+      -> memory retrieval
+      -> relevant episodes
+      -> evidence
+      -> VLM/LLM
+      -> grounded answer
+
+
+Construct 50-100 repeatable queries and measure Recall@K, MRR, answer accuracy, and false-memory rate.
+
+
+19. Phase 11 - Add the Local VLM
+Only after deterministic perception, actions, speech, identity, and memory are stable should the VLM enter the architecture.
+
+VLM responsibilities
+     Complex scene description and contextual object reasoning.
+     Visual question answering and social-context interpretation.
+     Memory-grounded response generation.
+
+VLM must not own
+   Tracking or simple gesture recognition.
+   Robot safety or direct motor angles.
+   Resource arbitration or identity persistence.
+Provide selected current evidence + event + recent context + retrieved memory + robot state rather than arbitrary frames.
+
+
+20. Phase 12 - Semantic Action Interface
+    Model output
+    {
+      "intent": "inspect_object",
+      "target": "desk",
+      "reason_code": "insufficient_visual_evidence"
+    }
+
+
+                                       Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                  EMBODIEDLENS | EXECUTION BLUEPRINT
+
+  Valid semantic actions:
+  LOOK_AT, LOOK_DIRECTION, OBSERVE, GREET, NOD,
+  ANTENNA_WAVE, ASK_USER, ANSWER, SPEAK, WAIT
+
+
+Semantic action -> ActionCompiler -> physical target -> safety validator -> Reachy. The model never outputs direct joint angles.
+
+
+21. Phase 13 - Event-Driven Cognitive Routing
+  frames -> cheap perception -> events -> importance router
+
+  Possible outcomes:
+  IGNORE
+  REFLEX
+  MEMORY_ONLY
+  FAST_MODEL
+  VLM
+  ACTIVE_OBSERVATION
+  ASK_HUMAN
+
+
+Compare periodic VLM inference against event-driven routing using accuracy, VLM calls/minute, GPU utilization, power, and
+latency.
+
+
+
+
+                                      Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                    EMBODIEDLENS | EXECUTION BLUEPRINT
+
+
+22. Phase 14 - iOS App V1: Local Observability
+Screen 1 - Home
+    Reachy        ONLINE
+    Current state FRIENDLY
+    Looking at     Pranav
+    Action         TRACK_PERSON
+
+    Jetson
+    GPU    58%
+    RAM    5.1 GB
+    TEMP 57 C
+    POWER 14.8 W
+
+
+
+Screen 2 - Live
+Show camera, bounding boxes, identity, gesture, confidence, and a compact performance HUD: detector latency, tracker
+latency, gesture latency, VLM state.
+
+Screen 3 - Timeline
+Chronological event trace: PERSON_ENTERED, IDENTITY_MATCH, WAVE, ANTENNA_WAVE, VLM_REQUEST,
+MEMORY_RETRIEVED, TTS_START.
+
+Screen 4 - Memory
+Known people, episodes, recent observations, delete/forget controls, and privacy state.
+
+Screen 5 - System
+CPU, GPU, RAM, temperature, power, model versions, queue depth, and transport/network metrics.
+
+
+23. Phase 15 - Remote Telepresence
+    iPhone -> secure private network -> Jetson -> EmbodiedLens API -> Reachy
+
+
+Do not expose the Reachy daemon directly to the public internet. Remote commands include look left/right/up/down, center,
+look around, pause autonomy, and resume autonomy.
+Remote control acquires a high-priority head lease so autonomous tracking and idle motion cannot fight the user.
+
+    PHASE GATE From office Wi-Fi or cellular, iPhone -> Jetson at home -> Reachy moves safely.
+
+
+
+
+24. Phase 16 - WebRTC Video
+    Reachy camera -> Jetson -> hardware encode -> WebRTC -> iPhone
+
+
+Expose bitrate, resolution, frame rate, network RTT, packet loss, and end-to-end camera-to-screen latency in diagnostics.
+
+
+25. Phase 17 - Remote Privacy Model
+     Emit REMOTE_SESSION_STARTED / REMOTE_SESSION_ENDED.
+     Provide a visible robot behavior indicating that remote viewing is active.
+     Settings: remote video, remote microphone, person alerts, identity alerts, recording policy.
+     Default policy: do not persist continuous remote video; retain only explicitly configured event evidence.
+
+
+
+                                        Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                    EMBODIEDLENS | EXECUTION BLUEPRINT
+
+26. Phase 18 - Active Perception
+When evidence is insufficient, the robot should take an action to acquire information rather than hallucinate.
+
+    candidate = phone
+    confidence = 0.52
+    occlusion = high
+
+    UNCERTAIN -> candidate viewpoints -> estimate usefulness
+              -> move head -> new observation -> confidence 0.93
+
+
+Candidate actions: LOOK_LEFT, LOOK_RIGHT, LOOK_DOWN, LOOK_UP, ZOOM/CROP, RUN_VLM, ASK_USER.
+Decision objective: expected information gain minus weighted motion, compute, and latency costs.
+
+
+27. Phase 19 - Uncertainty Calibration
+Do not treat raw neural confidence as truth. Create calibration datasets and measure Expected Calibration Error, Brier Score,
+and accuracy vs confidence for identity, objects, gestures, and any VLM confidence proxy.
+
+    confidence > 0.90       -> answer
+    0.60 - 0.90             -> reobserve
+    confidence < 0.60       -> ask or abstain
+
+
+
+
+28. Phase 20 - Edge Inference Scheduler
+The scheduler observes GPU/CPU load, RAM, temperature, power mode, queue depth, camera FPS, interaction state, and
+model latency.
+
+    Job classes
+    REALTIME           tracker, gesture, safety
+    INTERACTIVE        ASR, VLM, user-requested perception
+    BACKGROUND         memory consolidation, shadow evaluation
+
+
+Under light load and safe temperature, run the full model. Under contention, delay noncritical work, reduce resolution, use a
+smaller model, retrieve memory only, or skip work entirely.
+
+
+29. Service-Level Objectives
+    Pipeline                                                            Initial target
+    Tracker update                                                      p95 < 20 ms
+    Gesture response                                                    p95 < 100-150 ms
+    Safety stop                                                         p99 < 50 ms
+    ASR final result                                                    < 500 ms after speech
+    Simple command                                                      < 500 ms
+    VLM response                                                        <2s
+    Camera loop                                                         >= 25 FPS
+    Local UI telemetry                                                  >= 5-10 Hz
+
+
+30. Phase 21 - Graceful Degradation
+      VLM crashes: tracking, gestures, basic commands, ASR, and social reflexes continue.
+      Network fails: Reachy operates normally; iOS reports disconnected.
+      iOS closes: no effect on autonomy.
+      Camera fails: switch to audio-only operation and stop visual actions.
+      GPU OOM: unload expensive model and select fallback.
+                                        Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                   EMBODIEDLENS | EXECUTION BLUEPRINT
+     Temperature rises: reduce inference rate and suspend background jobs.
+
+
+31. Phase 22 - Deterministic Replay
+This should be a flagship engineering feature. Record enough structured state to reproduce interactions without the physical
+robot.
+     Timestamps, selected frames, and audio-event timestamps.
+     Detections, tracks, events, memory writes and reads.
+     Model requests and outputs, actions, robot states, system metrics.
+     Model versions and configuration.
+
+    embodiedlens replay session_00482
+
+    Use cases:
+    - bug reproduction
+    - model comparison
+    - scheduler comparison
+    - memory experiments
+    - regression tests
+
+
+
+
+32. iOS Replay UI
+    15:31:04 PERSON_ENTERED
+    15:31:05 WAVE
+    15:31:05 ANTENNA_WAVE
+    15:31:06 MEMORY_QUERY
+    15:31:06 VLM_START
+    15:31:07 VLM_END
+    15:31:07 TTS_START
+
+
+Allow time scrubbing. Selecting an event shows input/evidence, model, confidence, memory used, action, and latency.
+
+
+33. Evidence Trace
+Expose deterministic decision evidence, not hidden chain-of-thought.
+
+    WHY DID REACHY LOOK DOWN?
+    Trigger: object classification uncertain
+    Observation: phone candidate 0.53
+    Policy threshold: answer 0.85
+    Action: look down
+    New observation: phone 0.94
+    Outcome: answer provided
+
+
+
+
+34. Phase 23 - Shadow Mode
+    frame
+     |--------------------|
+     v                    v
+    production           shadow
+     |                    |
+    controls robot       logs only
+     |                    |
+     +--------- compare --+
+
+
+Use shadow mode for detectors, ASR, quantized vs floating-point models, VLMs, and retrievers. Measure agreement,
+accuracy, latency, power, and memory.
+
+
+
+                                       Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                  EMBODIEDLENS | EXECUTION BLUEPRINT
+
+35. Phase 24 - Long-Term Memory Consolidation
+ Sensory -> Working -> Episodic -> Consolidation -> Semantic
+
+
+Example: multiple episodes of leaving keys on the desk may form a semantic memory such as "Pranav commonly leaves keys
+on the desk." Retain source episodes, confidence, and last validation so summaries are never treated as unquestionable truth.
+
+
+36. Memory Decay
+Each memory carries importance, confidence, age, access_count, privacy_level, and source_quality. Retention combines
+importance/confidence/access with recency so low-value memories eventually disappear.
+
+  RESULT EmbodiedLens demonstrates memory formation, retrieval, consolidation, and forgetting - not merely a vector
+  database.
+
+
+
+
+37. Phase 25 - iPhone as Secondary Sensor
+As a research extension, the iPhone can optionally provide camera frames, device pose, depth, and AR-session localization to
+the Jetson.
+
+ Reachy camera ----                             > Jetson fusion
+ Phone camera ------/
+
+
+A person can walk through another room with the phone; the shared event memory can later answer where an object was last
+seen. This becomes heterogeneous distributed embodied perception.
+
+
+
+
+                                      Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                 EMBODIEDLENS | EXECUTION BLUEPRINT
+
+
+38. Benchmark Infrastructure
+Every benchmark run should emit a machine-readable artifact with enough metadata to reproduce the configuration.
+
+    results/
+      run_0042/
+        config.json
+        system.csv
+        events.jsonl
+        latency.csv
+        power.csv
+        memory.csv
+        summary.json
+
+    config.json includes:
+      git commit
+      model names / quantization
+      resolution
+      power mode
+      scheduler policy
+      temperature at start
+
+
+
+
+39. Primary Benchmark Matrix
+A. Reactive behavior
+Measure wave -> response, person entry -> gaze, and speech -> orientation. Report p50, p95, p99.
+
+B. VLM
+Measure model size, quantization, input resolution, prefill latency, decode latency, peak RAM, GPU usage, and power.
+
+C. Event routing
+Compare periodic VLM, every-event VLM, threshold routing, and EmbodiedLens routing. Report accuracy, VLM calls/minute,
+joules/task, and latency.
+
+D. Active perception
+Compare single observation, fixed second observation, random movement, uncertainty-triggered movement, and budget-aware
+active perception. Report task accuracy, motions/task, VLM calls/task, time/task, and energy/task.
+
+E. Memory
+Compare no memory, recent history, vector retrieval, structured episodic memory, and episodic+semantic memory. Measure
+Recall@1, Recall@5, MRR, answer accuracy, storage growth, and retrieval latency.
+
+
+40. Long-Duration Evaluation
+Run 30-minute, 1-hour, and 2-hour sessions. Capture temperature, power, GPU, RAM, FPS, model latency, event backlog,
+dropped frames, memory growth, and network stability. The goal is to prove the system remains healthy after sustained
+operation rather than only during a short demo.
+
+
+41. Failure-Injection Tests
+     VLM process death.
+     ASR process death.
+     Network disconnect.
+     Camera disconnect.
+     Artificially slow inference.
+     GPU memory pressure.
+     Event-queue overload.
+     iPhone disconnect.
+     Reachy daemon restart.
+                                     Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                   EMBODIEDLENS | EXECUTION BLUEPRINT
+For each test, record detection time, recovery behavior, capability lost, capability preserved, and recovery time.
+
+
+42. Research Hypothesis: Budget-Aware Active Embodied Perception
+    HYPOTHESIS An event-driven embodied agent under constrained edge compute can improve task accuracy while
+    reducing expensive multimodal inference by jointly deciding when to reason, when to retrieve memory, and when to acquire
+    additional physical observations.
+
+
+
+    Decision space
+    IGNORE
+    FAST_MODEL
+    MEMORY_RETRIEVAL
+    VLM
+    MOVE_AND_REOBSERVE
+    ASK_USER
+
+    Constraints
+    latency / power / thermal state / confidence /
+    GPU availability / motion cost
+
+
+
+
+43. Research Baselines
+     Baseline A - VLM periodically.
+     Baseline B - VLM on every event.
+     Baseline C - confidence-triggered VLM.
+     Baseline D - memory + confidence.
+     Proposed - event + memory + uncertainty + active observation + compute budget.
+
+
+44. Research Metrics
+Primary
+     Task accuracy.
+     VLM calls/task.
+     Joules/task.
+     Latency/task.
+     Motions/task.
+     Abstention accuracy.
+
+Secondary
+     GPU utilization.
+     RAM.
+     Thermal throttling.
+     Calibration error.
+     Memory footprint.
+
+
+
+
+                                       Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                   EMBODIEDLENS | EXECUTION BLUEPRINT
+
+
+45. Eight-Week Execution Schedule
+    Week                         Focus                                 Build                              Artifact
+    Week 1                       Robot foundation                      Reachy SDK wrapper;                Jetson fully controls Reachy
+                                                                       camera/audio; head/antenna         and records robot/system
+                                                                       control; system telemetry;         state.
+                                                                       events.
+    Week 2                       Real-time perception                  Detector; tracker; wave;           Reachy notices a person
+                                                                       DoA; reflex engine; arbiter.       and responds to a wave with
+                                                                                                          <150 ms target latency.
+    Week 3                       Social robot                          SocialState;                       Stranger enters -> curious
+                                                                       ExpressionEngine;                  expression -> greeting.
+                                                                       ASR/TTS; deterministic
+                                                                       voice; unknown-person flow.
+    Week 4                       Memory                                Consent; person memory;            Meet -> remember ->
+                                                                       episodic events; retrieval;        recognize on second
+                                                                       first VLM.                         encounter. Portfolio MVP.
+    Week 5                       iOS                                   SwiftUI; local discovery;          Full robot state visible and
+                                                                       telemetry WS; dashboard;           controllable from iPhone on
+                                                                       timeline; memory; preview;         LAN.
+                                                                       control.
+    Week 6                       Remote telepresence                   Secure remote network;             Control Reachy and inspect
+                                                                       WebRTC; leases; privacy            home from an external
+                                                                       indicator; remote visual           network.
+                                                                       queries.
+    Week 7                       Intelligent runtime                   Uncertainty; active                Reachy re-observes when
+                                                                       perception; cognitive router;      uncertain rather than
+                                                                       scheduler; thermal policy;         guessing.
+                                                                       degradation.
+    Week 8                       Systems polish                        Replay; shadow mode;               Reproducible engineering
+                                                                       failure injection;                 report + polished senior-level
+                                                                       benchmarks; two-hour run;          demo.
+                                                                       docs/demo.
+
+
+46. Research Extension - Weeks 9-12+
+Only after the eight-week system is stable should work shift to research experiments: learned event importance, learned
+viewpoint selection, multi-view iPhone fusion, adaptive VLM selection, memory consolidation, and compute-budget
+optimization. At this stage, stop adding product features and run controlled experiments.
+
+
+47. Phase Gates
+7. Reachy is reliably controllable.
+8. Perception runs continuously without blocking robot control.
+9. Fast reactions do not depend on a VLM.
+10. No component can bypass safety arbitration.
+11. Identity persistence requires consent.
+12. Memory answers are grounded in stored evidence.
+13. iOS disconnect does not affect autonomy.
+14. Network failure does not break local operation.
+15. Active perception measurably improves uncertain tasks.
+16. A two-hour run completes without uncontrolled resource growth.
+
+
+48. README Structure
+     Hero 10-15 second GIF: stranger -> wave -> Reachy reacts -> greeting.
+     Three-sentence "What is EmbodiedLens?" section.
+                                       Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                    EMBODIEDLENS | EXECUTION BLUEPRINT
+     Why fast perception is separated from slow reasoning.
+     Architecture diagram and demo scenarios.
+     Measured performance and edge optimization results.
+     Active-perception ablation and memory evaluation.
+     iOS screenshot and privacy architecture.
+     Failure-handling table, hardware/software, build/run, research findings.
+
+
+49. Final Charts
+17. Reactive latency distribution.
+18. VLM latency vs model/configuration.
+19. VLM calls/task: baseline vs EmbodiedLens.
+20. Energy/task.
+21. Accuracy: single view vs active perception.
+22. Temperature over a two-hour run.
+23. Memory retrieval performance.
+24. Scheduler policy vs FPS.
+
+
+50. Failure-Case Section
+For each failure, show Input, Expected, Actual, Root cause, and Mitigation. Suggested examples: partially occluded face, two
+simultaneous waves, TV speech, dark room, network latency spike, VLM OOM, and incorrect memory retrieval.
+
+
+51. Final Two-Minute Demo Video
+    Time                                      Scene                                               On-screen proof
+    0:00-0:15                                 Title + architecture flash                          "Local embodied intelligence on
+                                                                                                  Reachy Mini + Jetson Orin Nano
+                                                                                                  Super."
+    0:15-0:40                                 Stranger enters; track, tilt, wave, greet           Overlay: reactive latency; VLM NOT
+                                                                                                  INVOKED.
+    0:40-1:00                                 Consent + memory + returning person                 Name remembered only after consent;
+                                                                                                  second encounter personalized.
+    1:00-1:20                                 Visual memory query                                 Evidence retrieval + grounded answer.
+    1:20-1:40                                 Uncertain visual query                              Reachy repositions; confidence rises
+                                                                                                  from ~0.54 to ~0.93.
+    1:40-1:55                                 iPhone remote control                               Live video, head movement, telemetry,
+                                                                                                  timeline.
+    1:55-2:00                                 Measured results                                    Reactive latency; fewer VLM calls;
+                                                                                                  energy/task; two-hour run.
+
+
+52. Five-Minute Technical Deep Dive
+25. Minute 1 - architecture.
+26. Minute 2 - real-time vs cognitive plane.
+27. Minute 3 - memory + active perception.
+28. Minute 4 - scheduler + profiling.
+29. Minute 5 - iOS + robustness + experiments.
+
+
+53. Interview Questions You Should Be Able to Answer
+     Why not send every frame to the VLM?
+     What happens when tracking and the iPhone both want the head?
+     What happens when the GPU is saturated?
+     What happens if the VLM outputs nonsense?
+     Why episodic memory rather than a vector database of frames?
+     How do you prevent accidental biometric persistence?
+
+                                        Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                  EMBODIEDLENS | EXECUTION BLUEPRINT
+     Why is Reachy's daemon not internet-exposed?
+     What happens when the remote connection disappears while the robot is moving?
+     How do you reproduce a bug from yesterday?
+     How did you measure power/thermal behavior?
+     What evidence shows active perception is better than simply calling the VLM again?
+
+
+54. MVP Stop Point
+If time is constrained, stop after Reachy control, person detection/tracking, wave reflex, social state, ASR/TTS, consensual
+identity, episodic memory, local VLM, and an iOS local dashboard. This remains a strong portfolio project.
+
+
+55. Senior-Level Stop Point
+The project crosses the senior systems threshold when it additionally includes action arbitration, explicit SLOs, resource
+scheduling, graceful degradation, deterministic replay, remote telepresence, failure injection, and sustained benchmarking.
+
+
+56. Research-Level Stop Point
+The project begins to have a meaningful research story when it additionally demonstrates calibrated uncertainty, active visual
+information acquisition, budget-aware inference decisions, controlled baselines, ablations, and statistically meaningful
+evaluation.
+
+
+57. Recommended Implementation Priority
+    1 Reachy control                 13 episodic memory
+    2 telemetry                      14 VLM
+    3 camera                         15 event-driven cognition
+    4 detector                       16 iOS local app
+    5 tracker                        17 remote telepresence
+    6 events                         18 uncertainty
+    7 reflex actions                 19 active perception
+    8 action arbitration             20 scheduler
+    9 social expression              21 deterministic replay
+    10 VAD                           22 failure injection
+    11 ASR/TTS                       23 benchmarks
+    12 identity + consent            24 research experiments
+
+
+
+    ORDERING RULE Do not reorder this roadmap so the VLM comes first.
+
+
+
+
+                                      Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+                                                                                                  EMBODIEDLENS | EXECUTION BLUEPRINT
+
+
+58. First Seven Days
+Day 1: Get Jetson <-> Reachy reliable. Test head, body, antennas, camera, mic, speaker.
+Day 2: Build ReachyController, EventBus, and Telemetry. No AI.
+Day 3: Build camera capture; record timestamp, FPS, frame age, and dropped frames.
+Day 4: Add person detector; measure latency, GPU, RAM, and FPS.
+Day 5: Add tracker; Reachy smoothly follows a person.
+Day 6: Add wave detector and WAVE_DETECTED event.
+Day 7: Wire reflex behavior and collect end-to-end latency + system metrics.
+
+  WEEK-1 DEMO Walk into frame -> Reachy notices you -> tracks you -> you wave -> Reachy immediately antenna-waves.
+  Simultaneously log camera, detector, tracker, gesture, action latency, GPU, and temperature.
+
+
+
+
+59. Project Success Criterion
+The project is successful when the compelling part is not the model choice. A reviewer should notice clear architectural
+boundaries, latency-aware execution, resource ownership, event-driven reasoning, measured system behavior, local-first
+privacy, consent-aware memory, graceful degradation, deterministic debugging, active perception, and reproducible
+experiments.
+
+  FINAL STANDARD The project should feel less like "I made Reachy talk" and more like "I designed and evaluated an
+  edge embodied-AI runtime."
+
+
+
+
+                                      Reachy Mini + Jetson Orin Nano Super | Local-first embodied AI
+

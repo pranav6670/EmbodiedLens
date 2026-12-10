@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EmbodiedLens telemetry contract",
+  "schema_version": 1,
+  "transport": {
+    "websocket": "/api/v1/telemetry/ws",
+    "history": "/api/v1/history",
+    "snapshot": "/api/v1/snapshot",
+    "events": "/api/v1/events"
+  },
+  "envelope": {
+    "required": ["schema_version", "sequence", "timestamp_wall", "timestamp_monotonic_ns", "source", "topic", "status", "sample"],
+    "properties": {
+      "schema_version": { "type": "integer", "const": 1 },
+      "sequence": { "type": "integer", "minimum": 0 },
+      "timestamp_wall": { "type": "string", "format": "date-time" },
+      "timestamp_monotonic_ns": { "type": "integer", "minimum": 0 },
+      "source": { "type": "string" },
+      "topic": { "type": "string" },
+      "status": { "enum": ["ok", "degraded", "stale", "unavailable", "error"] },
+      "trace_id": { "type": ["string", "null"] },
+      "sample": { "type": "object" }
+    }
+  },
+  "topics": {
+    "reachy.state": {
+      "cadence_hz": 10,
+      "sample": {
+        "connected": true,
+        "daemon_state": "READY",
+        "control_owner": "autonomy",
+        "motor_mode": "enabled",
+        "social_state": "FRIENDLY",
+        "behavior": "TRACK_PERSON",
+        "focus": { "type": "person_track", "id": "track_17", "label": "Pranav", "confidence": 0.94 },
+        "command_age_ms": 12,
+        "motor_loop_hz": 50
+      }
+    },
+    "reachy.pose": {
+      "cadence_hz": 10,
+      "sample": {
+        "head": {
+          "yaw": { "actual_deg": -2.8, "target_deg": -2.0, "error_deg": 0.8, "limit_min_deg": -60, "limit_max_deg": 60 },
+          "pitch": { "actual_deg": 1.3, "target_deg": 1.0, "error_deg": 0.3, "limit_min_deg": -25, "limit_max_deg": 35 },
+          "roll": { "actual_deg": 0.1, "target_deg": 0.0, "error_deg": 0.1, "limit_min_deg": -20, "limit_max_deg": 20 }
+        },
+        "body_yaw": { "actual_deg": -2.1, "target_deg": -2.0, "error_deg": 0.1, "limit_min_deg": -160, "limit_max_deg": 160 },
+        "antennas": {
+          "left": { "actual_deg": 28.4, "target_deg": 30.0, "error_deg": 1.6 },
+          "right": { "actual_deg": 27.9, "target_deg": 30.0, "error_deg": 2.1 }
+        }
+      }
+    },
+    "reachy.io": {
+      "cadence_hz": 2,
+      "sample": {
+        "camera": { "state": "READY", "width": 1920, "height": 1080, "capture_fps": 30.0, "dropped_frames": 0, "frame_age_ms": 18 },
+        "microphone": { "state": "READY", "level_dbfs": -34.0, "vad_active": false },
+        "sound_direction": { "degrees": 21.0, "confidence": 0.82 },
+        "speaker": { "state": "READY", "volume_percent": 62 }
+      }
+    },
+    "jetson.tegrastats": {
+      "cadence_hz": 2,
+      "sample": {
+        "cpu": { "aggregate_percent": 42, "cores": [{ "id": 0, "utilization_percent": 48, "frequency_mhz": 1510 }] },
+        "gpu": { "utilization_percent": 61, "frequency_mhz": 918 },
+        "memory": { "used_mb": 5222, "total_mb": 8192, "swap_used_mb": 0, "emc_percent": 33 },
+        "thermal": { "peak_c": 57, "zones_c": { "cpu": 55, "gpu": 57, "soc": 53 } },
+        "power": { "vdd_in_w": 14.9, "mode_w": 25 },
+        "fan_percent": 38,
+        "throttled": false,
+        "uptime_s": 198000
+      }
+    },
+    "pipeline.latency": {
+      "cadence_hz": 1,
+      "sample": {
+        "window_s": 300,
+        "path": "reflex",
+        "end_to_end_ms": { "p50": 118, "p95": 164, "p99": 197 },
+        "stages": {
+          "capture": { "p50": 6, "p95": 9, "p99": 14 },
+          "detector": { "p50": 11, "p95": 17, "p99": 25 },
+          "tracker": { "p50": 2, "p95": 4, "p99": 7 },
+          "gesture": { "p50": 18, "p95": 34, "p99": 51 },
+          "action": { "p50": 22, "p95": 39, "p99": 61 }
+        },
+        "vlm_bypass_percent": 93
+      }
+    },
+    "pipeline.queue": {
+      "cadence_hz": 10,
+      "sample": { "name": "vlm", "depth": 0, "capacity": 8, "oldest_age_ms": 0, "dropped_total": 0, "backpressure": false }
+    },
+    "network.webrtc": {
+      "cadence_hz": 1,
+      "sample": {
+        "state": "CONNECTED",
+        "rtt_ms": 18,
+        "jitter_ms": 4.1,
+        "packet_loss_percent": 0.2,
+        "bitrate_mbps": 7.8,
+        "rendered_fps": 30.0,
+        "dropped_frames": 3,
+        "reconnects": 0,
+        "relay_in_use": false,
+        "glass_to_glass_ms": { "total": 72, "capture": 11, "encode": 20, "network": 17, "decode": 14, "render": 10 }
+      }
+    },
+    "event.created": {
+      "cadence": "event_driven",
+      "sample": {
+        "event_id": "evt_1024",
+        "type": "WAVE_DETECTED",
+        "confidence": 0.94,
+        "priority": "normal",
+        "fast_path": true,
+        "action": "ANTENNA_WAVE",
+        "end_to_end_ms": 118
+      }
+    },
+    "alert.changed": {
+      "cadence": "event_driven",
+      "sample": {
+        "alert_id": "alert_77",
+        "state": "active",
+        "severity": "warning",
+        "signal": "jetson.thermal.peak_c",
+        "observed": 81,
+        "threshold": 80,
+        "unit": "celsius",
+        "capability_lost": [],
+        "capability_preserved": ["tracking", "gesture", "motor_safety"],
+        "mitigation": "defer_vlm"
+      }
+    }
+  },
+  "rules": [
+    "null_means_unknown_or_unsupported",
+    "zero_is_a_measured_value",
+    "use_monotonic_time_for_durations",
+    "sequence_gaps_are_visible",
+    "unknown_major_schema_versions_are_rejected_visibly",
+    "downsampling_preserves_min_max_mean_count_percentiles_events_and_alert_boundaries"
+  ]
+}

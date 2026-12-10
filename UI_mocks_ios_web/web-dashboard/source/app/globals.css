@@ -1,0 +1,213 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "../vendor/shadcn-tailwind-4.13.0.css";
+
+:root {
+  --paper: #fbfaf4;
+  --paper-deep: #f4f1e5;
+  --ink: #1e2522;
+  --ink-soft: #65706a;
+  --grid: rgba(83, 128, 172, 0.12);
+  --grid-major: rgba(83, 128, 172, 0.08);
+  --lime: #83c92e;
+  --lime-soft: #e8f6cf;
+  --blue: #287ee7;
+  --blue-soft: #e4f0ff;
+  --coral: #f26c57;
+  --coral-soft: #ffe7e1;
+  --yellow: #f5c84c;
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: #fffef9;
+  --card-foreground: var(--ink);
+  --popover: #fffef9;
+  --popover-foreground: var(--ink);
+  --primary: var(--ink);
+  --primary-foreground: #fffef9;
+  --secondary: var(--paper-deep);
+  --secondary-foreground: var(--ink);
+  --muted: var(--paper-deep);
+  --muted-foreground: var(--ink-soft);
+  --accent: var(--lime-soft);
+  --accent-foreground: var(--ink);
+  --destructive: var(--coral);
+  --border: #c9cbc3;
+  --input: #c9cbc3;
+  --ring: var(--blue);
+  --chart-1: var(--blue);
+  --chart-2: var(--lime);
+  --chart-3: var(--coral);
+  --chart-4: var(--yellow);
+  --chart-5: #7f6ee7;
+  --radius: 0.85rem;
+  --sidebar: #f8f6ec;
+  --sidebar-foreground: var(--ink);
+  --sidebar-primary: var(--ink);
+  --sidebar-primary-foreground: #fffef9;
+  --sidebar-accent: var(--lime-soft);
+  --sidebar-accent-foreground: var(--ink);
+  --sidebar-border: #bfc4ba;
+  --sidebar-ring: var(--blue);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --font-sans: "Comic Sans MS", "Comic Neue", "Bradley Hand", cursive;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Comic Sans MS", "Comic Neue", "Bradley Hand", cursive;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid-major) 2px, transparent 2px),
+    linear-gradient(90deg, var(--grid-major) 2px, transparent 2px),
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.graph-paper {
+  background-color: rgba(251, 250, 244, 0.94);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.paper-card {
+  position: relative;
+  border: 2px solid var(--ink);
+  border-radius: 18px 15px 19px 14px;
+  background: rgba(255, 254, 249, 0.96);
+  box-shadow: 4px 5px 0 rgba(30, 37, 34, 0.1);
+}
+
+.paper-card::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 5px 4px -4px 5px;
+  z-index: -1;
+  border: 1px solid rgba(30, 37, 34, 0.12);
+  border-radius: inherit;
+  transform: rotate(0.25deg);
+}
+
+.sketch-heading {
+  display: inline-block;
+  position: relative;
+  letter-spacing: 0.035em;
+}
+
+.sketch-heading::after {
+  content: "";
+  position: absolute;
+  left: 2%;
+  right: -2%;
+  bottom: -0.3rem;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--blue);
+  transform: rotate(-1deg);
+  opacity: 0.9;
+}
+
+.metric-value {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.04em;
+}
+
+.doodle-note {
+  color: var(--ink-soft);
+  transform: rotate(-1.1deg);
+}
+
+.chart-grid line {
+  stroke: rgba(30, 37, 34, 0.13);
+  stroke-dasharray: 3 5;
+}
+
+.chart-path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  filter: drop-shadow(0.6px 0.7px 0 rgba(30, 37, 34, 0.14));
+}
+
+.status-dot {
+  width: 0.55rem;
+  height: 0.55rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: var(--lime);
+  box-shadow: 0 0 0 3px var(--lime-soft);
+}
+
+@media (max-width: 767px) {
+  .paper-card {
+    box-shadow: 2px 3px 0 rgba(30, 37, 34, 0.1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

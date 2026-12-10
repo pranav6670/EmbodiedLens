@@ -1,0 +1,150 @@
+{
+  "product": {
+    "name": "EmbodiedLens",
+    "hardware": ["Reachy Mini", "Jetson Orin Nano Super"],
+    "principles": [
+      "local_first",
+      "fast_plane_never_waits_for_vlm",
+      "evidence_grounded",
+      "one_motion_owner",
+      "bounded_observable_queues",
+      "consent_aware_memory"
+    ]
+  },
+  "visual_system": {
+    "style": "graph_paper_handwritten_xkcd_like",
+    "data_geometry": "exact",
+    "colors": {
+      "paper": "#FBFAF4",
+      "paper_deep": "#F4F1E5",
+      "ink": "#1E2522",
+      "ink_soft": "#65706A",
+      "healthy": "#83C92E",
+      "information": "#287EE7",
+      "warning_critical": "#F26C57",
+      "power_attention": "#F5C84C",
+      "cognition_replay": "#7F6EE7"
+    },
+    "grid": { "minor_px": 24, "major_px": 120 },
+    "metric_font": "system_monospace",
+    "minimum_ios_tap_target_pt": 44
+  },
+  "ios_navigation": [
+    { "tab": "Home", "screens": ["system_overview"] },
+    { "tab": "Live", "screens": ["telepresence", "remote_control_lease", "visual_query"] },
+    { "tab": "Timeline", "screens": ["event_timeline", "event_detail", "replay"] },
+    { "tab": "People", "screens": ["people", "person_memory_detail"] },
+    {
+      "tab": "More",
+      "screens": [
+        "telemetry",
+        "reachy_health",
+        "jetson_health",
+        "alerts",
+        "privacy",
+        "benchmarks",
+        "connections",
+        "settings"
+      ]
+    }
+  ],
+  "web_routes": [
+    {
+      "route": "/",
+      "name": "System overview",
+      "sections": ["overall_health", "headline_metrics", "reachy_state", "jetson_runtime", "latest_event_path", "alerts"]
+    },
+    {
+      "route": "/reachy",
+      "name": "Reachy motor and I/O",
+      "sections": ["control", "motor_loop", "head_pose_plot", "antenna_plot", "joint_snapshot", "robot_io", "safety"]
+    },
+    {
+      "route": "/jetson",
+      "name": "Jetson system health",
+      "sections": ["compute_tiles", "thermal_plot", "power_plot", "utilization_plot", "system_profile", "service_matrix"]
+    },
+    {
+      "route": "/telemetry",
+      "name": "Live telemetry",
+      "sections": ["stream_control", "time_range", "synchronized_signal_stack", "event_overlay", "sampling_contract"]
+    },
+    {
+      "route": "/latency",
+      "name": "Pipeline latency",
+      "sections": ["reflex_percentiles", "vlm_percentiles", "reflex_trend", "stage_bullets", "slo_status"]
+    },
+    {
+      "route": "/network",
+      "name": "Network and stream",
+      "sections": ["webrtc_tiles", "rtt_plot", "loss_plot", "bitrate_plot", "media_session", "glass_to_glass"]
+    },
+    {
+      "route": "/benchmarks",
+      "name": "Benchmark lab",
+      "sections": ["run_controls", "headline_results", "configuration_bars", "pareto_scatter", "reproducibility", "normalized_radar"]
+    }
+  ],
+  "future_web_routes": ["/events", "/events/:id", "/people", "/people/:id", "/alerts", "/privacy", "/logs", "/control"],
+  "time_windows": [
+    { "id": "LIVE", "purpose": "rolling high-frequency inspection", "suggested_span_seconds": 48 },
+    { "id": "1m", "purpose": "recent event investigation" },
+    { "id": "5m", "purpose": "session diagnosis" },
+    { "id": "30m", "purpose": "thermal and stability review" },
+    { "id": "2h", "purpose": "sustained evaluation" },
+    { "id": "24h", "purpose": "daily persisted health", "requires_persistence": true },
+    { "id": "7d", "purpose": "reliability trends", "requires_persistence": true },
+    { "id": "30d", "purpose": "benchmark and storage growth", "requires_persistence": true }
+  ],
+  "default_plot_lanes": [
+    { "metric": "camera.capture_fps", "chart": "line", "unit": "fps" },
+    { "metric": "jetson.gpu.utilization", "chart": "line", "unit": "percent" },
+    { "metric": "jetson.thermal.peak", "chart": "line_with_threshold", "unit": "celsius" },
+    { "metric": "jetson.power.vdd_in", "chart": "line_with_threshold", "unit": "watts" },
+    { "metric": "pipeline.queue.depth", "chart": "step_or_line", "unit": "items" }
+  ],
+  "chart_policy": {
+    "instant_value": "metric_card",
+    "trend": "line",
+    "mixed_units_same_time": "synchronized_small_multiples",
+    "motor_tracking": "actual_vs_target_line",
+    "latency_percentiles": "bullet_bar",
+    "latency_breakdown": "waterfall_or_stacked_duration",
+    "configuration_comparison": "horizontal_bar",
+    "energy_latency_tradeoff": "scatter_pareto",
+    "service_state_history": "state_timeline",
+    "normalized_multiobjective_summary": "radar_plus_exact_scores",
+    "radar_restrictions": ["0_to_100", "higher_is_better", "max_6_axes", "exact_values_visible", "never_live_health"]
+  },
+  "data_states": ["live", "cached", "stale", "offline", "mock", "replay", "degraded", "unavailable"],
+  "control_owners": ["autonomy", "local_operator", "remote_operator", "none"],
+  "social_states": ["CURIOUS", "FRIENDLY", "HAPPY", "LISTENING", "THINKING", "CAUTIOUS", "SLEEPY", "ERROR"],
+  "event_types": [
+    "PERSON_ENTERED",
+    "PERSON_EXITED",
+    "PERSON_TRACK_UPDATED",
+    "UNKNOWN_PERSON_DETECTED",
+    "KNOWN_PERSON_DETECTED",
+    "WAVE_DETECTED",
+    "THUMBS_UP_DETECTED",
+    "SPEECH_STARTED",
+    "SPEECH_ENDED",
+    "WAKE_WORD",
+    "USER_QUERY",
+    "OBJECT_APPEARED",
+    "OBJECT_DISAPPEARED",
+    "OBJECT_MOVED",
+    "VLM_REQUESTED",
+    "VLM_COMPLETED",
+    "MEMORY_RETRIEVED",
+    "MEMORY_CREATED",
+    "SOCIAL_STATE_CHANGED",
+    "ACTION_REQUESTED",
+    "ACTION_STARTED",
+    "ACTION_COMPLETED",
+    "ACTION_REJECTED",
+    "THERMAL_WARNING",
+    "REMOTE_SESSION_STARTED",
+    "REMOTE_SESSION_ENDED"
+  ]
+}
