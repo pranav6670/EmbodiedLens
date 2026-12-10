@@ -13,9 +13,13 @@ import json
 import time
 import urllib.request
 
+from embodiedlens.arbiter.core import PRIORITY
+from embodiedlens.arbiter.intents import (CH_ARBITER, CH_INTENTS_REFLEX,
+                                          IntentController)
 from embodiedlens.events.bus import EventPublisher, EventSubscriber
 from embodiedlens.reachy import RealReachyController
 from embodiedlens.reflex.engine import ReflexEngine
+from embodiedlens.reflex.settle import AntennaSettle
 from embodiedlens.telemetry import TelemetryEmitter
 from embodiedlens.tracing import Bench
 from embodiedlens.tracing.poller import StatePoller
@@ -35,11 +39,19 @@ def run(seconds: float, bench: Bench | None = None) -> None:
             bench.count("wave_backs")
 
     _await_daemon()
-    controller = RealReachyController()
-    # NEVER assume the physical head matches internal state: a killed prior
-    # session leaves the daemon holding its last pose — Day 11's perceptual
-    # deadlock (head stuck down -> camera sees the desk -> nobody ever
-    # detected -> nothing lifts the head). Start by announcing a known pose.
+    # From Day 13 the arbiter is the sole motion owner (spec 2026-08-27):
+    # the engine drives an IntentController; this process keeps a REST
+    # client for READS ONLY (bench STATE sampling + poller) — its motion
+    # methods are never called here.
+    state_client = RealReachyController()
+    intent_pub = EventPublisher(CH_INTENTS_REFLEX)
+    controller = IntentController(intent_pub, owner="reflex",
+                                  priority=PRIORITY["SOCIAL_REFLEX"])
+    arb_sub = EventSubscriber([CH_ARBITER],
+                              types=["LEASE_GRANTED", "LEASE_REVOKED",
+                                     "LEASE_REJECTED", "STOP_ACTIVE",
+                                     "STOP_RELEASED"])
+    # Day 11's known-pose lesson stands: announce neutral (as an intent)
     controller.neutral_pose(duration=1.0)
     def on_orient(angles: dict) -> None:
         if bench:
@@ -47,21 +59,29 @@ def run(seconds: float, bench: Bench | None = None) -> None:
 
     engine = ReflexEngine(controller, on_latency=on_latency,
                           on_orient=on_orient)
+    # F5b (amendment, approved 2026-08-28): every antenna gesture rolls the
+    # hunting lottery — watch afterwards, re-roll rest if a servo hunts
+    settle = AntennaSettle(
+        controller, state_client.get_state,
+        on_event=(lambda d: bench.event("SETTLE", d)) if bench else None)
     poller = None
     if bench:
         # motor-side timeline (spec Addendum C): fast measured-state stream
         # into the same run artifact the vision events land in
-        poller = StatePoller(controller, bench.run_dir)
+        poller = StatePoller(state_client, bench.run_dir)
         poller.start()
         time.sleep(1.2)  # let neutral finish so the flick is the first motion
         _sync_flick(controller, bench)
+        settle.gesture_done()  # the flick is an antenna gesture too
     t_end = time.time() + seconds if seconds > 0 else float("inf")
     try:
-        _loop(engine, sub, tel, bench, t_end, controller)
+        _loop(engine, sub, tel, bench, t_end, state_client, arb_sub, settle)
     except KeyboardInterrupt:
         pass  # clean stop: fall through to neutral + close
     finally:
         controller.neutral_pose(duration=0.8)
+        arb_sub.close()
+        intent_pub.close()
         if poller is not None:
             time.sleep(1.0)  # capture the final neutral in the state stream
             poller.stop()
@@ -78,8 +98,9 @@ def _sync_flick(controller, bench: Bench) -> None:
     the FIRST antenna motion of the session."""
     bench.event("SYNC_FLICK", {"t_unix": time.time(),
                                "t_mono": time.monotonic()})
-    for pos in (1.0, 0.0, 1.0, 0.0):
-        controller.set_antennas(pos, pos, duration=0.15)
+    from embodiedlens.reachy.interface import ANTENNA_REST
+    for pos in ((1.0, 1.0), (0.0, 0.0), (1.0, 1.0), ANTENNA_REST):
+        controller.set_antennas(pos[0], pos[1], duration=0.15)
         controller._sleep(0.22)
 
 
@@ -130,13 +151,39 @@ def _handle(engine, e, bench):
         return None
 
 
-def _loop(engine, sub, tel, bench, t_end, controller) -> None:
+def _drain_arbiter(engine, arb_sub, bench, held: list) -> None:
+    """Re-seed on ACQUISITION grants (spec decision 8): grant events fire
+    only when the lease was newly acquired, so a grant after a gap means
+    the robot may have moved under someone else — resume from its pose."""
+    e = arb_sub.recv(timeout_ms=0)
+    while e is not None:
+        if bench:
+            bench.event(e.type, e.payload)
+        if e.type == "LEASE_GRANTED" and e.payload.get("owner") == "reflex":
+            if not held[0] and e.payload.get("pose"):
+                engine.reseed(e.payload["pose"])
+            held[0] = True
+        elif (e.type in ("LEASE_REVOKED", "LEASE_REJECTED")
+              and e.payload.get("owner") == "reflex"):
+            held[0] = False
+        elif e.type == "STOP_ACTIVE":
+            held[0] = False
+        e = arb_sub.recv(timeout_ms=0)
+
+
+def _loop(engine, sub, tel, bench, t_end, state_client, arb_sub,
+          settle) -> None:
     next_state_sample = 0.0
+    held = [False]
     while time.time() < t_end:
+        _drain_arbiter(engine, arb_sub, bench, held)
+        sa = settle.tick()  # F5b: non-blocking hunt watch/re-roll
+        if bench and sa is not None:
+            bench.count(f"settle_{sa}")
         if bench and time.time() >= next_state_sample:
             next_state_sample = time.time() + 0.5
             try:
-                s = controller.get_state()
+                s = state_client.get_state()
                 bench.event("STATE",
                             {"yaw": round(s.head_pose.get("yaw", 0), 4),
                              "pitch": round(s.head_pose.get("pitch", 0), 4),
@@ -159,6 +206,8 @@ def _loop(engine, sub, tel, bench, t_end, controller) -> None:
                         "track_id": e.payload.get("track_id"),
                         "side": e.payload.get("side")})
                 action = _handle(engine, e, bench)
+                if action == "wave_back":
+                    settle.gesture_done()
                 if bench and action:
                     bench.count(action)
             elif e.type == "PERSON_ENTERED":
@@ -179,6 +228,7 @@ def _loop(engine, sub, tel, bench, t_end, controller) -> None:
                 bench.count(action)
         if engine.tick() == "neutral":
             tel.emit("return_to_neutral")
+            settle.gesture_done(delay=1.5)  # neutral's goto flies ~1.0 s
             if bench:
                 bench.count("neutrals")
 

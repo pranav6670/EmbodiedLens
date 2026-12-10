@@ -132,6 +132,34 @@ class TestReflexEngine(unittest.TestCase):
         self.assertLessEqual(abs(self.eng.cmd_yaw - self.eng.cmd_body),
                              BODY_FOLLOW_DEADBAND + BODY_MAX_STEP)
 
+    def test_locked_statue_sends_hold_keepalive_after_interval(self):
+        # Amendment 2026-08-28 A2: the stare keepalive is a HOLD intent —
+        # renews the lease with ZERO motor traffic (a same-pose set_target
+        # re-arms daemon IK and rings the loose right antenna gearbox, F5)
+        self.drive_gaze_left(2)
+        for _ in range(3):  # settle body follow far enough for pure lock
+            self.eng.handle(track_event(cx=0.5, cy=0.5,
+                                        nose=[0.5, NOSE_TARGET_CY]))
+        n = len(self.set_targets())
+        self.eng._last_cmd_t -= 10.0  # simulate 10 s of locked staring
+        a = self.eng.handle(track_event(cx=0.5, cy=0.5,
+                                        nose=[0.5, NOSE_TARGET_CY]))
+        self.assertEqual(a, "hold")
+        self.assertEqual(len(self.set_targets()), n)  # NO motor traffic
+        holds = [x for x in self.c.calls if x[0] == "hold"]
+        self.assertEqual(holds[-1][1], ("HEAD", "BODY"))
+
+    def test_wave_back_interleaves_holds(self):
+        # Amendment 2026-08-28 A2/F1: the wave-back blocks ~0.9 s > the
+        # 600 ms lease TTL — it must renew HEAD/BODY on its beats or an
+        # idle contender steals the head mid-gesture (lease timeline,
+        # slice-B session)
+        self.eng.handle(Event(type="WAVE_DETECTED", source="perception",
+                              payload={"track_id": 1, "side": "right"}))
+        holds = [x for x in self.c.calls if x[0] == "hold"]
+        self.assertGreaterEqual(len(holds), 3)
+        self.assertTrue(all(h[1] == ("HEAD", "BODY") for h in holds))
+
     def test_grace_neutral_resets_body(self):
         self.drive_gaze_left(6)
         t0 = self.eng._last_seen

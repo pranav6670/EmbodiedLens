@@ -16,6 +16,8 @@ import csv
 import json
 import os
 
+from embodiedlens.reachy.interface import ANTENNA_REST
+
 ANTENNA_THRESHOLD = 0.05   # rad — wave-back swings to 1.0, this is generous
 BASELINE_WINDOW_S = 0.5    # median over this window before the event
 CONTAMINATION_GUARD_S = 2.0  # a prior wave's flutter (~0.9 s) + settle can
@@ -92,8 +94,11 @@ def wave_deltas(events: list[dict], states: list[dict]) -> list[dict]:
             # antennas measurably aren't at rest in the baseline window
             base = sorted(s["ant_l"] for s in states
                           if t - BASELINE_WINDOW_S <= s["t_mono"] <= t)
+            # rest is ANTENNA_REST, not 0 (vendor INIT ±10°, adopted
+            # 2026-08-28) — comparing against 0 flagged every wave of the
+            # first arbiter session as contaminated (found 2026-08-28)
             off_rest = bool(base) and abs(
-                base[len(base) // 2]) > ANTENNA_THRESHOLD
+                base[len(base) // 2] - ANTENNA_REST[0]) > ANTENNA_THRESHOLD
             row["baseline_contaminated"] = (
                 (prev_t_frame is not None
                  and t - prev_t_frame < CONTAMINATION_GUARD_S) or off_rest)

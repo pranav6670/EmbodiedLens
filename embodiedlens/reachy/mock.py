@@ -48,6 +48,9 @@ class MockReachyController(ReachyController):
         self.calls.append(("goto_sleep",))
         return "mock-sleep"
 
+    def hold(self, resources: list[str]) -> None:
+        self.calls.append(("hold", tuple(resources)))
+
     def get_state(self) -> RobotState:
         self.calls.append(("get_state",))
         return self.state

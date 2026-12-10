@@ -3,3 +3,4 @@
 captures/
 __pycache__/
 *.egg-info/
+embodiedlens/observer/static/fixture.json

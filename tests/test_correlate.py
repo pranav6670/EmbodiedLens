@@ -17,14 +17,16 @@ DT = 0.02  # 50 Hz synthetic sampling
 
 def synthetic_states(t0: float, onset: float, n: int = 200,
                      value: float = 1.0) -> list[dict]:
-    """Antennas flat at 0 until `onset`, then stepped to `value`."""
+    """Antennas at REST until `onset`, then stepped to `value` (rest is
+    ANTENNA_REST since 2026-08-28 — a 0 baseline now reads off-rest)."""
+    from embodiedlens.reachy.interface import ANTENNA_REST
     out = []
     for i in range(n):
         t = t0 + i * DT
-        a = value if t >= onset else 0.0
         out.append({"t_unix": 1000.0 + t, "t_mono": t,
                     "head_yaw": 0.0, "head_pitch": 0.0, "body_yaw": 0.0,
-                    "ant_l": a, "ant_r": a})
+                    "ant_l": value if t >= onset else ANTENNA_REST[0],
+                    "ant_r": value if t >= onset else ANTENNA_REST[1]})
     return out
 
 

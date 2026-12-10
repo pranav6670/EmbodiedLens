@@ -1,5 +1,12 @@
 # EmbodiedLens — Week-by-Day Build Plan (2026-08-23)
 
+**FROZEN 2026-08-28 (Pranav: "make PLAN.MD ... as opposed to having it
+inside plans"): superseded as the living document by `/PLAN.md` at the
+repo root, which carries Weeks 0–2 verbatim from here plus the rolling-
+wave weeks and the migrated backlog. This file stays as the dated record
+of the plan as originally written and amended through 2026-08-28 — per
+the never-delete rule. No further edits land here.**
+
 **Status: v1 — APPROVED (Pranav, 2026-08-23; amendment: commits land at week
 gates, not day closes).** Task-ordered per spec pin #5:
 "Week N / Day N" are **ordinal unit labels, not calendar dates** — a "day" is
@@ -768,6 +775,17 @@ stable (§46).
   run in every session. Quotable only after Day 12's truth calibration
   validates it. Slot: immediately after Day 12. Optical flow stays a
   declared non-goal unless the frozen coefficient row is weak.
+- (2026-08-28, per Pranav — "jetson and robot are switched off now, I
+  cannot control remotely, plan to add this") **Remote power-on for the
+  rig.** Proposal: Wi-Fi smart plug on the rig outlet (Orin devkit
+  auto-boots on power; WoL from full-off is unreliable on Jetsons);
+  everything-up-on-boot via systemd (daemon already is; arbiter +
+  observability server join it); graceful off = head_down.py → poweroff
+  → plug off. Pinned-decision-to-gate when spec'd: flip the daemon to
+  boot LIMP (wake_up_on_start=false) so a remote power-on never moves
+  the robot with nobody home — wake stays a deliberate act. Hardware
+  (plug) is Pranav's purchase; lands with the observability spec or as
+  its own mini-pair.
 - (2026-08-26, per Pranav) **Idle sleep / VAD wake — a final-product
   behavior.** "When no activity detected, head will be down and a
   low-power VAD for activity around robot; wake with the same sound the

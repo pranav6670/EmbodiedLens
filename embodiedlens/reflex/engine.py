@@ -21,6 +21,8 @@ WAVE_DETECTED, latency = first motor dispatch wall-time − event.t_unix
 
 import time
 
+from embodiedlens.reachy.interface import ANTENNA_REST
+
 # Day-11 design v7 = iteration 1 (live-judged "works good") + lazy body
 # follow. The iteration history, each closed by a live verdict (worklog):
 #   v1 proportional set_target, head-only, deadband  → "works good"
@@ -55,6 +57,13 @@ ORIENT_YAW_LIMIT = 1.2      # WORLD gaze yaw — past neck-only reach (65°)
                             # owns the neck-delta safety during the lag
 ORIENT_PITCH_LIMIT = 0.30
 DEADBAND = 0.04             # inside this: no head commands — the "lock"
+KEEPALIVE_S = 0.3           # while locked, send a HOLD this often: renews
+                            # the arbiter lease with ZERO motor traffic.
+                            # (Amendment 2026-08-28 A2 — the original
+                            # same-pose set_target re-send was NOT harmless:
+                            # head pose has no daemon-side dedupe, every
+                            # re-send re-armed IK and rang the loose right
+                            # antenna gearbox at ~13 Hz, finding F5.)
 GRACE_S = 2.0
 BODY_FOLLOW_DEADBAND = 0.08  # body ignores gaze offsets smaller than this
 BODY_MAX_STEP = 0.02        # per event ≈ 0.3 rad/s at tracker rate — a
@@ -76,6 +85,7 @@ class ReflexEngine:
         self.cmd_yaw = 0.0   # commanded WORLD gaze (v1 semantics; see header)
         self.cmd_pitch = 0.0
         self.cmd_body = 0.0  # body lazily follows cmd_yaw, never leads
+        self._last_cmd_t = time.monotonic()  # locked-state lease keepalive
 
     # -- event handling ------------------------------------------------------
 
@@ -90,18 +100,26 @@ class ReflexEngine:
     def _wave_back(self, event) -> str:
         t_dispatch = time.time()
         # flutter: two quick both-antenna cycles, visibly different from a
-        # single flick (session feedback) and from the visibility indicator
+        # single flick (session feedback) and from the visibility indicator.
+        # The gesture blocks ~0.9 s > the 600 ms lease TTL, so each beat
+        # also HOLDs HEAD/BODY — the slice-B session's lease timeline shows
+        # an idle contender stealing the head mid-gesture without this
+        # (Amendment 2026-08-28, finding F1).
         self._c.set_antennas(1.0, 1.0, duration=0.15)
         latency_ms = (t_dispatch - event.t_unix) * 1e3
         self.wave_latencies_ms.append(latency_ms)
         if self._on_latency:
             self._on_latency(latency_ms)
+        self._c.hold(["HEAD", "BODY"])
         self._c._sleep(0.22)
         self._c.set_antennas(-0.4, -0.4, duration=0.15)
+        self._c.hold(["HEAD", "BODY"])
         self._c._sleep(0.22)
         self._c.set_antennas(1.0, 1.0, duration=0.15)
+        self._c.hold(["HEAD", "BODY"])
         self._c._sleep(0.22)
-        self._c.set_antennas(0.0, 0.0, duration=0.2)
+        self._c.set_antennas(*ANTENNA_REST, duration=0.2)  # rest, not 0:
+        # vertical is the backlash-oscillation point (KB; vendor INIT ±10°)
         return "wave_back"
 
     def _orient(self, event) -> str | None:
@@ -139,7 +157,13 @@ class ReflexEngine:
         if following:
             self.cmd_body += _clamp(gap, BODY_MAX_STEP)
         if locked and not following:
-            return None  # settled everywhere: statue
+            now = time.monotonic()
+            if now - self._last_cmd_t < KEEPALIVE_S:
+                return None  # settled everywhere: statue
+            self._last_cmd_t = now
+            self._c.hold(["HEAD", "BODY"])  # lease renewal, zero motor
+            return "hold"                   # traffic (A2/F5)
+        self._last_cmd_t = time.monotonic()
         self._c.set_target(head_pose={"x": 0, "y": 0, "z": 0, "roll": 0,
                                       "pitch": self.cmd_pitch,
                                       "yaw": self.cmd_yaw},
@@ -150,6 +174,17 @@ class ReflexEngine:
                              "body": round(self.cmd_body, 4),
                              "err_x": round(err_x, 4)})
         return "orient" if not locked else "follow"
+
+    def reseed(self, pose: dict) -> None:
+        """Re-seed command state from a lease grant's MEASURED pose (spec
+        2026-08-27 decision 8: resume from reality, not recollection — a
+        preempted-then-regranted engine holding stale integrator state
+        would snap the head on its first command)."""
+        head = pose.get("head_pose") or {}
+        self.cmd_yaw = _clamp(float(head.get("yaw", 0.0)), ORIENT_YAW_LIMIT)
+        self.cmd_pitch = _clamp(float(head.get("pitch", 0.0)),
+                                ORIENT_PITCH_LIMIT)
+        self.cmd_body = float(pose.get("body_yaw", 0.0))
 
     # -- housekeeping --------------------------------------------------------
 

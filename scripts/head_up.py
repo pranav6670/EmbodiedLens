@@ -48,6 +48,12 @@ def main() -> None:
         c.set_target(head_pose={k: hp.get(k, 0.0) for k in
                                 ("x", "y", "z", "roll", "pitch", "yaw")},
                      body_yaw=s.body_yaw)
+        # Pollen's canonical safe-enable (skills/safe-torque.md, in the KB):
+        # a FULL disable before enable resolves the mixed-motor-state edge
+        # case (some motors on, some off after a wedge). No-op when
+        # already fully disabled.
+        c.set_motor_mode("disabled")
+        time.sleep(0.2)
         c.set_motor_mode("enabled")
         time.sleep(0.5)
         mode = c.get_state().control_mode

@@ -133,6 +133,45 @@ by Pranav with Day 12's truth half explicitly carried forward; the
 week-gate commit made at this close. The week's full observation ledger
 is the retrospective's Week 2 closing entry.
 
+## Post-close: diagrams convention (Pranav's ask, same night)
+
+Adopted ../ondevice's diagram convention (`spec/scenes/*.json` +
+rendered PNGs): ours lives at `docs/diagrams/scenes/` + `docs/diagrams/`
+(README there states the rules — diagram numbers quote frozen rows, row #
+cited; provisional marked). Drew and saved scenes 01 (system HLD after
+Week 2), 02 (Week 1 LLD: controller/envelope/REST/bus), 03 (Week 2 LLD:
+pipeline + correlation instrument + clock discipline).
+
+Gotchas worth keeping (three, in discovery order):
+1. The Excalidraw MCP's `label` sugar is NOT real Excalidraw format —
+   excalidraw.com silently DROPS every label on import (first export:
+   text-less boxes). Scenes converted to real format.
+2. A first attempt at a PIL-based local renderer was REJECTED by Pranav
+   ("need the same font as excalidraw") — the actual ondevice
+   instructions are `spec/render.html`: a local page driving the REAL
+   Excalidraw library's exportToSvg (genuine Virgil font), loaded per
+   scene and full-page-screenshotted (the page tight-fits to the SVG).
+   Copied to `docs/diagrams/render.html`.
+3. ondevice's render.html imports `@excalidraw/utils@0.1.2` FIRST, which
+   draws every `\n` line of a multiline label at the same y — invisible
+   with their single-line labels, garbage with ours. Our copy prefers
+   `@excalidraw/excalidraw@0.18.0`. Bound multiline text ALSO overprints
+   through that old path — labels are standalone text elements now.
+All three PNGs rendered in genuine Virgil and eyeballed; pipeline
+documented in `docs/diagrams/README.md`.
+
+4. First Virgil render had layout debt Pranav rejected ("text leaking
+   out of boxes, arrows overlapping text... no planning"): box sizes had
+   been estimated for Helvetica, Virgil is ~wider; floating note texts
+   collided with arrows; diagonal cross-canvas arrows cut through
+   labels. Fix was structural, not nudging: `scenes/generate.py` — a
+   layout planner that auto-sizes every box from its text with Virgil
+   metrics, enforces row gaps, computes zones as bounding boxes, routes
+   long arrows as elbows through reserved corridors, and moved the row
+   references INSIDE the boxes (the floating notes were half the
+   collisions). Scenes are now generated artifacts; two polish
+   iterations against rendered output closed the remaining collisions.
+
 ## Artifacts
 
 - `docs/specs/2026-08-26-correlation-instrument-design.md` (+ frozen

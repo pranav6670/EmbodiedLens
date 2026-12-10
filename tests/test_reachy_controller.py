@@ -22,10 +22,20 @@ class TestComposedMoves(unittest.TestCase):
         self.assertEqual(head, {"yaw": 0.4, "pitch": -0.1})
         self.assertIsNone(ant)
 
-    def test_neutral_zeroes_everything(self):
+    def test_neutral_rests_antennas_off_vertical(self):
+        # vendor INIT offset ±10° — exactly 0 is the backlash-oscillation
+        # point (adopted 2026-08-28)
+        from embodiedlens.reachy.interface import ANTENNA_REST
+        self.c.neutral_pose()
+        g = [x for x in self.c.calls if x[0] == "goto"][-1]
+        self.assertEqual(tuple(g[2]), ANTENNA_REST)
+        self.assertEqual(g[1]["yaw"], 0)
+        self.assertEqual(g[3], 0.0)
+
+    def test_neutral_zeroes_head_and_body(self):
+        # (antennas deliberately NOT zero — see the rest-pose test above)
         self.c.neutral_pose()
         (_, head, ant, yaw, dur), = self.gotos()
-        self.assertEqual(ant, (0.0, 0.0))
         self.assertEqual(yaw, 0.0)
         self.assertTrue(all(v == 0 for v in head.values()))
 

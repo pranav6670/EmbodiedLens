@@ -11,6 +11,13 @@ import time
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
 
+# Antenna REST position: the vendor's INIT offset (~±10°), NOT 0/vertical —
+# exactly vertical is the documented gearbox-backlash oscillation point
+# (Pollen troubleshooting + INIT_ANTENNAS_JOINT_POSITIONS, default since
+# their PR #952; see docs/reachy_kb.md). Possibly a contributor to Day 9's
+# "antennas randomly moving" report. Adopted 2026-08-28, Pranav: "go ahead".
+ANTENNA_REST = (-0.1745, 0.1745)
+
 
 @dataclass
 class RobotState:
@@ -74,6 +81,16 @@ class ReachyController(ABC):
     @abstractmethod
     def get_state(self) -> RobotState: ...
 
+    def hold(self, resources: list[str]) -> None:
+        """Liveness signal, not motion (spec 2026-08-27 Amendment A2): a
+        behavior mid-blocking-gesture or in a deliberate stillness (the
+        deadband stare) renews its arbiter leases WITHOUT any motor
+        traffic — a same-pose set_target re-send is not harmless (it
+        re-arms daemon IK every call; head pose has no dedupe) and was
+        the measured cause of the right-antenna flutter (F5). Default is
+        a no-op: a direct-driving client (scripts, teleop) holds nothing;
+        IntentController publishes it as an intent."""
+
     def _sleep(self, seconds: float) -> None:
         """Overridable so mocks/tests never actually sleep."""
         time.sleep(seconds)
@@ -94,7 +111,8 @@ class ReachyController(ABC):
     def neutral_pose(self, duration: float = 1.0) -> str:
         return self.goto(head_pose={"x": 0, "y": 0, "z": 0,
                                     "roll": 0, "pitch": 0, "yaw": 0},
-                         antennas=(0.0, 0.0), body_yaw=0.0, duration=duration)
+                         antennas=ANTENNA_REST, body_yaw=0.0,
+                         duration=duration)
 
     def nod(self, amplitude: float = 0.20, period: float = 0.35, dips: int = 2) -> None:
         """Blocking convenience (teleop/demo use; reflexes get compiled

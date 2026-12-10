@@ -412,6 +412,46 @@ truth rows + proxy-vs-truth offset + slice B validation; Days 13–14
 FP discrimination design; demo clip; fluidity metrics into the
 methodology doc; YOLO26 anomalies still unexplained (row #25).
 
+### Day 13 slice B — live session, rows 31–33, gate NOT passed (2026-08-28)
+
+What went right: the conductor script (built the same evening on Pranav's
+ask — "instructions when to walk in… as opposed to doing this manually")
+ran the whole session hands-free and every measurement landed on the
+first try; the stop SLO beat its target 2× (p99 25.8 vs 50 ms); the
+kill-test statued exactly as designed; the lease-event archive made the
+failure ANALYZABLE — root causes were read off the timeline in minutes,
+not re-reproduced.
+
+What the session caught (the point of a live gate):
+
+1. **A green adversarial test hid a sibling failure mode.** The
+   keepalive fixed deadband-silence starvation (adversarial 11) — and
+   the live run immediately surfaced wave-back-blocking starvation
+   (same lease, different silence). Lesson: when a starvation bug is
+   found, enumerate every legitimate-quiet state, not just the one that
+   surfaced.
+2. **Executing intents verbatim is a safety gap at handover.** Every
+   ownership change (steal, release, restart) snapped the head because
+   nothing bounds per-command step size at the choke point. The
+   arbiter is exactly one place — that's the argument for fixing it
+   there once, not in every behavior.
+3. **Reseed-on-grant has a designed-in race** — the acquiring intent
+   executes before its grant event can reseed the sender. Caught only
+   because Pranav judged "resumed" harshly; a self-verified session
+   would have called it a pass.
+4. **Instrument rot from a config change:** ANTENNA_REST (2026-08-28)
+   silently invalidated correlate.py's rest-baseline check — all 22
+   waves flagged. Constants that encode physical conventions need one
+   owner (interface.py) and consumers must import it, never restate it.
+5. One-shot READY events + zmq slow-joiners don't mix (3 × 40 s dead
+   waits); repeat-until-confirmed (estop's pattern) is the house style
+   for a reason.
+
+Debt created: F1–F4 amendment spec (slew clamp at execution, blocking-
+action keepalive, heartbeat) — gate re-run after; check_collision still
+unevaluated; row #33's session had stop/kill interference — clean-run
+re-measure owed if quoted beyond the budget check.
+
 ## Standing critique of the evidence
 
 <!-- Append-only. Entries stay until closed by an artifact, then get a

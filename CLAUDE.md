@@ -35,7 +35,9 @@ supersede it as requirements get pinned down.
 - **The record lives at:** `docs/worklog/` + `docs/retrospective.md` (one entry
   each per unit of work, written the same day), `docs/numbers.md` (freeze
   table), `docs/results/` (raw artifacts), `docs/ledger.md` (revision ledger
-  per derived artifact), `docs/specs/` + `docs/plans/` (dated documents).
+  per derived artifact), `docs/specs/` + `docs/plans/` (dated documents),
+  and `/PLAN.md` (the LIVING master plan, rolling-wave, ondevice-style —
+  adopted 2026-08-28; the dated plan files remain frozen records).
 - **Numbers:** quoted ONLY from frozen rows in `docs/numbers.md`, per-run, with
   conditions attached — never pooled across differing conditions. Every figure
   in the blueprint (SLO table, 150 ms reflex, ≥25 FPS, demo confidences) is a
@@ -108,6 +110,14 @@ supersede it as requirements get pinned down.
   faithfully. Irreversible or outward-facing actions: propose first. Plans
   are task-ordered with phase gates — no calendar dates; tasks are cut to
   real session sizes (1–2 h weekday evenings, longer weekend blocks).
+- **Vendor alignment (adopted 2026-08-28, Pranav: "make sure we align
+  with safety and best practices as pollen's guidelines going ahead"):**
+  every new robot-facing design is checked against `docs/reachy_kb.md`
+  (vendor doctrine §5b, lifecycle contract §5e, rig-matching issues
+  §6c) during its spec's adversarial checklist; divergences are allowed
+  but must be recorded with rationale (live verdicts and frozen rows
+  outrank vendor doctrine). The KB is maintained per its update-log
+  triggers; vendor claims stay `[DOC]` until rig-verified.
 - **Pipelines:** any multi-step pipeline that took iteration to get right
   (deploy-to-Jetson, bench capture, replay) is written down with its gotchas in
   the worklog the moment it first works.

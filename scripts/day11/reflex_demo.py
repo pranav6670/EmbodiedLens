@@ -30,6 +30,12 @@ SECONDS = float(sys.argv[1]) if len(sys.argv) > 1 else 180.0
 
 
 def main() -> None:
+    # Day 13: the arbiter owns the robot — it must be up before the reflex
+    # runner's intents have anywhere to go. Its stderr is captured too.
+    arb = subprocess.Popen(
+        [sys.executable, "-m", "embodiedlens.arbiter",
+         "--seconds", str(SECONDS + 20), "--bench"],
+        stderr=open("/tmp/arbiter_stderr.log", "w"))
     cap = subprocess.Popen(
         [sys.executable, "-m", "embodiedlens.perception.camera",
          "--seconds", str(SECONDS + 25)],
@@ -57,7 +63,7 @@ def main() -> None:
         reflex.send_signal(signal.SIGINT)  # its handler neutrals the head
         reflex.wait(timeout=10)
     finally:
-        for p in (det, cap):
+        for p in (det, cap, arb):
             p.terminate()
         if reflex.returncode not in (0, None):
             print(f"\n*** reflex runner EXITED {reflex.returncode} — "
