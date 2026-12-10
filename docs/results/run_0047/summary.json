@@ -1,0 +1,27 @@
+{
+  "duration_s": 61.15,
+  "completed_cleanly": true,
+  "stages": {
+    "safety_stop": {
+      "count": 100,
+      "p50": 16.1873,
+      "p95": 18.3478,
+      "p99": 25.7886,
+      "mean": 16.5933,
+      "min": 11.7121,
+      "max": 28.868
+    }
+  },
+  "counters": {
+    "stopped": 100,
+    "released": 100
+  },
+  "events": 200,
+  "system": {
+    "samples": 61,
+    "ram_used_mb_max": 1259,
+    "gpu_pct_mean": 0.0,
+    "temp_max_c": 54.093,
+    "power_in_mw_mean": 5665.9672131147545
+  }
+}

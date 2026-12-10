@@ -1,0 +1,133 @@
+
+===== slice-B session 2026-08-28 18:13:38 =====
+[18:13:38] 
+[18:13:38] ================================================================
+[18:13:38]   P0  PRE-FLIGHT
+[18:13:38] ================================================================
+[18:13:38] daemon: running
+[18:13:38] camera: free
+[18:13:38] 
+[18:13:38] ================================================================
+[18:13:38]   P1  WAKE — hold-in-place enable via head_up.py.
+[18:13:38]   Stand CLEAR of the head; it will rise to neutral.
+[18:13:38] ================================================================
+[18:13:38] motors already enabled — skipping wake
+[18:13:38] 
+[18:13:38] ================================================================
+[18:13:38]   P2  LAUNCHING: arbiter, camera, detector, reflex (~15 s)
+[18:13:38] ================================================================
+[18:14:19] WARNING: no ARBITER_READY within 40s
+[18:14:19] warming up camera + detector (~12 s)...
+[18:14:34] 
+[18:14:34] ================================================================
+[18:14:34]   P3  WALK IN — 45 s. Move around; judge:
+[18:14:34]     - head finds your face and follows
+[18:14:34]     - body lazily squares up under a glued gaze
+[18:14:34]     - feel INDISTINGUISHABLE from Day 11
+[18:14:34] ================================================================
+[18:14:34] WATCH: Feel: tracking through the arbiter indistinguishable from Day 11
+[18:15:19] WARNING: no PERSON_ENTERED seen on the bus in 45 s
+[18:15:19] 
+[18:15:19] ================================================================
+[18:15:19]   P4  WAVE at the robot — antennas flutter back each time.
+[18:15:19]   Need 15 DETECTED waves (live count below, ~2 s cooldown
+[18:15:19]   between waves). Max 3 minutes.
+[18:15:19] ================================================================
+[18:15:33] wave 1/15
+[18:15:42] wave 2/15
+[18:15:45] wave 3/15
+[18:15:47] wave 4/15
+[18:15:51] wave 5/15
+[18:15:53] wave 6/15
+[18:16:15] wave 7/15
+[18:16:17] wave 8/15
+[18:16:19] wave 9/15
+[18:16:31] wave 10/15
+[18:16:33] wave 11/15
+[18:16:39] wave 12/15
+[18:16:41] wave 13/15
+[18:16:44] wave 14/15
+[18:16:47] wave 15/15
+[18:16:48] waves detected: 15 (enough)
+[18:16:48] 
+[18:16:48] ================================================================
+[18:16:48]   P5  STAND DEAD CENTER and HOLD STILL — locked stare.
+[18:16:48]   In 5 s an IDLE-priority contender attacks the HEAD lease
+[18:16:48]   for 30 s. The stare must NOT flinch.
+[18:16:48] ================================================================
+[18:16:53] WATCH: Adversarial-11: the stare holds rock-steady for the whole 30 s attack (no snap toward neutral)
+[18:16:53] $ /home/pranavnats/reachy_mini_env/bin/python scripts/day13/idle_contender.py 30
+[18:17:24] 
+[18:17:24] ================================================================
+[18:17:24]   P6  STOP DEMO — keep MOVING so it's mid-track when the
+[18:17:24]   stop lands. It must freeze instantly and IGNORE you.
+[18:17:24] ================================================================
+[18:17:24] SAFETY STOP in 5...
+[18:17:25] SAFETY STOP in 4...
+[18:17:26] SAFETY STOP in 3...
+[18:17:27] SAFETY STOP in 2...
+[18:17:28] SAFETY STOP in 1...
+[18:17:29] WATCH: Stop: froze mid-pose instantly and IGNORED you while latched (~10 s)
+[18:17:29] $ /home/pranavnats/reachy_mini_env/bin/python scripts/estop.py stop
+[18:17:29] latched. Keep moving — it must not follow you.
+[18:17:35] $ /home/pranavnats/reachy_mini_env/bin/python scripts/estop.py status
+[18:17:36] WATCH: Release: tracking resumed smoothly, no snap
+[18:17:36] $ /home/pranavnats/reachy_mini_env/bin/python scripts/estop.py release
+[18:17:43] 
+[18:17:43] ================================================================
+[18:17:43]   P7  KILL-TEST — keep it tracking you. The arbiter gets
+[18:17:43]   SIGKILLed mid-motion: the robot must STATUE (hold pose,
+[18:17:43]   no fall, no snap), then a restart must land SAFE.
+[18:17:43] ================================================================
+[18:17:43] SIGKILL arbiter in 5...
+[18:17:44] SIGKILL arbiter in 4...
+[18:17:45] SIGKILL arbiter in 3...
+[18:17:46] SIGKILL arbiter in 2...
+[18:17:47] SIGKILL arbiter in 1...
+[18:17:48] WATCH: Kill: robot STATUED — held its last pose, no fall/snap (~8 s window)
+[18:17:48] arbiter killed — robot should be a statue now
+[18:17:56] restarting arbiter...
+[18:17:56] WATCH: Restart: tracking resumed with NO snap (re-seed from measured pose)
+[18:18:36] WARNING: no ARBITER_READY within 40s
+[18:18:44] 
+[18:18:44] ================================================================
+[18:18:44]   P8  WIND-DOWN — you can step away now.
+[18:18:44] ================================================================
+[18:18:49] 
+[18:18:49] ================================================================
+[18:18:49]   P9  SAFETY-STOP p99 — fresh arbiter, 100 automated
+[18:18:49]   stop/release cycles (~2 min). No human needed.
+[18:18:49] ================================================================
+[18:19:29] WARNING: no ARBITER_READY within 40s
+[18:19:29] $ /home/pranavnats/reachy_mini_env/bin/python scripts/day13/stop_latency_session.py 100
+[18:19:52] 
+[18:19:52] ================================================================
+[18:19:52]   P11  VERDICTS — y/n on what you watched.
+[18:19:52] ================================================================
+VERDICT: Feel: tracking through the arbiter indistinguishable from Day 11 -> YES
+VERDICT: Adversarial-11: the stare holds rock-steady for the whole 30 s attack (no snap toward neutral) -> NO
+VERDICT: Stop: froze mid-pose instantly and IGNORED you while latched (~10 s) -> YES
+VERDICT: Release: tracking resumed smoothly, no snap -> NO
+VERDICT: Kill: robot STATUED — held its last pose, no fall/snap (~8 s window) -> YES
+VERDICT: Restart: tracking resumed with NO snap (re-seed from measured pose) -> NO
+[18:20:43] 
+[18:20:43] ================================================================
+[18:20:43]   P10  SLEEP — head_down.py on your Enter.
+[18:20:43] ================================================================
+[18:20:45] $ /home/pranavnats/reachy_mini_env/bin/python scripts/head_down.py
+[18:20:53] 
+[18:20:53] ================================================================
+[18:20:53]   SESSION SUMMARY
+[18:20:53] ================================================================
+[18:20:53]   [FAIL] adversarial-11 contender script
+[18:20:53]   [PASS] p99 loop 100/100 confirmed
+[18:20:53]   [YES] Feel: tracking through the arbiter indistinguishable from Day 11
+[18:20:53]   [NO] Adversarial-11: the stare holds rock-steady for the whole 30 s attack (no snap toward neutral)
+[18:20:53]   [YES] Stop: froze mid-pose instantly and IGNORED you while latched (~10 s)
+[18:20:53]   [NO] Release: tracking resumed smoothly, no snap
+[18:20:53]   [YES] Kill: robot STATUED — held its last pose, no fall/snap (~8 s window)
+[18:20:53]   [NO] Restart: tracking resumed with NO snap (re-seed from measured pose)
+[18:20:53] verdict transcript: results-out/day13_slice_b_session.txt
+[18:20:53] bench runs are in results-out/run_NNNN — from the Mac:
+[18:20:53]     ./scripts/jetson.sh pull-results
+[18:20:53] stderr logs: /tmp/{arbiter,arbiter2,arbiter_p99,camera,detector,reflex}_stderr.log

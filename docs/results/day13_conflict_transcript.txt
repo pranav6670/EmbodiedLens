@@ -1,0 +1,30 @@
+Day 13 slice A — five-way conflict transcript (run 1 of 2)
+==================================================================
+    event LEASE_GRANTED: {'owner': 'tracker', 'resources': ['HEAD', 'BODY'], 'priority': 50, 'pose': {'yaw': 0.0, 'pitch': 0.0, 'body': 0.0}}
+tracker  (SOCIAL_REFLEX 50)  wants LOOK_LEFT: HEAD+BODY
+    -> granted {'pose': {'yaw': 0.0, 'pitch': 0.0, 'body': 0.0}, 'preempted': []}
+idle     (IDLE 20)           wants TILT: HEAD
+    -> rejected {'reason': 'held', 'resource': 'HEAD', 'held_by': 'tracker', 'priority': 50}
+    event LEASE_REVOKED: {'owner': 'tracker', 'resource': 'HEAD', 'by': 'vlm'}
+    event LEASE_GRANTED: {'owner': 'vlm', 'resources': ['HEAD'], 'priority': 60, 'pose': {'yaw': 0.0, 'pitch': 0.0, 'body': 0.0}}
+vlm      (CONVERSATION 60)   wants NOD: HEAD
+    -> granted {'pose': {'yaw': 0.0, 'pitch': 0.0, 'body': 0.0}, 'preempted': ['tracker']}
+    event LEASE_REVOKED: {'owner': 'vlm', 'resource': 'HEAD', 'by': 'remote'}
+    event LEASE_GRANTED: {'owner': 'remote', 'resources': ['HEAD'], 'priority': 80, 'pose': {'yaw': 0.0, 'pitch': 0.0, 'body': 0.0}}
+remote   (REMOTE_MANUAL 80)  wants LOOK_RIGHT: HEAD
+    -> granted {'pose': {'yaw': 0.0, 'pitch': 0.0, 'body': 0.0}, 'preempted': ['vlm']}
+    event LEASE_REVOKED: {'owner': 'tracker', 'resource': 'BODY', 'by': 'stop'}
+    event LEASE_REVOKED: {'owner': 'remote', 'resource': 'HEAD', 'by': 'stop'}
+    event STOP_ACTIVE: {'source': 'safety', 'reason': 'conflict-suite', 'since': 1000.4000000000001}
+safety   (100)               STOP
+    -> stopped {'freeze_pose': {'yaw': 0.0, 'pitch': 0.0, 'body': 0.0}}
+tracker  re-requests HEAD while latched
+    -> rejected {'reason': 'stop_latched'}
+    event STOP_RELEASED: {'source': 'pranav'}
+pranav   RELEASE
+    -> released {}
+    event LEASE_GRANTED: {'owner': 'tracker', 'resources': ['HEAD'], 'priority': 50, 'pose': {'yaw': 0.0, 'pitch': 0.0, 'body': 0.0}}
+tracker  re-requests HEAD after release
+    -> granted {'pose': {'yaw': 0.0, 'pitch': 0.0, 'body': 0.0}, 'preempted': []}
+==================================================================
+run 2 transcript bit-identical to run 1: True

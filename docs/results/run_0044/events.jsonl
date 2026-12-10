@@ -1,0 +1,319 @@
+{"t_unix": 1787966073.576, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0032366028435161466, "y": 0.0013610296244722633, "z": -0.0017483176665536726, "roll": 0.03529185039241142, "pitch": 0.0414926764436816, "yaw": -0.05072240778858335}, "body_yaw": -0.04755340442445499}}}
+{"t_unix": 1787966074.8377, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966074.838, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966124.8315, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.0029916773901080026, "y": 0.0014569481746786487, "z": -0.002432455120217558, "roll": 0.05557325237865938, "pitch": 0.045841989533291105, "yaw": -0.06070556245372991}, "body_yaw": -0.05062136600022615}}}
+{"t_unix": 1787966127.4325, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966127.4328, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966128.327, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.0004674287288728106, "y": 0.0004599807592121592, "z": -0.0011301571792017018, "roll": 0.012833139085992207, "pitch": -0.10136200435509424, "yaw": -0.36321309776507243}, "body_yaw": -0.2699806186678728}}}
+{"t_unix": 1787966130.3416, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966130.3418, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966130.9689, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.0003492465132199834, "y": 0.0010975678956332228, "z": -0.0010950971460797487, "roll": 0.02854364713119073, "pitch": -0.13595384713926184, "yaw": -0.2606084772323538}, "body_yaw": -0.25770877236478773}}}
+{"t_unix": 1787966133.6392, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0014059707117835866, "y": 0.0007337675386261382, "z": -0.0009074987816003188, "roll": 0.022354682600329523, "pitch": -0.2775194954041398, "yaw": -0.12607918970866705}, "body_yaw": -0.20401944478879042}}}
+{"t_unix": 1787966134.0225, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966134.0227, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966134.3112, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.00014824314591184735, "y": -0.0008095111635226213, "z": -0.0019627809945837738, "roll": 0.02624648217815901, "pitch": -0.32893693159086834, "yaw": -0.12306833992848712}, "body_yaw": -0.20555342557667577}}}
+{"t_unix": 1787966134.9002, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966134.9004, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966142.7574, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.002236818413359283, "y": -0.0017119957958119532, "z": -0.0015256781569081834, "roll": -0.0009223939549312526, "pitch": -0.395329189187984, "yaw": 0.11210689901449118}, "body_yaw": 0.024543692606170175}}}
+{"t_unix": 1787966143.3084, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966143.3086, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966143.4276, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.004281906808154284, "y": -0.0030057481974272646, "z": -0.0029774093478774077, "roll": 0.003097141362584363, "pitch": -0.4703957341149343, "yaw": 0.1351957684197299}, "body_yaw": 0.026077673394055978}}}
+{"t_unix": 1787966144.0178, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966144.018, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966145.5985, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0018943410757032207, "y": -0.0001926519606791234, "z": -0.0014809809047709177, "roll": 0.01157213107338187, "pitch": -0.36809202255433293, "yaw": -0.2936503466877417}, "body_yaw": -0.24236896448593148}}}
+{"t_unix": 1787966146.1606, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966146.1608, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966146.2666, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.004118291159809465, "y": -0.001431501892009344, "z": -0.003184738619043781, "roll": 0.027430416560407206, "pitch": -0.4713173682402314, "yaw": -0.2935871149822069}, "body_yaw": -0.24083498369804568}}}
+{"t_unix": 1787966146.8554, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966146.8557, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966147.5977, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0037235159882261716, "y": -0.0005825428437062752, "z": -0.0022836967120486162, "roll": 0.0035246382154331957, "pitch": -0.4592215859823974, "yaw": -0.48890223116232756}, "body_yaw": -0.43411656297163637}}}
+{"t_unix": 1787966148.1597, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966148.1599, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966148.2668, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.00455933376883298, "y": -0.001524878897497416, "z": -0.0036036110106005548, "roll": 0.009847980616150914, "pitch": -0.5485033568820201, "yaw": -0.46379664674351584}, "body_yaw": -0.42798063982009404}}}
+{"t_unix": 1787966148.8574, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966148.8575, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966151.6719, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0034266384697966452, "y": 0.0009439048093382119, "z": -0.0013309872347934681, "roll": 0.014800508153784808, "pitch": -0.3917390383764283, "yaw": -0.5877889402732208}, "body_yaw": -0.5982525072753999}}}
+{"t_unix": 1787966152.2332, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966152.2334, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966152.3483, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.00543662912252049, "y": -0.0013485239866286559, "z": -0.003070393180329589, "roll": 0.013100373700728418, "pitch": -0.5203900539171231, "yaw": -0.6048270251052943}, "body_yaw": -0.6028544496390569}}}
+{"t_unix": 1787966152.9364, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966152.9366, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966153.6888, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0010363696246088758, "y": -0.0040418900280553656, "z": -0.0019388274419075424, "roll": 0.006057872212314741, "pitch": -0.4165965567638774, "yaw": -0.6164681300336543}, "body_yaw": -0.6135923151542566}}}
+{"t_unix": 1787966154.2424, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966154.2426, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966154.3624, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.002454649072529739, "y": -0.00640156010611815, "z": -0.0038195046093188467, "roll": 0.013186523232918801, "pitch": -0.5228203575032853, "yaw": -0.6078142993722425}, "body_yaw": -0.6074563920027138}}}
+{"t_unix": 1787966154.9546, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966154.9548, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966158.2898, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966158.29, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966158.791, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.001441135164773798, "y": -0.00021475215161295789, "z": -0.0010630567102093424, "roll": 0.006309169567958461, "pitch": -0.0795395675237649, "yaw": -0.6464613992295364}, "body_yaw": -0.5691068723055728}}}
+{"t_unix": 1787966175.6673, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0006990309382969064, "y": 0.00034591177814125636, "z": -0.0008995813989226831, "roll": 0.005587575189775762, "pitch": -0.32592058062778295, "yaw": -0.2818355486552294}, "body_yaw": 0.08436894333371026}}}
+{"t_unix": 1787966176.2214, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966176.2216, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966176.3444, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.0015554938516062404, "y": 0.0008113231048249719, "z": -0.002254324063731883, "roll": 0.007650740645732623, "pitch": -0.38048639569976794, "yaw": -0.3318470654116681}, "body_yaw": 0.05062136600022615}}}
+{"t_unix": 1787966176.9307, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966176.9309, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966177.7129, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0023432154039977997, "y": 0.0031122792286132606, "z": -0.001875095739711674, "roll": 0.018672567624060804, "pitch": -0.40160980167379523, "yaw": -0.3166771945975899}, "body_yaw": -0.1487961364249073}}}
+{"t_unix": 1787966178.1939, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966178.1941, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966178.3894, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.003562010701170011, "y": 0.003319215624600388, "z": -0.0031069087605505863, "roll": 0.024062475439665942, "pitch": -0.4789361421036662, "yaw": -0.32527688200194915}, "body_yaw": -0.1487961364249073}}}
+{"t_unix": 1787966178.9697, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966178.9699, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966179.7399, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0009514715245478986, "y": -0.000523494526927893, "z": -0.0007794982302517794, "roll": 0.011835584693199952, "pitch": -0.30838099050183554, "yaw": -0.23288210538650686}, "body_yaw": -0.15646604036433542}}}
+{"t_unix": 1787966180.3005, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966180.3007, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966180.4108, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.003186643183288199, "y": -0.001718352172819562, "z": -0.0023223581779536207, "roll": 0.011747909473203283, "pitch": -0.4062753172505791, "yaw": -0.23757652549637354}, "body_yaw": -0.15646604036433542}}}
+{"t_unix": 1787966181.0002, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966181.0004, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966187.0748, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966187.075, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966188.6389, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY", "ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0009451273679323271, "y": -0.00030850476187152114, "z": -0.0011353751968634918, "roll": 0.008651822617502664, "pitch": -0.10801066891312905, "yaw": -0.22544670657103047}, "body_yaw": -0.1948155600614765}}}
+{"t_unix": 1787966189.2415, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966189.2417, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966191.2459, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0011104204646171054, "y": -0.0004146395647400506, "z": -0.0013714111705637744, "roll": 0.008164289609095286, "pitch": -0.14594273673632108, "yaw": -0.08588204215173739}, "body_yaw": -0.17794177139473444}}}
+{"t_unix": 1787966191.8073, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966191.8076, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966191.9165, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.002502907635156555, "y": -0.0018624265690069548, "z": -0.0022428229266504285, "roll": 0.0052860040977015035, "pitch": -0.19121133937907908, "yaw": -0.1001477105575391}, "body_yaw": -0.1810097329705056}}}
+{"t_unix": 1787966192.5041, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966192.5043, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966193.2386, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0008342239587329301, "y": -0.0014352128117652609, "z": -0.0011189170969031492, "roll": 0.0030980999639602935, "pitch": -0.1937591932485121, "yaw": -0.18159411698065298}, "body_yaw": -0.17640779060684864}}}
+{"t_unix": 1787966193.6715, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966193.6717, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966193.907, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.001918205951413343, "y": -0.002685276395866408, "z": -0.0021523477283021397, "roll": 0.004851803934496524, "pitch": -0.2429882594249857, "yaw": -0.1740690170963554}, "body_yaw": -0.1794757521826198}}}
+{"t_unix": 1787966194.4986, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966194.4987, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966199.1341, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0003651536625279347, "y": -0.001828406555314238, "z": -0.0010208036924159725, "roll": -0.00616001497405208, "pitch": -0.344811156870094, "yaw": -0.4610456576556492}, "body_yaw": -0.2837864457588437}}}
+{"t_unix": 1787966199.6894, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966199.6896, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966199.8075, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.0025117807354997565, "y": -0.002644606985222755, "z": -0.0026646600607186655, "roll": -0.009037140758297563, "pitch": -0.44515807508382377, "yaw": -0.49084641847969535}, "body_yaw": -0.31139809994078504}}}
+{"t_unix": 1787966200.3933, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966200.3936, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966201.1884, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0034215433856455576, "y": -0.00034757367370991414, "z": -0.00222293853480951, "roll": 0.003597374320463864, "pitch": -0.40770879570578145, "yaw": -0.6218922800900823}, "body_yaw": -0.5062136600022615}}}
+{"t_unix": 1787966201.6108, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966201.611, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966201.8597, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.004656279039221889, "y": -0.0013295764821927211, "z": -0.003793445760144981, "roll": 0.017937545755529083, "pitch": -0.5009437256781097, "yaw": -0.6058395421465533}, "body_yaw": -0.5031456984264904}}}
+{"t_unix": 1787966202.4441, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966202.4443, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966204.2932, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0019647321173239833, "y": 0.0009671998534499591, "z": -0.001018189975865752, "roll": 0.014170179325418475, "pitch": -0.3567676219900513, "yaw": 0.47627471584323244}, "body_yaw": 0.268446637879987}}}
+{"t_unix": 1787966204.8548, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966204.855, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966204.9659, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.0038927156951498857, "y": -0.00013656383547846454, "z": -0.0020229734773497543, "roll": 0.007921880179082935, "pitch": -0.4251249014041383, "yaw": 0.4788427729660385}, "body_yaw": 0.28532042654672907}}}
+{"t_unix": 1787966205.5488, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966205.5491, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966207.3308, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0012217592278672197, "y": -0.0005036340824521319, "z": -0.0002551940599829494, "roll": -0.012001412568964864, "pitch": -0.2993833870641882, "yaw": -0.8128233190632517}, "body_yaw": -0.15953400194010658}}}
+{"t_unix": 1787966207.8827, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966207.883, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966208.0047, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.0018488688095841307, "y": -0.0008532445002052504, "z": -0.0013936005235354876, "roll": -0.03221201993008277, "pitch": -0.3020837008850983, "yaw": -0.8860169813096321}, "body_yaw": -0.1810097329705056}}}
+{"t_unix": 1787966208.5939, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966208.5941, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966213.7057, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966213.7059, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966213.8023, "type": "LEASE_GRANTED", "payload": {"owner": "idle-contender", "resources": ["HEAD"], "priority": 20, "pose": {"head_pose": {"x": 0.0015068716053803644, "y": 0.0006462782459081832, "z": -0.0011327402798607389, "roll": 0.009905247497648817, "pitch": -0.08155814857460819, "yaw": -0.27530410766684105}, "body_yaw": -0.19021361769781953}}}
+{"t_unix": 1787966214.6187, "type": "LEASE_REVOKED", "payload": {"owner": "idle-contender", "resource": "HEAD", "by": "reflex"}}
+{"t_unix": 1787966214.6236, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.0010518459563823228, "y": 0.0006010627128755829, "z": -0.0008786855209483302, "roll": 0.011760461391069663, "pitch": -0.010667307894417721, "yaw": 0.016896736805391728}, "body_yaw": -0.2024854640009046}}}
+{"t_unix": 1787966214.8253, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966215.3293, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966215.8289, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966215.9312, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966215.9314, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966216.3413, "type": "LEASE_GRANTED", "payload": {"owner": "idle-contender", "resources": ["HEAD"], "priority": 20, "pose": {"head_pose": {"x": 0.00018303173359303357, "y": -0.0007390118782445412, "z": -0.0007983018289677846, "roll": -0.017080197388383178, "pitch": -0.31988447692553157, "yaw": -0.736652044837552}, "body_yaw": -0.3436116964863838}}}
+{"t_unix": 1787966217.3245, "type": "LEASE_REVOKED", "payload": {"owner": "idle-contender", "resource": "HEAD", "by": "reflex"}}
+{"t_unix": 1787966217.3326, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY", "ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.001197637021968278, "y": -0.000121585437331879, "z": -0.001055922368872031, "roll": 0.031236543655734226, "pitch": -0.003950666962564409, "yaw": 0.05702217545045915}, "body_yaw": -0.38196121618352485}}}
+{"t_unix": 1787966217.4351, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966217.9331, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966217.9333, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966217.9334, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966217.9335, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966217.9432, "type": "LEASE_GRANTED", "payload": {"owner": "idle-contender", "resources": ["HEAD"], "priority": 20, "pose": {"head_pose": {"x": 0.0014313700394471705, "y": 4.57974495014218e-05, "z": -0.002188157955867881, "roll": 0.038207716317264405, "pitch": -0.004286313377947382, "yaw": -0.008423395391790588}, "body_yaw": -0.29145634969827183}}}
+{"t_unix": 1787966219.865, "type": "LEASE_REVOKED", "payload": {"owner": "idle-contender", "resource": "HEAD", "by": "reflex"}}
+{"t_unix": 1787966219.8715, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -9.344291127085948e-05, "y": 0.00020898809156498868, "z": -0.0011592579443029938, "roll": 0.004127052894932145, "pitch": 0.0039026358133236183, "yaw": 0.03252633171322236}, "body_yaw": -0.05062136600022615}}}
+{"t_unix": 1787966219.9731, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966220.4758, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966220.9773, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966221.4788, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966221.8966, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.00032645633140788023, "y": 0.0008984994888306939, "z": -0.0011117387462109551, "roll": 0.02474353044323551, "pitch": -0.1756247164746536, "yaw": -0.13453685329045809}, "body_yaw": -0.1702718674553063}}}
+{"t_unix": 1787966221.9983, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966222.3491, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966222.3493, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966222.5061, "type": "LEASE_GRANTED", "payload": {"owner": "idle-contender", "resources": ["HEAD"], "priority": 20, "pose": {"head_pose": {"x": 0.0011883827963004626, "y": 4.8022437416209504e-05, "z": -0.0019341316764274474, "roll": 0.04349563536050471, "pitch": -0.21493797469985743, "yaw": -0.11062854695409993}, "body_yaw": -0.1672039058795347}}}
+{"t_unix": 1787966222.5583, "type": "LEASE_REVOKED", "payload": {"owner": "idle-contender", "resource": "HEAD", "by": "reflex"}}
+{"t_unix": 1787966222.5676, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.0014401192136519944, "y": -0.00043192503700234145, "z": -0.001999952425349283, "roll": 0.019844044453822887, "pitch": -0.22382986291596985, "yaw": -0.1369400997441897}, "body_yaw": -0.1672039058795347}}}
+{"t_unix": 1787966223.0702, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966223.1585, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966223.1587, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966223.5714, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966224.0729, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966224.5744, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966225.0759, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966225.5776, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966226.0818, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966226.5808, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966227.0823, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966227.5837, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966228.0851, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966228.5866, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966229.0881, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966229.5896, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966230.0911, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966230.5926, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966231.0942, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966231.596, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966232.0974, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966232.5989, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966233.1029, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966233.6018, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966234.1032, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966234.6052, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966235.1066, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966235.6084, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966236.1099, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966236.6114, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966237.1128, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966237.6144, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966238.1158, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966238.6172, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966239.1186, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966239.6218, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966240.1219, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966240.6233, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966241.1248, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966241.6281, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966242.1277, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966242.6292, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966243.1308, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966243.6322, "type": "LEASE_REJECTED", "payload": {"owner": "idle-contender", "reason": "held", "resource": "HEAD", "held_by": "reflex", "priority": 50}}
+{"t_unix": 1787966249.6547, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "stop"}}
+{"t_unix": 1787966249.6549, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "stop"}}
+{"t_unix": 1787966249.6605, "type": "STOP_ACTIVE", "payload": {"source": "estop", "reason": "manual", "since": 428.372882427}}
+{"t_unix": 1787966249.6726, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966249.7041, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966249.7418, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966249.782, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966249.8207, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966249.8591, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966249.8992, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966249.9384, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966249.9783, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966250.0166, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966250.0544, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966250.1072, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966250.1455, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966250.1846, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966250.2218, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966250.6806, "type": "STOP_ACTIVE", "payload": {"source": "republish", "reason": "manual", "since": 428.372882427}}
+{"t_unix": 1787966251.6886, "type": "STOP_ACTIVE", "payload": {"source": "republish", "reason": "manual", "since": 428.372882427}}
+{"t_unix": 1787966252.2274, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966252.6963, "type": "STOP_ACTIVE", "payload": {"source": "republish", "reason": "manual", "since": 428.372882427}}
+{"t_unix": 1787966252.89, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.0708, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.113, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.1539, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.1945, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.2522, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.2938, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.336, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.379, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.4195, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.4611, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.5037, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.5446, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.5852, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.6254, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.6671, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.698, "type": "STOP_ACTIVE", "payload": {"source": "republish", "reason": "manual", "since": 428.372882427}}
+{"t_unix": 1787966253.7099, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.7654, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.8075, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.8505, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.9061, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.9467, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966253.9874, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.0279, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.0708, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.1111, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.1541, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.1955, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.2378, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.2934, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.3356, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.378, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.4188, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.4586, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.5012, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.5425, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.5828, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.6232, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.6647, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.7057, "type": "STOP_ACTIVE", "payload": {"source": "republish", "reason": "manual", "since": 428.372882427}}
+{"t_unix": 1787966254.7069, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.7477, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.8028, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.8428, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.883, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.923, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966254.9644, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.0068, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.0471, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.0875, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.1286, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.1715, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.2118, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.2521, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.3099, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.3519, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.3941, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.4366, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.4768, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.5173, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.5579, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.5995, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.6424, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.6833, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.7142, "type": "STOP_ACTIVE", "payload": {"source": "republish", "reason": "manual", "since": 428.372882427}}
+{"t_unix": 1787966255.7241, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.7663, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.8234, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.8655, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.906, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.9477, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966255.9882, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.0295, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.072, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.1121, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.1526, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.1948, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.2372, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.2774, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.3341, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.3762, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.4185, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.4589, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.5009, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.5428, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.5853, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.6237, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.6653, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.7056, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.7162, "type": "STOP_ACTIVE", "payload": {"source": "republish", "reason": "manual", "since": 428.372882427}}
+{"t_unix": 1787966256.7476, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.7884, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.846, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.8878, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.9293, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966256.9717, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966257.0118, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966257.0524, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966257.0936, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966257.1365, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966257.1765, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966257.2173, "type": "LEASE_REJECTED", "payload": {"owner": "reflex", "reason": "stop_latched"}}
+{"t_unix": 1787966257.2276, "type": "STOP_RELEASED", "payload": {"source": "estop"}}
+{"t_unix": 1787966257.2648, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.0012836450441501305, "y": 0.00016665482107382348, "z": -0.0015139427453655652, "roll": 0.007517539364346237, "pitch": -0.0941112315008994, "yaw": -0.33876705280405117}, "body_yaw": -0.342077715698498}}}
+{"t_unix": 1787966264.1648, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966264.1651, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966265.6488, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY", "ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": 0.0014228205592494237, "y": 0.00032899826046624856, "z": -0.0011203968532319808, "roll": 0.0065536899348234146, "pitch": -0.10796638824674698, "yaw": -0.24925451419930927}, "body_yaw": -0.15800002115222123}}}
+{"t_unix": 1787966266.245, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787966266.2452, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787966266.2454, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787966266.2454, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787966266.2699, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": 0.0017090833111385233, "y": 0.0006758120281549568, "z": -0.0014734260461723436, "roll": 0.01380877912971172, "pitch": -0.10560717091457783, "yaw": -0.21244297341413004}, "body_yaw": -0.14112623248547917}}}

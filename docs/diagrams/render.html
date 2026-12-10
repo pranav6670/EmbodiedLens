@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Excalidraw Local Renderer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #ffffff; }
+  #status { font: 14px monospace; padding: 8px; color: #888; }
+  #out svg { display: block; }
+</style>
+</head>
+<body>
+<div id="status">loading…</div>
+<div id="out"></div>
+<script type="module">
+  const params = new URLSearchParams(location.search);
+  const sceneFile = params.get('scene') || 'scenes/01-hld-system.json';
+  const status = document.getElementById('status');
+
+  // Ensure standalone text elements have all the fields Excalidraw's exporter
+  // expects — fontFamily, width, height, textAlign, verticalAlign. Without
+  // these the SVG exporter produces NaN coordinates.
+  function fillTextDefaults(el) {
+    if (el.type !== 'text') return el;
+    const fontSize = el.fontSize || 20;
+    const fontFamily = el.fontFamily || 1; // 1 = Excalifont/Virgil, 2 = Helvetica, 3 = Cascadia
+    const approxW = (el.text || '').length * fontSize * 0.55;
+    const approxH = fontSize * 1.25;
+    return {
+      textAlign: 'left',
+      verticalAlign: 'top',
+      width: approxW,
+      height: approxH,
+      ...el,
+      fontFamily,
+      fontSize,
+      originalText: el.originalText || el.text,
+      strokeColor: el.strokeColor || '#1e1e1e',
+      backgroundColor: el.backgroundColor || 'transparent',
+      fillStyle: el.fillStyle || 'solid',
+      strokeWidth: el.strokeWidth || 1,
+      roughness: el.roughness ?? 1,
+      opacity: el.opacity ?? 100,
+    };
+  }
+
+  // Expand MCP-style { label: { text, fontSize } } shorthand into a separate
+  // bound text element + boundElements link on the container, the way the
+  // Excalidraw library expects them on disk.
+  function expandLabels(elements) {
+    const out = [];
+    for (const el of elements) {
+      if (el.label && (el.type === 'rectangle' || el.type === 'ellipse' || el.type === 'diamond' || el.type === 'arrow')) {
+        const { label, ...rest } = el;
+        const tid = el.id + '-label';
+        const fontSize = label.fontSize || 20;
+        const w = el.width || Math.abs((el.points || [[0,0],[100,0]]).reduce((a,b) => Math.max(a, b[0]), 0));
+        const h = el.height || 0;
+        const tw = Math.max(50, label.text.length * fontSize * 0.55);
+        const th = fontSize * 1.25;
+        // Center bound text inside its container's box
+        const cx = el.x + (w / 2);
+        const cy = el.y + (h / 2);
+        const text = {
+          type: 'text',
+          id: tid,
+          x: cx - tw / 2,
+          y: cy - th / 2,
+          width: tw,
+          height: th,
+          text: label.text,
+          fontSize: fontSize,
+          fontFamily: 1,
+          textAlign: 'center',
+          verticalAlign: 'middle',
+          containerId: el.id,
+          originalText: label.text,
+          strokeColor: '#1e1e1e',
+          backgroundColor: 'transparent',
+          fillStyle: 'solid',
+          strokeWidth: 1,
+          roughness: 1,
+          opacity: 100,
+        };
+        const container = { ...rest };
+        container.boundElements = [...(container.boundElements || []), { type: 'text', id: tid }];
+        out.push(container);
+        out.push(text);
+      } else {
+        out.push(el);
+      }
+    }
+    return out;
+  }
+
+  async function main() {
+    status.textContent = 'fetching scene…';
+    const r = await fetch(sceneFile);
+    if (!r.ok) throw new Error('fetch ' + sceneFile + ' → ' + r.status);
+    const scene = await r.json();
+
+    const elements = expandLabels(scene.elements || [])
+      .filter(e => e.type !== 'cameraUpdate' && e.type !== 'delete' && e.type !== 'restoreCheckpoint')
+      .map(fillTextDefaults);
+
+    status.textContent = 'importing excalidraw (' + elements.length + ' els)…';
+    // EmbodiedLens change vs ondevice's original: import the MODERN library
+    // FIRST — @excalidraw/utils@0.1.2 stacks every \n line at the same y
+    // (ondevice's labels were single-line, ours are not).
+    let exportToSvg;
+    try {
+      const mod = await import('https://esm.sh/@excalidraw/excalidraw@0.18.0?bundle');
+      exportToSvg = mod.exportToSvg;
+    } catch (_) { /* fall through */ }
+    if (!exportToSvg) {
+      const mod = await import('https://esm.sh/@excalidraw/utils@0.1.2');
+      exportToSvg = mod.exportToSvg || mod.default?.exportToSvg;
+    }
+    if (!exportToSvg) throw new Error('exportToSvg not found');
+
+    status.textContent = 'rendering…';
+    const svg = await exportToSvg({
+      elements,
+      appState: {
+        exportBackground: true,
+        exportWithDarkMode: false,
+        viewBackgroundColor: '#ffffff',
+        exportPadding: 80,
+      },
+      files: scene.files || {},
+    });
+
+    document.getElementById('out').appendChild(svg);
+    status.style.display = 'none';
+
+    // Tight-fit the page to the SVG so fullPage screenshots crop to content.
+    const w = svg.getAttribute('width');
+    const h = svg.getAttribute('height');
+    if (w && h) {
+      const W = parseFloat(w), H = parseFloat(h);
+      document.documentElement.style.margin = '0';
+      document.documentElement.style.padding = '0';
+      document.documentElement.style.width = W + 'px';
+      document.documentElement.style.height = H + 'px';
+      document.documentElement.style.overflow = 'hidden';
+      document.body.style.margin = '0';
+      document.body.style.padding = '0';
+      document.body.style.width = W + 'px';
+      document.body.style.height = H + 'px';
+      document.body.style.overflow = 'hidden';
+      document.body.style.background = '#ffffff';
+    }
+    window.__SVG_READY__ = true;
+    window.__SVG_OUTERHTML__ = svg.outerHTML;
+  }
+
+  main().catch(e => {
+    status.textContent = 'ERROR: ' + (e?.message || String(e));
+    status.style.color = 'red';
+    window.__SVG_ERROR__ = String(e);
+  });
+</script>
+</body>
+</html>

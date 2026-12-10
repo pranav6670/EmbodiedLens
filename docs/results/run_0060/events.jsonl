@@ -1,0 +1,276 @@
+{"t_unix": 1787970469.208, "type": "SYNC_FLICK", "payload": {"t_unix": 1787970469.2080097, "t_mono": 4647.926428513}}
+{"t_unix": 1787970470.0909, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.00031740206067025457, "y": 0.0025345779419818134, "z": -0.0018109510740111634, "roll": 0.0862851743565666, "pitch": 0.0034578661390594068, "yaw": -0.07233837128566187}, "body_yaw": -0.02914563496982714, "antennas": [-0.17640779060684864, 0.17333982903107747]}}}
+{"t_unix": 1787970470.0994, "type": "STATE", "payload": {"yaw": -0.1067, "pitch": 0.0064, "body": -0.0322}}
+{"t_unix": 1787970470.4942, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970470.4947, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970470.6088, "type": "STATE", "payload": {"yaw": -0.0987, "pitch": 0.001, "body": -0.0322}}
+{"t_unix": 1787970471.1241, "type": "STATE", "payload": {"yaw": -0.0968, "pitch": 0.0014, "body": -0.0322}}
+{"t_unix": 1787970471.6389, "type": "STATE", "payload": {"yaw": -0.0967, "pitch": 0.0015, "body": -0.0322}}
+{"t_unix": 1787970471.8978, "type": "SETTLE", "payload": {"action": "clear", "n": 45, "ant_l": {"sd": 0.0, "zc_per_s": 0.0}, "ant_r": {"sd": 0.0, "zc_per_s": 0.0}, "retries_left": 4}}
+{"t_unix": 1787970472.1467, "type": "STATE", "payload": {"yaw": -0.0967, "pitch": 0.0015, "body": -0.0322}}
+{"t_unix": 1787970472.6552, "type": "STATE", "payload": {"yaw": -0.0968, "pitch": 0.0014, "body": -0.0322}}
+{"t_unix": 1787970473.163, "type": "STATE", "payload": {"yaw": -0.0968, "pitch": 0.0014, "body": -0.0322}}
+{"t_unix": 1787970473.67, "type": "STATE", "payload": {"yaw": -0.0968, "pitch": 0.0014, "body": -0.0322}}
+{"t_unix": 1787970474.1797, "type": "STATE", "payload": {"yaw": -0.0968, "pitch": 0.0014, "body": -0.0322}}
+{"t_unix": 1787970474.6607, "type": "WAVE", "payload": {"t_frame": 4653.37832676, "t_pub_unix": 1787970474.6599908, "track_id": 1, "side": "right"}}
+{"t_unix": 1787970475.3235, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0005358736716960553, "y": 0.0033304039060445467, "z": -0.0028724168163820896, "roll": 0.12287160742967745, "pitch": 0.001470940412545474, "yaw": -0.09673544691239203}, "body_yaw": -0.0322135965455983, "antennas": [-0.17333982903107747, 0.17640779060684864]}}}
+{"t_unix": 1787970475.3238, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.0005304581165252164, "y": 0.003328293076218935, "z": -0.002871177548652515, "roll": 0.122936311794619, "pitch": 0.0014061499818880385, "yaw": -0.0968388404797885}, "body_yaw": -0.0322135965455983, "antennas": [-0.17333982903107747, 0.17640779060684864]}}}
+{"t_unix": 1787970475.3348, "type": "STATE", "payload": {"yaw": -0.0905, "pitch": 0.0016, "body": -0.0322}}
+{"t_unix": 1787970475.7294, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787970475.7296, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787970475.8421, "type": "STATE", "payload": {"yaw": -0.074, "pitch": -0.0003, "body": -0.0322}}
+{"t_unix": 1787970475.9334, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970475.9337, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970476.3664, "type": "STATE", "payload": {"yaw": -0.0793, "pitch": 0.002, "body": -0.0322}}
+{"t_unix": 1787970476.887, "type": "STATE", "payload": {"yaw": -0.0803, "pitch": 0.0023, "body": -0.0322}}
+{"t_unix": 1787970477.143, "type": "SETTLE", "payload": {"action": "reroll", "n": 45, "ant_l": {"sd": 0.0, "zc_per_s": 0.0}, "ant_r": {"sd": 0.00375, "zc_per_s": 26.3}, "retries_left": 3}}
+{"t_unix": 1787970477.1585, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0005923700710666077, "y": 0.00541850100281402, "z": -0.003982913782040187, "roll": 0.1929361600536734, "pitch": 0.0020106234938470635, "yaw": -0.0792304930832419}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.1702718674553063]}}}
+{"t_unix": 1787970477.3935, "type": "STATE", "payload": {"yaw": -0.0759, "pitch": 0.0093, "body": -0.0322}}
+{"t_unix": 1787970477.902, "type": "STATE", "payload": {"yaw": -0.0687, "pitch": 0.0149, "body": -0.0322}}
+{"t_unix": 1787970478.1149, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970478.1152, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970478.4113, "type": "STATE", "payload": {"yaw": -0.0687, "pitch": 0.0149, "body": -0.0322}}
+{"t_unix": 1787970478.9108, "type": "STATE", "payload": {"yaw": -0.0688, "pitch": 0.0149, "body": -0.0322}}
+{"t_unix": 1787970479.321, "type": "SETTLE", "payload": {"action": "reroll", "n": 45, "ant_l": {"sd": 0.0, "zc_per_s": 0.0}, "ant_r": {"sd": 0.00377, "zc_per_s": 26.4}, "retries_left": 2}}
+{"t_unix": 1787970479.3366, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0012319810923578586, "y": 0.005849659332860591, "z": -0.004502599824817155, "roll": 0.23014546344430886, "pitch": 0.014280380208125054, "yaw": -0.06974533852178068}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.17180584824319167]}}}
+{"t_unix": 1787970479.4245, "type": "STATE", "payload": {"yaw": -0.0686, "pitch": 0.0168, "body": -0.0322}}
+{"t_unix": 1787970479.9348, "type": "STATE", "payload": {"yaw": -0.0529, "pitch": 0.0347, "body": -0.0322}}
+{"t_unix": 1787970480.2993, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970480.2996, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970480.4438, "type": "STATE", "payload": {"yaw": -0.0529, "pitch": 0.0347, "body": -0.0322}}
+{"t_unix": 1787970480.9476, "type": "STATE", "payload": {"yaw": -0.0529, "pitch": 0.0347, "body": -0.0322}}
+{"t_unix": 1787970481.4526, "type": "STATE", "payload": {"yaw": -0.0529, "pitch": 0.0347, "body": -0.0322}}
+{"t_unix": 1787970481.4918, "type": "SETTLE", "payload": {"action": "reroll", "n": 45, "ant_l": {"sd": 0.0, "zc_per_s": 0.0}, "ant_r": {"sd": 0.0041, "zc_per_s": 23.5}, "retries_left": 1}}
+{"t_unix": 1787970481.5072, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0017590209086373366, "y": 0.006719388764107182, "z": -0.005278356303004439, "roll": 0.2801416704464058, "pitch": 0.034672163352256424, "yaw": -0.05285597004110712}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.17640779060684864]}}}
+{"t_unix": 1787970481.9545, "type": "STATE", "payload": {"yaw": -0.0337, "pitch": 0.0521, "body": -0.0322}}
+{"t_unix": 1787970482.462, "type": "STATE", "payload": {"yaw": -0.0214, "pitch": 0.0636, "body": -0.0322}}
+{"t_unix": 1787970482.4774, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970482.4776, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970482.9737, "type": "STATE", "payload": {"yaw": -0.0206, "pitch": 0.0641, "body": -0.0322}}
+{"t_unix": 1787970483.4927, "type": "STATE", "payload": {"yaw": -0.0228, "pitch": 0.0628, "body": -0.0322}}
+{"t_unix": 1787970483.6621, "type": "SETTLE", "payload": {"action": "reroll", "n": 45, "ant_l": {"sd": 0.00048, "zc_per_s": 7.1}, "ant_r": {"sd": 0.00408, "zc_per_s": 24.5}, "retries_left": 0}}
+{"t_unix": 1787970483.6776, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0022485943805659117, "y": 0.008394080530953604, "z": -0.006308092508104046, "roll": 0.35425804100761005, "pitch": 0.06295667360299673, "yaw": -0.022596832288448415}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.17794177139473444]}}}
+{"t_unix": 1787970484.0024, "type": "STATE", "payload": {"yaw": -0.0092, "pitch": 0.08, "body": -0.0322}}
+{"t_unix": 1787970484.5123, "type": "STATE", "payload": {"yaw": -0.0102, "pitch": 0.0895, "body": -0.0322}}
+{"t_unix": 1787970484.634, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970484.6342, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970485.0129, "type": "STATE", "payload": {"yaw": -0.0102, "pitch": 0.0895, "body": -0.0322}}
+{"t_unix": 1787970485.525, "type": "STATE", "payload": {"yaw": -0.0102, "pitch": 0.0895, "body": -0.0322}}
+{"t_unix": 1787970485.8241, "type": "SETTLE", "payload": {"action": "gave_up", "n": 45, "ant_l": {"sd": 0.0, "zc_per_s": 0.0}, "ant_r": {"sd": 0.00239, "zc_per_s": 28.8}, "retries_left": 0}}
+{"t_unix": 1787970486.0276, "type": "STATE", "payload": {"yaw": -0.0102, "pitch": 0.0895, "body": -0.0322}}
+{"t_unix": 1787970486.5347, "type": "STATE", "payload": {"yaw": -0.0102, "pitch": 0.0895, "body": -0.0322}}
+{"t_unix": 1787970487.0418, "type": "STATE", "payload": {"yaw": -0.0102, "pitch": 0.0895, "body": -0.0322}}
+{"t_unix": 1787970487.5491, "type": "STATE", "payload": {"yaw": -0.0102, "pitch": 0.0895, "body": -0.0322}}
+{"t_unix": 1787970488.0589, "type": "STATE", "payload": {"yaw": -0.0102, "pitch": 0.0895, "body": -0.0322}}
+{"t_unix": 1787970488.5652, "type": "STATE", "payload": {"yaw": -0.0102, "pitch": 0.0895, "body": -0.0322}}
+{"t_unix": 1787970488.6612, "type": "WAVE", "payload": {"t_frame": 4667.378885963, "t_pub_unix": 1787970488.660559, "track_id": 1, "side": "right"}}
+{"t_unix": 1787970489.3242, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.002418277331827536, "y": 0.009589063957474645, "z": -0.0073631902590869935, "roll": 0.43608620956993016, "pitch": 0.08953219916760036, "yaw": -0.010241722867886605}, "body_yaw": -0.0322135965455983, "antennas": [-0.17487380981896328, 0.17180584824319167]}}}
+{"t_unix": 1787970489.3246, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.002418277331827536, "y": 0.009589063957474645, "z": -0.0073631902590869935, "roll": 0.43608620956993016, "pitch": 0.08953219916760036, "yaw": -0.010241722867886605}, "body_yaw": -0.0322135965455983, "antennas": [-0.17487380981896328, 0.17180584824319167]}}}
+{"t_unix": 1787970489.3326, "type": "STATE", "payload": {"yaw": -0.0652, "pitch": 0.0807, "body": -0.0322}}
+{"t_unix": 1787970489.7277, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787970489.7279, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787970489.8417, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970489.9481, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970489.9483, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970490.3483, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970490.8658, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970491.1255, "type": "SETTLE", "payload": {"action": "clear", "n": 44, "ant_l": {"sd": 0.0, "zc_per_s": 0.0}, "ant_r": {"sd": 0.0, "zc_per_s": 0.0}, "retries_left": 4}}
+{"t_unix": 1787970491.3749, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970491.8825, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970492.3915, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970492.9028, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970493.4102, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970493.9215, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970494.4302, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970494.9418, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970495.4489, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970495.9561, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970496.4644, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970496.9729, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970497.4819, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970497.9874, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970498.4954, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970499.0015, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970499.5099, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970500.0181, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970500.5235, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970501.0295, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970501.5352, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970502.0433, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970502.5516, "type": "STATE", "payload": {"yaw": -0.0797, "pitch": 0.075, "body": -0.0322}}
+{"t_unix": 1787970502.6619, "type": "WAVE", "payload": {"t_frame": 4681.37940108, "t_pub_unix": 1787970502.6610682, "track_id": 1, "side": "right"}}
+{"t_unix": 1787970503.3247, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0035813640046119476, "y": 0.009415495787636148, "z": -0.008841613436597784, "roll": 0.5247524801219934, "pitch": 0.07498147109166409, "yaw": -0.07965309454029085}, "body_yaw": -0.0322135965455983, "antennas": [-0.1810097329705056, 0.17180584824319167]}}}
+{"t_unix": 1787970503.325, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.0035813640046119476, "y": 0.009415495787636148, "z": -0.008841613436597784, "roll": 0.5247524801219934, "pitch": 0.07498147109166409, "yaw": -0.07965309454029085}, "body_yaw": -0.0322135965455983, "antennas": [-0.1810097329705056, 0.17180584824319167]}}}
+{"t_unix": 1787970503.3339, "type": "STATE", "payload": {"yaw": -0.0951, "pitch": 0.0621, "body": -0.0322}}
+{"t_unix": 1787970503.7287, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787970503.7289, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787970503.8431, "type": "STATE", "payload": {"yaw": -0.1017, "pitch": 0.0542, "body": -0.0322}}
+{"t_unix": 1787970503.9345, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970503.9347, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970504.3486, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970504.8622, "type": "STATE", "payload": {"yaw": -0.1017, "pitch": 0.0542, "body": -0.0322}}
+{"t_unix": 1787970505.1406, "type": "SETTLE", "payload": {"action": "clear", "n": 45, "ant_l": {"sd": 0.0, "zc_per_s": 0.0}, "ant_r": {"sd": 0.0, "zc_per_s": 0.0}, "retries_left": 4}}
+{"t_unix": 1787970505.363, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970505.8698, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970506.3791, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970506.8875, "type": "STATE", "payload": {"yaw": -0.1004, "pitch": 0.0554, "body": -0.0322}}
+{"t_unix": 1787970507.3956, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970507.9027, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970508.4116, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970508.923, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970509.4431, "type": "STATE", "payload": {"yaw": -0.1031, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970509.9354, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970510.4427, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970510.9496, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970511.4563, "type": "STATE", "payload": {"yaw": -0.1019, "pitch": 0.0554, "body": -0.0337}}
+{"t_unix": 1787970511.9646, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970512.472, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970512.9801, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970513.4875, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970513.9938, "type": "STATE", "payload": {"yaw": -0.1031, "pitch": 0.0543, "body": -0.0337}}
+{"t_unix": 1787970514.5028, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970515.0105, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970515.5222, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970516.0284, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970516.5375, "type": "STATE", "payload": {"yaw": -0.1016, "pitch": 0.0543, "body": -0.0322}}
+{"t_unix": 1787970516.6628, "type": "WAVE", "payload": {"t_frame": 4695.379869445, "t_pub_unix": 1787970516.6615415, "track_id": 1, "side": "right"}}
+{"t_unix": 1787970517.3258, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0038212741518267317, "y": 0.007873819968259515, "z": -0.009896853315781468, "roll": 0.5698168600870226, "pitch": 0.05431085873918229, "yaw": -0.10312531941464498}, "body_yaw": -0.0337475773334841, "antennas": [-0.1810097329705056, 0.17180584824319167]}}}
+{"t_unix": 1787970517.3261, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.003833347939734816, "y": 0.007867948945494767, "z": -0.009896853315781468, "roll": 0.5698168600870227, "pitch": 0.054310858739182066, "yaw": -0.10159133862675915}, "body_yaw": -0.0322135965455983, "antennas": [-0.1810097329705056, 0.17180584824319167]}}}
+{"t_unix": 1787970517.3342, "type": "STATE", "payload": {"yaw": -0.1082, "pitch": 0.0398, "body": -0.0322}}
+{"t_unix": 1787970517.7139, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787970517.7141, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787970517.8419, "type": "STATE", "payload": {"yaw": -0.1085, "pitch": 0.0366, "body": -0.0322}}
+{"t_unix": 1787970517.9482, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970517.9484, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970518.3644, "type": "STATE", "payload": {"yaw": -0.1096, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970518.8636, "type": "STATE", "payload": {"yaw": -0.1098, "pitch": 0.036, "body": -0.0322}}
+{"t_unix": 1787970519.1403, "type": "SETTLE", "payload": {"action": "clear", "n": 45, "ant_l": {"sd": 0.0, "zc_per_s": 0.0}, "ant_r": {"sd": 0.0, "zc_per_s": 0.0}, "retries_left": 4}}
+{"t_unix": 1787970519.3746, "type": "STATE", "payload": {"yaw": -0.1084, "pitch": 0.0372, "body": -0.0322}}
+{"t_unix": 1787970519.8823, "type": "STATE", "payload": {"yaw": -0.1098, "pitch": 0.036, "body": -0.0322}}
+{"t_unix": 1787970520.3886, "type": "STATE", "payload": {"yaw": -0.1096, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970520.8953, "type": "STATE", "payload": {"yaw": -0.1084, "pitch": 0.0372, "body": -0.0322}}
+{"t_unix": 1787970521.4017, "type": "STATE", "payload": {"yaw": -0.1099, "pitch": 0.0372, "body": -0.0322}}
+{"t_unix": 1787970521.9091, "type": "STATE", "payload": {"yaw": -0.1096, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970522.421, "type": "STATE", "payload": {"yaw": -0.1098, "pitch": 0.036, "body": -0.0322}}
+{"t_unix": 1787970522.9275, "type": "STATE", "payload": {"yaw": -0.1096, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970523.4342, "type": "STATE", "payload": {"yaw": -0.1097, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970523.9439, "type": "STATE", "payload": {"yaw": -0.1097, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970524.4513, "type": "STATE", "payload": {"yaw": -0.1096, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970524.9603, "type": "STATE", "payload": {"yaw": -0.1084, "pitch": 0.0372, "body": -0.0322}}
+{"t_unix": 1787970525.467, "type": "STATE", "payload": {"yaw": -0.1096, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970525.9735, "type": "STATE", "payload": {"yaw": -0.1085, "pitch": 0.037, "body": -0.0322}}
+{"t_unix": 1787970526.4831, "type": "STATE", "payload": {"yaw": -0.1085, "pitch": 0.037, "body": -0.0322}}
+{"t_unix": 1787970526.989, "type": "STATE", "payload": {"yaw": -0.1093, "pitch": 0.0367, "body": -0.0322}}
+{"t_unix": 1787970527.497, "type": "STATE", "payload": {"yaw": -0.1107, "pitch": 0.0356, "body": -0.0322}}
+{"t_unix": 1787970528.0028, "type": "STATE", "payload": {"yaw": -0.1096, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970528.5099, "type": "STATE", "payload": {"yaw": -0.1084, "pitch": 0.0372, "body": -0.0322}}
+{"t_unix": 1787970529.0235, "type": "STATE", "payload": {"yaw": -0.1096, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970529.5312, "type": "STATE", "payload": {"yaw": -0.1096, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970530.0423, "type": "STATE", "payload": {"yaw": -0.1098, "pitch": 0.036, "body": -0.0322}}
+{"t_unix": 1787970530.5517, "type": "STATE", "payload": {"yaw": -0.1084, "pitch": 0.0371, "body": -0.0322}}
+{"t_unix": 1787970530.6628, "type": "WAVE", "payload": {"t_frame": 4709.380408237, "t_pub_unix": 1787970530.6620884, "track_id": 1, "side": "right"}}
+{"t_unix": 1787970531.326, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.003795397928710615, "y": 0.006855467644310319, "z": -0.010902417424493466, "roll": 0.5956020464791717, "pitch": 0.035664653115689005, "yaw": -0.1105907483929707}, "body_yaw": -0.0322135965455983, "antennas": [-0.17794177139473444, 0.17180584824319167]}}}
+{"t_unix": 1787970531.3263, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.0037750370714485252, "y": 0.006897321816190725, "z": -0.010921080187560078, "roll": 0.5969180582575211, "pitch": 0.03612365458101263, "yaw": -0.10954296964034008}, "body_yaw": -0.0322135965455983, "antennas": [-0.17794177139473444, 0.17180584824319167]}}}
+{"t_unix": 1787970531.3391, "type": "STATE", "payload": {"yaw": -0.1156, "pitch": 0.0311, "body": -0.0322}}
+{"t_unix": 1787970531.7192, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787970531.7195, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787970531.8474, "type": "STATE", "payload": {"yaw": -0.1095, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970531.9389, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970531.9391, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970532.3503, "type": "STATE", "payload": {"yaw": -0.1094, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970532.8687, "type": "STATE", "payload": {"yaw": -0.1095, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970533.1408, "type": "SETTLE", "payload": {"action": "clear", "n": 44, "ant_l": {"sd": 0.0007, "zc_per_s": 20.4}, "ant_r": {"sd": 0.0, "zc_per_s": 0.0}, "retries_left": 4}}
+{"t_unix": 1787970533.3748, "type": "STATE", "payload": {"yaw": -0.1105, "pitch": 0.0327, "body": -0.0322}}
+{"t_unix": 1787970533.8843, "type": "STATE", "payload": {"yaw": -0.1105, "pitch": 0.0327, "body": -0.0322}}
+{"t_unix": 1787970534.3918, "type": "STATE", "payload": {"yaw": -0.1085, "pitch": 0.033, "body": -0.0322}}
+{"t_unix": 1787970534.9032, "type": "STATE", "payload": {"yaw": -0.1094, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970535.4104, "type": "STATE", "payload": {"yaw": -0.1106, "pitch": 0.0327, "body": -0.0322}}
+{"t_unix": 1787970535.9238, "type": "STATE", "payload": {"yaw": -0.1095, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970536.4311, "type": "STATE", "payload": {"yaw": -0.1094, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970536.9408, "type": "STATE", "payload": {"yaw": -0.1095, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970537.4492, "type": "STATE", "payload": {"yaw": -0.1095, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970537.9555, "type": "STATE", "payload": {"yaw": -0.1105, "pitch": 0.0327, "body": -0.0322}}
+{"t_unix": 1787970538.4643, "type": "STATE", "payload": {"yaw": -0.1095, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970538.9713, "type": "STATE", "payload": {"yaw": -0.1084, "pitch": 0.033, "body": -0.0322}}
+{"t_unix": 1787970539.483, "type": "STATE", "payload": {"yaw": -0.1094, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970539.9896, "type": "STATE", "payload": {"yaw": -0.1121, "pitch": 0.0327, "body": -0.0337}}
+{"t_unix": 1787970540.4969, "type": "STATE", "payload": {"yaw": -0.1095, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970541.0025, "type": "STATE", "payload": {"yaw": -0.1105, "pitch": 0.0327, "body": -0.0322}}
+{"t_unix": 1787970541.5095, "type": "STATE", "payload": {"yaw": -0.1094, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970542.0188, "type": "STATE", "payload": {"yaw": -0.1095, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970542.5277, "type": "STATE", "payload": {"yaw": -0.1105, "pitch": 0.0327, "body": -0.0322}}
+{"t_unix": 1787970543.0346, "type": "STATE", "payload": {"yaw": -0.1095, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970543.543, "type": "STATE", "payload": {"yaw": -0.1105, "pitch": 0.0327, "body": -0.0322}}
+{"t_unix": 1787970544.0509, "type": "STATE", "payload": {"yaw": -0.1095, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970544.5641, "type": "STATE", "payload": {"yaw": -0.1095, "pitch": 0.0326, "body": -0.0322}}
+{"t_unix": 1787970544.6634, "type": "WAVE", "payload": {"t_frame": 4723.380970052, "t_pub_unix": 1787970544.6626532, "track_id": 1, "side": "right"}}
+{"t_unix": 1787970545.3266, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0030934399522754615, "y": 0.006155612614280883, "z": -0.011386648825212065, "roll": 0.6022942358954902, "pitch": 0.03274230237491005, "yaw": -0.11051838637935155}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.17180584824319167]}}}
+{"t_unix": 1787970545.3269, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.003157110654850599, "y": 0.006203409683857247, "z": -0.011382581428298955, "roll": 0.603709794537487, "pitch": 0.03258372286714106, "yaw": -0.10935794392448875}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.17180584824319167]}}}
+{"t_unix": 1787970545.336, "type": "STATE", "payload": {"yaw": -0.1005, "pitch": 0.0338, "body": -0.0322}}
+{"t_unix": 1787970545.7316, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787970545.7318, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787970545.8445, "type": "STATE", "payload": {"yaw": -0.0995, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970545.9359, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970545.9362, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970546.3544, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970546.8713, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970547.1299, "type": "SETTLE", "payload": {"action": "clear", "n": 44, "ant_l": {"sd": 0.0, "zc_per_s": 0.0}, "ant_r": {"sd": 0.0, "zc_per_s": 0.0}, "retries_left": 4}}
+{"t_unix": 1787970547.3833, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970547.8909, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970548.4039, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970548.9111, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970549.4201, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970549.9277, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970550.4372, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970550.9459, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970551.4534, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970551.9601, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970552.4678, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970552.9781, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970553.4862, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970553.9928, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970554.5003, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970555.0042, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970555.5098, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970556.0208, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970556.5278, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970557.0352, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970557.543, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970558.0522, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970558.5635, "type": "STATE", "payload": {"yaw": -0.0994, "pitch": 0.0361, "body": -0.0322}}
+{"t_unix": 1787970558.664, "type": "WAVE", "payload": {"t_frame": 4737.381535074, "t_pub_unix": 1787970558.6632152, "track_id": 1, "side": "right"}}
+{"t_unix": 1787970559.3271, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.002663102547984777, "y": 0.005345886018433147, "z": -0.01174461368192084, "roll": 0.6061559010982267, "pitch": 0.03607567109439991, "yaw": -0.09944575080135903}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.17180584824319167]}}}
+{"t_unix": 1787970559.3274, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.002663102547984777, "y": 0.005345886018433147, "z": -0.01174461368192084, "roll": 0.6061559010982267, "pitch": 0.03607567109439991, "yaw": -0.09944575080135903}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.17180584824319167]}}}
+{"t_unix": 1787970559.3382, "type": "STATE", "payload": {"yaw": -0.0896, "pitch": 0.037, "body": -0.0322}}
+{"t_unix": 1787970559.7332, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787970559.7335, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787970559.8473, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970559.9387, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970559.9389, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787970560.3517, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970560.8526, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970561.1291, "type": "SETTLE", "payload": {"action": "clear", "n": 44, "ant_l": {"sd": 0.0, "zc_per_s": 0.0}, "ant_r": {"sd": 0.00073, "zc_per_s": 21.6}, "retries_left": 4}}
+{"t_unix": 1787970561.3646, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970561.8728, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970562.3831, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970562.8902, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970563.3994, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970563.9072, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970564.4154, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970564.9238, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970565.433, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970565.9436, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970566.451, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970566.9595, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970567.4681, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970567.9768, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970568.4844, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970568.9902, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970569.5018, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970570.0079, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970570.5156, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970571.0241, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970571.5327, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970572.0438, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970572.5513, "type": "STATE", "payload": {"yaw": -0.0855, "pitch": 0.0399, "body": -0.0322}}
+{"t_unix": 1787970573.6723, "type": "POLLER", "payload": {"samples": 5283, "errors": 0, "achieved_hz": 50.0}}

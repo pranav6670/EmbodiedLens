@@ -1,0 +1,29 @@
+{
+  "duration_s": 21.74,
+  "completed_cleanly": true,
+  "stages": {
+    "wave_reflex_dispatch": {
+      "count": 1,
+      "p50": 0.6211,
+      "p95": 0.6211,
+      "p99": 0.6211,
+      "mean": 0.6211,
+      "min": 0.6211,
+      "max": 0.6211
+    }
+  },
+  "counters": {
+    "settle_reroll": 1,
+    "settle_clear": 2,
+    "wave_backs": 1,
+    "wave_back": 1
+  },
+  "events": 54,
+  "system": {
+    "samples": 22,
+    "ram_used_mb_max": 1380,
+    "gpu_pct_mean": 0.0,
+    "temp_max_c": 51.0,
+    "power_in_mw_mean": 5887.318181818182
+  }
+}

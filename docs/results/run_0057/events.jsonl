@@ -1,0 +1,39 @@
+{"t_unix": 1787969988.416, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4167.134151923, "latched": false, "lease_count": 0}}
+{"t_unix": 1787969989.4211, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4168.139236434, "latched": false, "lease_count": 0}}
+{"t_unix": 1787969989.6255, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0005954776210324842, "y": 0.0021595498807539947, "z": -0.0016337097476127327, "roll": 0.07775767493401037, "pitch": 0.0032504772874819565, "yaw": -0.07669809843374484}, "body_yaw": -0.02914563496982714, "antennas": [-0.1810097329705056, 0.17333982903107747]}}}
+{"t_unix": 1787969990.4275, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4169.145464128, "latched": false, "lease_count": 2}}
+{"t_unix": 1787969990.885, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787969990.8852, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787969991.4338, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4170.151854758, "latched": false, "lease_count": 0}}
+{"t_unix": 1787969992.3286, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0002815113069861443, "y": 0.0026294590482135657, "z": -0.0026404528503118363, "roll": 0.11207874895911815, "pitch": 0.007029551601614781, "yaw": -0.09434004493159023}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.1702718674553063]}}}
+{"t_unix": 1787969992.4349, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4171.15300893, "latched": false, "lease_count": 2}}
+{"t_unix": 1787969993.2814, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787969993.2818, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787969993.4444, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4172.162479546, "latched": false, "lease_count": 0}}
+{"t_unix": 1787969994.4481, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4173.16622022, "latched": false, "lease_count": 0}}
+{"t_unix": 1787969995.0827, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0006773808254015212, "y": 0.0025125710702006646, "z": -0.0029346692860115486, "roll": 0.1264393115956402, "pitch": 0.013516929718143, "yaw": -0.09595888569931225}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.17333982903107747]}}}
+{"t_unix": 1787969995.0988, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY"], "priority": 50, "pose": {"head_pose": {"x": -0.0006723068540752326, "y": 0.0025079219225643727, "z": -0.0029359568984194673, "roll": 0.12633420701771655, "pitch": 0.013547758240839203, "yaw": -0.09606764112862821}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.17333982903107747]}}}
+{"t_unix": 1787969995.4528, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4174.170832199, "latched": false, "lease_count": 4}}
+{"t_unix": 1787969996.1247, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787969996.125, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787969996.338, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787969996.3383, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}
+{"t_unix": 1787969996.46, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4175.17818916, "latched": false, "lease_count": 0}}
+{"t_unix": 1787969997.4627, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4176.18084734, "latched": false, "lease_count": 0}}
+{"t_unix": 1787969998.4653, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4177.183396034, "latched": false, "lease_count": 0}}
+{"t_unix": 1787969999.468, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4178.186054542, "latched": false, "lease_count": 0}}
+{"t_unix": 1787970000.4704, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4179.188442888, "latched": false, "lease_count": 0}}
+{"t_unix": 1787970001.4735, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4180.191587304, "latched": false, "lease_count": 0}}
+{"t_unix": 1787970002.4761, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4181.194184175, "latched": false, "lease_count": 0}}
+{"t_unix": 1787970003.4803, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4182.198374481, "latched": false, "lease_count": 0}}
+{"t_unix": 1787970004.4855, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4183.203584064, "latched": false, "lease_count": 0}}
+{"t_unix": 1787970005.4897, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4184.207750921, "latched": false, "lease_count": 0}}
+{"t_unix": 1787970006.4945, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4185.2126086, "latched": false, "lease_count": 0}}
+{"t_unix": 1787970007.5001, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4186.218194061, "latched": false, "lease_count": 0}}
+{"t_unix": 1787970008.5047, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4187.222724444, "latched": false, "lease_count": 0}}
+{"t_unix": 1787970009.0816, "type": "LEASE_GRANTED", "payload": {"owner": "reflex", "resources": ["HEAD", "BODY", "ANTENNA_LEFT", "ANTENNA_RIGHT"], "priority": 50, "pose": {"head_pose": {"x": -0.0011314619363440484, "y": 0.003976875002493419, "z": -0.004298329140363516, "roll": 0.18222960708560693, "pitch": 0.024714681004461392, "yaw": -0.12460818496396285}, "body_yaw": -0.0322135965455983, "antennas": [-0.17640779060684864, 0.17333982903107747]}}}
+{"t_unix": 1787970009.5065, "type": "ARBITER_ALIVE", "payload": {"t_mono": 4188.224374491, "latched": false, "lease_count": 4}}
+{"t_unix": 1787970009.6795, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "HEAD", "by": "ttl"}}
+{"t_unix": 1787970009.6798, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "BODY", "by": "ttl"}}
+{"t_unix": 1787970009.68, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_LEFT", "by": "ttl"}}
+{"t_unix": 1787970009.6801, "type": "LEASE_REVOKED", "payload": {"owner": "reflex", "resource": "ANTENNA_RIGHT", "by": "ttl"}}

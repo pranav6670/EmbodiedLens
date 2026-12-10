@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FBFAF4">
+<title>EmbodiedLens Observer</title>
+<link rel="icon" href="data:,">
+<style>
+  /* v6 (spec addendum 3): xkcd identity BACK — handwriting labels,
+     irregular borders, wobbly annotation strokes — while data geometry
+     stays exact and numerals stay tabular mono (mock spec §6.1: "never
+     jitter, warp, or roughen data points; only borders and annotations
+     may look hand drawn"). Single-viewport layout: NO scrolling.
+     Storytelling order: status → load profile → what it sees → who owns
+     it → what just happened. */
+  @font-face {
+    font-family: "Patrick Hand";
+    src: url("fonts/PatrickHand-Regular.woff2") format("woff2");
+    font-display: swap;
+  }
+  :root {
+    --paper: #FBFAF4; --paper2: #F4F1E5; --ink: #1E2522; --soft: #65706A;
+    --lime: #83C92E; --lime-soft: #E8F6CF; --blue: #287EE7;
+    --blue-soft: #E4F0FF; --coral: #F26C57; --coral-soft: #FFE7E1;
+    --yellow: #F5C84C; --yellow-ink: #8a6d1a; --violet: #7F6EE7;
+    --grid: rgba(30,37,34,.05); --grid-major: rgba(30,37,34,.085);
+    --hand: "Patrick Hand", "Comic Sans MS", cursive;
+    --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  html { color-scheme: light; }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    color: var(--ink); font: 13px/1.4 var(--sans);
+    display: flex; flex-direction: column; height: 100vh; overflow: hidden;
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(var(--grid-major) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-major) 1px, transparent 1px),
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+  }
+  /* hand-drawn card: irregular corners, ink border, offset shadow */
+  .paper-card { background: #fff; border: 2px solid var(--ink);
+    border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+    box-shadow: 3px 3px 0 rgba(30,37,34,.10);
+    display: flex; flex-direction: column; min-height: 0; min-width: 0; }
+  header { display: flex; gap: 12px; align-items: center; padding: 6px 14px;
+           flex-wrap: wrap; border-bottom: 2px solid var(--ink);
+           background: var(--paper); }
+  #status { font: 700 15px/1 var(--mono); letter-spacing: .04em;
+            padding: 7px 14px; border: 2px solid var(--ink);
+            border-radius: 255px 12px 225px 12px / 12px 225px 12px 255px;
+            background: #fff; }
+  #status.ok   { border-color: #4c8a1f; background: var(--lime-soft); }
+  #status.bad  { color: #fff; background: var(--coral);
+                 border-color: var(--coral); }
+  #status.warn { background: var(--yellow); border-color: var(--yellow-ink); }
+  nav { display: flex; gap: 2px; }
+  nav button { font: 18px var(--hand); border: none; background: none;
+               padding: 4px 12px; cursor: pointer; color: var(--soft);
+               border-bottom: 3px solid transparent; }
+  nav button.active { color: var(--ink); border-bottom-color: var(--blue); }
+  #controls { margin-left: auto; display: flex; gap: 8px;
+              align-items: center; color: var(--soft); font-size: 12px; }
+  button.ctl { background: #fff; color: var(--ink);
+               border: 2px solid var(--ink);
+               border-radius: 12px 4px 14px 5px / 5px 13px 4px 12px;
+               padding: 3px 10px; font: 15px var(--hand); cursor: pointer; }
+  button.ctl:hover { background: var(--blue-soft); }
+  button.ctl.active { background: var(--blue); color: #fff;
+                      border-color: var(--blue); }
+  main { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
+  /* ---------- SYSTEM: single-viewport grid, zero scroll ---------- */
+  #view-system { flex: 1 1 0; min-height: 0; display: none;
+    padding: 10px; gap: 10px;
+    grid-template-columns: 360px minmax(360px, 1fr) minmax(330px, 430px);
+    grid-template-rows: minmax(0, 1.2fr) minmax(0, 1fr);
+    grid-template-areas: "radar view right" "radar view2 right"; }
+  #view-system.active { display: grid; }
+  #radarbox { grid-area: radar; }
+  #viewbox { grid-area: view; }
+  #belowview { grid-area: view2; display: flex; flex-direction: column;
+               gap: 10px; min-height: 0; }
+  #rightcol { grid-area: right; display: flex; flex-direction: column;
+              gap: 10px; min-height: 0; }
+  .ophead { font: 17px var(--hand); color: var(--ink);
+            padding: 6px 12px 2px; display: flex; align-items: baseline;
+            justify-content: space-between; gap: 8px; flex: 0 0 auto; }
+  .ophead .sub { font: 10px var(--mono); color: var(--soft); }
+  #radar { flex: 1 1 0; min-height: 0; width: 100%; }
+  #minicards { display: grid; gap: 6px 8px; padding: 4px 12px 10px;
+    grid-template-columns: repeat(2, 1fr); flex: 0 0 auto; }
+  .mini { min-width: 0; }
+  .mini .k { font: 13px var(--hand); color: var(--soft); line-height: 1.1; }
+  .mini .v { font: 700 15px/1.15 var(--mono); }
+  #minicards2 .mini .v { font-size: 21px; }
+  .mini .v { 
+             font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .mini .v.warn { color: var(--yellow-ink); }
+  .mini .v.crit { color: var(--coral); }
+  #viewfinder { flex: 1 1 0; min-height: 0; width: 100%;
+                border-radius: 0 0 12px 12px; background: #171a17; }
+  .optable { width: 100%; border-collapse: collapse; font: 11.5px var(--mono); }
+  .optable th { font: 13px var(--hand); color: var(--soft);
+                text-align: left; padding: 0 10px 1px;
+                border-bottom: 1.5px solid rgba(30,37,34,.30); }
+  .optable td { padding: 2px 10px; white-space: nowrap; overflow: hidden;
+                text-overflow: ellipsis;
+                border-bottom: 1px dashed rgba(30,37,34,.10); }
+  .optable tr.safety { background: var(--coral-soft); }
+  #leasebox.latched { border-color: var(--coral);
+                      box-shadow: 0 0 0 2px var(--coral-soft); }
+  #tailbox { flex: 1 1 0; }
+  #tail { font: 11px var(--mono); padding: 2px 10px 8px;
+          display: flex; flex-direction: column; justify-content: flex-end;
+          overflow: hidden; flex: 1 1 0; min-height: 0; }
+  #tail div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+              line-height: 1.5; }
+  .slo-pass { color: #3c6b10; font-weight: 700; }
+  .slo-fail { color: var(--coral); font-weight: 700; }
+  /* ---------- TIMELINE ---------- */
+  #view-timeline { flex: 1 1 0; min-height: 0; display: none;
+                   flex-direction: column; }
+  #view-timeline.active { display: flex; }
+  #lanes { flex: 1 1 0; min-height: 200px; height: 44vh; width: 100%;
+           display: block; }
+  #logbar { display: flex; gap: 6px; align-items: center; padding: 4px 10px;
+            border-top: 2px solid var(--ink); background: var(--paper2); }
+  .pill { font: 14px var(--hand); padding: 1px 10px; cursor: pointer;
+          border: 1.5px solid var(--ink); border-radius: 999px;
+          background: #fff; }
+  .pill.active { background: var(--ink); color: #fff; }
+  #transcript { flex: 1 1 0; min-height: 130px; overflow-y: auto;
+                background: #fff; }
+  #transcript table { width: 100%; border-collapse: collapse;
+                      font: 12px var(--mono); }
+  #transcript th { position: sticky; top: 0; background: var(--paper2);
+                   font: 14px var(--hand); color: var(--soft);
+                   text-align: left; padding: 2px 10px;
+                   border-bottom: 1.5px solid var(--ink); }
+  #transcript td { padding: 2px 10px; white-space: nowrap; overflow: hidden;
+                   text-overflow: ellipsis;
+                   border-bottom: 1px dashed rgba(30,37,34,.12); }
+  #transcript td.detail { max-width: 44vw; color: var(--soft); }
+  #transcript tr:hover { background: var(--blue-soft); }
+  #transcript tr:focus-visible { outline: 2px solid var(--blue); }
+  .badge { display: inline-block; padding: 0 7px; border-radius: 6px;
+           font: 700 11px var(--mono); }
+  .badge.safety, .badge.reject { background: var(--coral-soft);
+                                 color: #a3301d; }
+  .badge.grant { background: var(--lime-soft); color: #3c6b10; }
+  .badge.info { background: var(--blue-soft); color: #14539f; }
+  .badge.plain { background: var(--paper2); color: var(--soft); }
+  footer { color: var(--soft); padding: 2px 12px; font: 14px var(--hand);
+           border-top: 1.5px solid var(--ink); display: flex; gap: 14px;
+           align-items: center; background: var(--paper); flex: 0 0 auto; }
+  footer .mono { font: 11px var(--mono); }
+  input[type=range] { accent-color: var(--blue); }
+  #tooltip { position: fixed; pointer-events: none; z-index: 10;
+             background: var(--ink); color: #fff; padding: 4px 8px;
+             border-radius: 6px; font: 11px var(--mono); display: none;
+             white-space: pre; }
+</style>
+</head>
+<body>
+<header>
+  <div id="status" class="ok" role="status" aria-live="polite">—</div>
+  <nav aria-label="views">
+    <button id="tab-system" class="active">system</button>
+    <button id="tab-timeline">timeline</button>
+  </nav>
+  <div id="controls">
+    <span id="drop" style="color:var(--yellow-ink)"></span>
+    <button class="ctl" id="pause">pause</button>
+    <input id="scrub" type="range" min="0" max="1000" value="1000"
+           style="width:140px" title="Scrub the timeline window"
+           aria-label="Scrub the timeline window">
+    <span id="win" class="mono"></span>
+  </div>
+</header>
+<main>
+  <section id="view-system" class="active">
+    <div class="paper-card" id="radarbox">
+      <div class="ophead">jetson load profile
+        <span class="sub">axis = % of its own limit</span></div>
+      <canvas id="radar"
+        title="each axis normalized to ITS limit (labeled at the corner with the exact current value); polygon touching the outer ring = at the limit"></canvas>
+      <div id="minicards"></div>
+    </div>
+    <div class="paper-card" id="viewbox">
+      <div class="ophead">what reachy sees
+        <span class="sub" id="viewmeta"></span></div>
+      <canvas id="viewfinder"></canvas>
+    </div>
+    <div id="belowview">
+      <div class="paper-card" style="flex:1">
+        <div class="ophead">reachy</div>
+        <div id="minicards2" style="display:grid; gap:6px 8px;
+             padding:2px 12px 10px; grid-template-columns: repeat(3, 1fr);
+             flex:1; min-height:0; align-content: space-evenly;
+             font-size: 15px;"></div>
+      </div>
+    </div>
+    <div id="rightcol">
+      <div class="paper-card" id="leasebox">
+        <div class="ophead">who owns the robot
+          <span class="sub" id="leasesrc"></span></div>
+        <table class="optable"><thead><tr><th>resource</th><th>owner</th>
+        <th>pri</th><th>ttl</th></tr></thead>
+        <tbody id="leaserows"></tbody></table>
+      </div>
+      <div class="paper-card">
+        <div class="ophead">slo budgets <span class="sub">frozen rows
+          #31–33</span></div>
+        <table class="optable"><thead><tr><th>chain</th><th>target</th>
+        <th>frozen</th><th>live</th></tr></thead>
+        <tbody id="slorows"></tbody></table>
+      </div>
+      <div class="paper-card" id="tailbox">
+        <div class="ophead">just happened <span class="sub"
+          id="ratehud"></span></div>
+        <div id="tail"></div>
+      </div>
+    </div>
+  </section>
+  <section id="view-timeline">
+    <canvas id="lanes"></canvas>
+    <div id="logbar">
+      <span style="font:16px var(--hand); color:var(--soft)">event log</span>
+      <button class="pill active" data-f="all">all</button>
+      <button class="pill" data-f="safety">safety</button>
+      <button class="pill" data-f="leases">leases</button>
+      <button class="pill" data-f="tracks">tracks</button>
+      <button class="ctl" id="csv" style="margin-left:auto"
+              title="Export the filtered log as CSV">export csv</button>
+    </div>
+    <div id="transcript"><table>
+      <thead><tr><th>time</th><th>event</th><th>owner</th><th>pri</th>
+      <th>detail</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
+</main>
+<footer>
+  <span id="mode">connecting…</span>
+  <span id="replayctl" style="display:none">
+    <button class="ctl" id="rplay">⏸</button>
+    <select id="rspeed" class="ctl">
+      <option>0.5</option><option selected>1</option><option>2</option>
+      <option>4</option><option>8</option><option>25</option></select>×
+  </span>
+  <span>coral = safety · borders are hand-drawn, data never is</span>
+  <span id="mem" class="mono"></span>
+</footer>
+<div id="tooltip"></div>
+<script>
+"use strict";
+const PRI_COLOR = {100:"#F26C57", 90:"#F26C57", 80:"#7F6EE7",
+                   70:"#8a6d1a", 60:"#5f7d22", 50:"#287EE7",
+                   40:"#1f7a7a", 20:"#8a938d"};
+const INK = "#1E2522", SOFT = "#65706A", CORAL = "#F26C57",
+      BLUE = "#287EE7";
+const HAND = "15px 'Patrick Hand', cursive",
+      HAND_S = "13px 'Patrick Hand', cursive",
+      SANS_B = "700 11px system-ui, sans-serif",
+      MONO = "11px ui-monospace, Menlo, monospace";
+const LANES = ["HEAD","BODY","ANTENNA_LEFT","ANTENNA_RIGHT","SPEAKER","CAMERA"];
+const WINDOW_S = 120;
+const MAX_SPANS = 5000, MAX_ROWS = 3000, MAX_VITALS = 1800;
+
+const spans = [], ticks = [], marks = [], rows = [], vitals = [], sys = [];
+let health = {}, liveEdge = 0, paused = false, scrubPos = 1;
+let lastSeq = -1, hlT = null, logFilter = "all";
+let lastTracks = null, lastGesture = null, lastAlive = null;
+const rates = {rej: [], rev: []};
+const liveSlo = {wave: null};
+const el = id => document.getElementById(id);
+const FIXTURE = new URLSearchParams(location.search).get("fixture");
+
+/* seeded wobble — ANNOTATION strokes only (rings, frames); data = crisp */
+function prng(seed) {
+  let a = seed >>> 0;
+  return () => {
+    a += 0x6D2B79F5;
+    let t = Math.imul(a ^ a >>> 15, 1 | a);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+function hash(s) {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+function wPath(c, pts, seed, amp = 1.0, close = false) {
+  if (pts.length < 2) return;
+  const r = prng(seed);
+  c.beginPath(); c.moveTo(pts[0][0], pts[0][1]);
+  for (let i = 1; i < pts.length; i++)
+    c.lineTo(pts[i][0] + (r()*2-1)*amp*.6, pts[i][1] + (r()*2-1)*amp);
+  if (close) c.closePath();
+  c.stroke();
+}
+function wLine(c, x1, y1, x2, y2, seed, amp = 1.0) {
+  const len = Math.hypot(x2-x1, y2-y1) || 1;
+  const n = Math.max(2, Math.round(len / 18));
+  const pts = [...Array(n+1)].map((_,i) =>
+    [x1 + (x2-x1)*i/n, y1 + (y2-y1)*i/n]);
+  wPath(c, pts, seed, amp);
+}
+
+/* ============ RADAR: jetson load profile (per Pranav; engineered per
+   the review — explicit per-axis limits + exact current values at the
+   corners, each axis normalized to its OWN limit) ===================== */
+const AXES = [
+  {k:"TEMP",  get:h=>h.temp_c,   limit:85,  unit:"°C", fmt:v=>v.toFixed(1)},
+  {k:"POWER", get:h=>h.power_w,  limit:25,  unit:"W",  fmt:v=>v.toFixed(1)},
+  {k:"GPU",   get:h=>h.gpu_pct,  limit:100, unit:"%",  fmt:v=>v.toFixed(0)},
+  {k:"CPU",   get:h=>h.cpu_pct,  limit:100, unit:"%",  fmt:v=>v.toFixed(0)},
+  {k:"RAM",   get:h=>h.ram_frac!=null?h.ram_frac*7.62:null, limit:7.62,
+   unit:"GB", fmt:v=>v.toFixed(2)},
+  {k:"SWAP",  get:h=>h.swap_frac!=null?h.swap_frac*100:null, limit:5,
+   unit:"%",  fmt:v=>v.toFixed(1)},
+];
+function drawRadar() {
+  const c = el("radar"), g = c.getContext("2d");
+  const w = c.clientWidth, h = c.clientHeight;
+  if (!w || !h) return;
+  if (c.width !== w*devicePixelRatio) {
+    c.width = w*devicePixelRatio; c.height = h*devicePixelRatio;
+  }
+  g.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+  g.clearRect(0,0,w,h);
+  const cx = w/2, cy = h/2 + 2, R = Math.min(w, h)/2 - 42;
+  const N = AXES.length;
+  const pt = (i, r) => [cx + r*R*Math.sin(i/N*2*Math.PI),
+                        cy - r*R*Math.cos(i/N*2*Math.PI)];
+  g.lineWidth = 1;
+  for (const ring of [.25, .5, .75, 1]) {       // hand-drawn ring grid
+    g.strokeStyle = ring === 1 ? "rgba(30,37,34,.45)" : "rgba(30,37,34,.16)";
+    wPath(g, [...Array(N+1)].map((_,i) => pt(i%N, ring)),
+          hash("ring"+ring), 1.2, true);
+  }
+  AXES.forEach((a, i) => {
+    g.strokeStyle = "rgba(30,37,34,.18)";
+    wLine(g, cx, cy, ...pt(i, 1), hash("ax"+a.k), .6);
+  });
+  const vals = AXES.map(a => a.get(health));
+  g.textBaseline = "middle";
+  AXES.forEach((a, i) => {                      // exact scores at corners
+    let [lx, ly] = pt(i, 1.13);
+    const align = Math.abs(lx-cx) < R*.35 ? "center"
+                : lx < cx ? "right" : "left";
+    // keep labels inside the canvas (RAM clipped at the left edge, v6)
+    if (align === "right") lx = Math.max(lx, 78);
+    if (align === "left") lx = Math.min(lx, w - 78);
+    g.textAlign = align;
+    g.font = "15px 'Patrick Hand', cursive"; g.fillStyle = INK;
+    g.fillText(a.k, lx, ly - 7);
+    g.font = MONO; g.fillStyle = SOFT;
+    const v = vals[i];
+    g.fillText((v != null ? a.fmt(v) : "—") + "/" + a.limit + a.unit,
+               lx, ly + 8);
+  });
+  g.textAlign = "start";
+  if (vals.every(v => v == null)) {
+    g.fillStyle = SOFT; g.font = HAND;
+    g.textAlign = "center"; g.fillText("no data yet", cx, cy);
+    g.textAlign = "start"; return;
+  }
+  // the DATA polygon: exact geometry, never wobbled
+  const poly = vals.map((v, i) =>
+    pt(i, Math.min(1.04, Math.max(0.02, (v ?? 0) / AXES[i].limit))));
+  g.fillStyle = "rgba(40,126,231,.16)";
+  g.beginPath(); poly.forEach(([x,y],i) => i ? g.lineTo(x,y) : g.moveTo(x,y));
+  g.closePath(); g.fill();
+  g.strokeStyle = BLUE; g.lineWidth = 2;
+  g.beginPath(); poly.forEach(([x,y],i) => i ? g.lineTo(x,y) : g.moveTo(x,y));
+  g.closePath(); g.stroke();
+  g.fillStyle = BLUE;
+  for (const [x,y] of poly) { g.beginPath(); g.arc(x,y,2.5,0,7); g.fill(); }
+}
+
+/* ============ mini cards ============================================== */
+let dropCount = 0;
+const MINI = [
+  {id:"rate", k:"events/s", get:h=>h.events_per_s, fmt:v=>v.toFixed(1),
+   state:()=>""},
+  {id:"alive", k:"arbiter age", get:h=>h.arbiter_alive_age_s,
+   fmt:v=>v.toFixed(0)+" s", state:v=>v>5?"crit":""},
+  {id:"fan", k:"fan", get:h=>h.fan_pct, fmt:v=>v.toFixed(0)+" %",
+   state:()=>""},
+  {id:"headroom", k:"Δ throttle", get:h=>h.temp_c!=null?85-h.temp_c:null,
+   fmt:v=>v.toFixed(1)+" °C", state:v=>v<10?"crit":v<20?"warn":""},
+  {id:"nvp", k:"power mode", get:h=>h.nvp, fmt:v=>v,
+   state:v=>v==="MAXN_SUPER"?"":"warn"},
+  {id:"drops", k:"sse drops", get:()=>dropCount, fmt:v=>String(v),
+   state:v=>v>0?"warn":""},
+];
+const MINI2 = [
+  {id:"loop", k:"loop", get:h=>h.loop_hz, fmt:v=>v.toFixed(1)+" Hz",
+   state:v=>v<45?"crit":v<48?"warn":""},
+  {id:"read", k:"bus read", get:h=>h.loop_read_ms, fmt:v=>v.toFixed(2)+" ms",
+   state:v=>v>5?"crit":""},
+  {id:"write", k:"bus write", get:h=>h.loop_write_ms,
+   fmt:v=>v.toFixed(2)+" ms", state:v=>v>5?"crit":""},
+  {id:"lerr", k:"loop errors", get:h=>h.loop_err, fmt:v=>String(v),
+   state:v=>v>0?"crit":""},
+  {id:"motors", k:"motors", get:h=>(h.daemon||{}).motors, fmt:v=>v,
+   state:v=>v==="enabled"?"":"warn"},
+  {id:"daemon", k:"daemon", get:h=>(h.daemon||{}).state, fmt:v=>v,
+   state:v=>v==="running"?"":"crit"},
+];
+function makeMinis(host, defs) {
+  for (const d of defs) {
+    const div = document.createElement("div");
+    div.className = "mini";
+    div.innerHTML = `<div class="k">${d.k}</div>` +
+      `<div class="v" id="v-${d.id}">—</div>`;
+    host.appendChild(div);
+  }
+}
+makeMinis(el("minicards"), MINI);
+makeMinis(el("minicards2"), MINI2);
+function renderMinis() {
+  for (const defs of [MINI, MINI2]) for (const d of defs) {
+    const v = d.get(health);
+    const vEl = el("v-" + d.id);
+    vEl.textContent = (v == null || (typeof v === "number"
+      && Number.isNaN(v))) ? "—" : d.fmt(v);
+    vEl.className = "v " + ((v != null && d.state) ? d.state(v) || "" : "");
+  }
+}
+
+/* ============ ingest =================================================== */
+function handle(f) {
+  if (f.seq > 0 && lastSeq > 100 && f.seq < lastSeq - 100)
+    marks.push({t: liveEdge, label: "OBSERVER RESTARTED"});
+  if (f.seq > 0) lastSeq = Math.max(lastSeq, f.seq);
+  const p = f.payload || {};
+  if (f.type === "SPAN") {
+    const i = spans.findIndex(s => s.t_end === null &&
+        s.resource === f.resource && s.t_start === f.t_start);
+    if (i >= 0) spans.splice(i, 1);
+    spans.push(f);
+    if (spans.length > MAX_SPANS) spans.splice(0, spans.length - MAX_SPANS);
+  } else if (f.type === "HEALTH") {
+    health = p;
+    sys.push({t: f.t_mono, t_unix: f.t_unix});
+    if (sys.length > MAX_VITALS) sys.splice(0, sys.length - MAX_VITALS);
+    renderStatus();
+  } else if (f.type === "ROBOT_STATE") {
+    vitals.push({t: f.t_mono, t_unix: f.t_unix});
+    if (vitals.length > MAX_VITALS) vitals.splice(0, vitals.length - MAX_VITALS);
+  } else if (f.type === "META") {
+    dropCount = p.dropped ?? 0;
+    el("drop").textContent = dropCount ? "⚠ dropped " + dropCount : "";
+  } else if (f.type === "PERSON_TRACK_UPDATED" || f.type === "TRACKS") {
+    lastTracks = {t: f.t_mono, tracks: p.tracks || []};
+  } else if (f.type === "TELEMETRY") {
+    if (p.operation === "wave_reflex_dispatch" && p.ms != null)
+      liveSlo.wave = p.ms;
+  } else {
+    if (f.type === "ARBITER_ALIVE" && p.leases) lastAlive = p;
+    if (f.type === "LEASE_REJECTED") rates.rej.push(f.t_mono);
+    if (f.type === "LEASE_REVOKED") rates.rev.push(f.t_mono);
+    if (f.type === "WAVE_DETECTED")
+      lastGesture = {t: f.t_mono, side: p.side, id: p.track_id};
+    if (f.type === "LEASE_GRANTED" && p.resources)
+      for (const r of p.resources)
+        spans.push({type:"SPAN", resource:r, owner:p.owner,
+                    priority:p.priority ?? 0, t_start:f.t_mono,
+                    t_end:null, end_reason:null});
+    if (f.type === "LEASE_REVOKED") closeOpen(p.resource, f.t_mono,
+        p.by === "ttl" ? "ttl" : p.by === "stop" ? "stop" : "revoked");
+    if (f.type === "LEASE_REJECTED" && p.resource)
+      ticks.push({t: f.t_mono, resource: p.resource});
+    if (f.type === "STOP_ACTIVE" && !spans.some(s =>
+        s.resource === "STOP" && s.t_end === null))
+      spans.push({type:"SPAN", resource:"STOP", owner:p.source||"?",
+                  priority:100, t_start:f.t_mono, t_end:null});
+    if (f.type === "STOP_RELEASED") closeOpen("STOP", f.t_mono, "revoked");
+    if (f.type === "THERMAL_ALERT")
+      marks.push({t: f.t_mono, label: `THERMAL ${p.level} ${p.temp_c}°C`});
+    addRow(f);
+  }
+  if (f.t_mono) liveEdge = Math.max(liveEdge, f.t_mono);
+}
+function closeOpen(resource, t, reason) {
+  const s = spans.find(s => s.resource === resource && s.t_end === null);
+  if (s) { s.t_end = t; s.end_reason = reason; }
+}
+
+/* ============ structured event log (timeline tab) ===================== */
+const rowsEl = el("rows");
+const SAFETY_T = new Set(["STOP_ACTIVE","STOP_RELEASED","SAFETY_STOP",
+                          "SAFETY_RELEASE","THERMAL_ALERT","LEASE_REJECTED"]);
+const LEASE_T = new Set(["LEASE_GRANTED","LEASE_REVOKED","LEASE_REJECTED",
+                         "INTENT","ARBITER_ALIVE"]);
+const TRACK_T = new Set(["PERSON_ENTERED","PERSON_EXITED","WAVE_DETECTED",
+                         "TRACKS","ENTER","EXIT","WAVE"]);
+const NOISE = new Set(["PERSON_TRACK_UPDATED","TRACKS","STATE","ORIENT",
+                       "POLLER","ROBOT_STATE","ARBITER_ALIVE"]);
+function badgeClass(t) {
+  if (t === "LEASE_GRANTED") return "grant";
+  if (SAFETY_T.has(t)) return t === "LEASE_REJECTED" ? "reject" : "safety";
+  if (t === "WAVE_DETECTED" || t === "PERSON_ENTERED") return "info";
+  return "plain";
+}
+function detail(p) {
+  const keep = ["reason","resources","resource","by","level","temp_c",
+                "track_id","side","action"];
+  const parts = [];
+  for (const k of keep) if (p[k] != null)
+    parts.push(`${k}=${Array.isArray(p[k]) ? p[k].join("+") : p[k]}`);
+  return parts.join("  ");
+}
+function passesFilter(f) {
+  if (logFilter === "safety") return SAFETY_T.has(f.type);
+  if (logFilter === "leases") return LEASE_T.has(f.type);
+  if (logFilter === "tracks") return TRACK_T.has(f.type);
+  return !NOISE.has(f.type);
+}
+function addRow(f) {
+  rows.push(f);
+  if (rows.length > MAX_ROWS) rows.splice(0, rows.length - MAX_ROWS);
+  renderRowsSoon();
+}
+let rowsTimer = null;
+function renderRowsSoon() {
+  if (rowsTimer) return;
+  rowsTimer = setTimeout(() => {
+    rowsTimer = null;
+    const frag = document.createDocumentFragment();
+    for (const f of rows.filter(passesFilter).slice(-250)) {
+      const tr = document.createElement("tr");
+      const p = f.payload || {};
+      const ms = f.t_unix ? new Date(f.t_unix*1000)
+          .toLocaleTimeString([], {hour12:false}) + "." +
+          String(Math.round(f.t_unix % 1 * 10)) : "";
+      tr.innerHTML = `<td>${ms}</td>` +
+        `<td><span class="badge ${badgeClass(f.type)}">${f.type}</span></td>` +
+        `<td>${p.owner ?? p.source ?? ""}</td>` +
+        `<td style="color:${PRI_COLOR[p.priority]||"inherit"}">` +
+        `${p.priority ?? ""}</td>` +
+        `<td class="detail">${detail(p)}</td>`;
+      tr.tabIndex = 0;
+      const jump = () => { hlT = f.t_mono; paused = true; scrubToT(f.t_mono);
+        el("pause").textContent = "live";
+        el("pause").classList.add("active"); drawLanes(); };
+      tr.onclick = jump;
+      tr.onkeydown = e => { if (e.key === "Enter") jump(); };
+      frag.appendChild(tr);
+    }
+    rowsEl.replaceChildren(frag);
+    if (!paused) rowsEl.parentElement.scrollTop = 1e9;
+  }, 150);
+}
+function scrubToT(t) {
+  scrubPos = Math.max(0, Math.min(1,
+      1 - (liveEdge - t - WINDOW_S/2) / (WINDOW_S*4)));
+  el("scrub").value = Math.round(scrubPos * 1000);
+}
+for (const pill of document.querySelectorAll(".pill")) {
+  pill.onclick = () => {
+    logFilter = pill.dataset.f;
+    document.querySelectorAll(".pill").forEach(x =>
+        x.classList.toggle("active", x === pill));
+    renderRowsSoon();
+  };
+}
+el("csv").onclick = () => {
+  const lines = ["t_unix,type,owner,priority,detail"];
+  for (const f of rows.filter(passesFilter)) {
+    const p = f.payload || {};
+    lines.push([f.t_unix, f.type, p.owner ?? p.source ?? "",
+                p.priority ?? "", JSON.stringify(detail(p))].join(","));
+  }
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lines.join("\n")],
+                                        {type: "text/csv"}));
+  a.download = "observer-log.csv";
+  a.click();
+};
+
+/* ============ timeline lanes (crisp data, hand annotations) =========== */
+const cv = el("lanes"), ctx = cv.getContext("2d");
+let hoverSpan = null;
+cv.addEventListener("mousemove", e => {
+  const r = cv.getBoundingClientRect();
+  const end = paused ? liveEdge - (1-scrubPos)*WINDOW_S*4 : liveEdge;
+  const start = end - WINDOW_S;
+  const t = start + (e.clientX - r.left - 96)/(r.width - 106)*(end - start);
+  const laneH = (r.height - 24) / LANES.length;
+  const li = Math.floor((e.clientY - r.top - 18) / laneH);
+  hoverSpan = spans.find(s => s.resource === LANES[li]
+      && s.t_start <= t && (s.t_end ?? end) >= t) ||
+    spans.find(s => s.resource === "STOP"
+      && s.t_start <= t && (s.t_end ?? end) >= t);
+  if (hoverSpan) {
+    const dur = ((hoverSpan.t_end ?? end) - hoverSpan.t_start);
+    showTip(e, `${hoverSpan.owner}  pri ${hoverSpan.priority}\n` +
+      `${hoverSpan.resource}  ${dur.toFixed(2)} s` +
+      (hoverSpan.end_reason ? `\nend: ${hoverSpan.end_reason}` : "  (open)"));
+  } else hideTip();
+});
+cv.addEventListener("mouseleave", () => { hoverSpan = null; hideTip(); });
+function showTip(e, text) {
+  const t = el("tooltip");
+  t.textContent = text; t.style.display = "block";
+  t.style.left = Math.min(e.clientX + 14, innerWidth - 180) + "px";
+  t.style.top = (e.clientY + 12) + "px";
+}
+function hideTip() { el("tooltip").style.display = "none"; }
+function drawLanes() {
+  const w = cv.clientWidth, h = cv.clientHeight;
+  if (!w) return;
+  if (cv.width !== w*devicePixelRatio) {
+    cv.width = w*devicePixelRatio; cv.height = h*devicePixelRatio;
+  }
+  ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+  ctx.clearRect(0,0,w,h);
+  const end = paused ? liveEdge - (1-scrubPos)*WINDOW_S*4 : liveEdge;
+  const start = end - WINDOW_S, X = t => 96 + (t-start)/(end-start)*(w-106);
+  const laneH = (h-24)/LANES.length;
+  ctx.textBaseline = "middle";
+  LANES.forEach((r,i) => {
+    const y = 18 + i*laneH;
+    ctx.strokeStyle = "rgba(30,37,34,.30)"; ctx.lineWidth = 1;
+    wLine(ctx, 96, y+laneH-4, w-8, y+laneH-4, hash(r), .7);
+    ctx.fillStyle = SOFT; ctx.font = HAND_S;
+    ctx.fillText(r.replace("ANTENNA_","ant ").toLowerCase(), 8, y+laneH/2);
+  });
+  ctx.font = MONO; ctx.fillStyle = SOFT;
+  for (let t = Math.ceil(start/15)*15; t <= end; t += 15) {
+    ctx.strokeStyle = "rgba(30,37,34,.10)"; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(X(t), 14); ctx.lineTo(X(t), h-18); ctx.stroke();
+    const anchor = sys.length ? sys[sys.length-1] :
+                   (vitals.length ? vitals[vitals.length-1] : null);
+    if (anchor && anchor.t_unix) {
+      const wall = new Date((anchor.t_unix + (t - anchor.t))*1000);
+      ctx.fillText(wall.toLocaleTimeString([], {hour12:false}), X(t)-28, h-8);
+    }
+  }
+  for (const s of spans) {
+    const t1 = Math.max(s.t_start, start),
+          t2 = Math.min(s.t_end ?? end, end);
+    if (t2 < start || t1 > end) continue;
+    if (s.resource === "STOP") {
+      ctx.fillStyle = "rgba(242,108,87,.16)";
+      ctx.fillRect(X(t1), 14, X(t2)-X(t1), h-32);
+      ctx.strokeStyle = CORAL; ctx.lineWidth = 2;
+      ctx.strokeRect(X(t1), 14, X(t2)-X(t1), h-32);
+      ctx.fillStyle = CORAL; ctx.font = HAND;
+      if (X(t2)-X(t1) > 24) {
+        ctx.save(); ctx.translate(X(t1)+13, h/2); ctx.rotate(-Math.PI/2);
+        ctx.textAlign = "center";
+        ctx.fillText("STOP LATCHED (" + s.owner + ")", 0, 0); ctx.restore();
+        ctx.textAlign = "start";
+      }
+      continue;
+    }
+    const li = LANES.indexOf(s.resource);
+    if (li < 0) continue;
+    const y = 18 + li*laneH + 3, bh = laneH - 12;
+    const color = PRI_COLOR[s.priority] || SOFT;
+    const x = X(t1), bw = Math.max(2, X(t2)-X(t1));
+    ctx.fillStyle = color; ctx.globalAlpha = .16;
+    ctx.fillRect(x, y, bw, bh);
+    ctx.globalAlpha = 1;
+    ctx.lineWidth = s === hoverSpan ? 2.5 : 1.5;
+    ctx.strokeStyle = color;
+    if (s.end_reason === "assumed") ctx.setLineDash([4,3]);
+    ctx.strokeRect(x, y, bw, bh);
+    ctx.setLineDash([]); ctx.lineWidth = 1.5;
+    if (bw > 46) {
+      ctx.fillStyle = color; ctx.font = SANS_B;
+      ctx.fillText(s.owner, x+5, y+bh/2);
+    }
+  }
+  ctx.fillStyle = "#b8860b";
+  for (const k of ticks) {
+    if (k.t < start || k.t > end) continue;
+    const li = LANES.indexOf(k.resource); if (li < 0) continue;
+    ctx.fillRect(X(k.t), 18+li*laneH+laneH-10, 2, 6);
+  }
+  for (const m of marks) {
+    if (m.t < start || m.t > end) continue;
+    ctx.strokeStyle = "#b8860b";
+    wLine(ctx, X(m.t), 14, X(m.t), h-18, hash(m.label+m.t), 1);
+    ctx.fillStyle = "#b8860b"; ctx.font = HAND_S;
+    ctx.fillText(m.label, X(m.t)+4, 22);
+  }
+  if (hlT !== null && hlT >= start && hlT <= end) {
+    ctx.strokeStyle = INK; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(X(hlT), 12); ctx.lineTo(X(hlT), h-16);
+    ctx.stroke();
+  }
+  el("win").textContent = WINDOW_S + "s" + (paused ? " ⏸" : "");
+}
+
+/* ============ operations: leases / slo / tail / viewfinder ============ */
+const RESOURCES = ["HEAD","BODY","ANTENNA_LEFT","ANTENNA_RIGHT",
+                   "SPEAKER","CAMERA"];
+function renderOps() {
+  const byRes = {};
+  let src = "";
+  if (lastAlive && liveEdge - (lastAlive.t_mono ?? 0) < 4) {
+    for (const l of lastAlive.leases) byRes[l.resource] = l;
+    src = "live TTL";
+  } else {
+    for (const s of spans)
+      if (s.t_end === null && s.resource !== "STOP")
+        byRes[s.resource] = {owner: s.owner, priority: s.priority,
+                             expires_in_s: null};
+    src = "from spans";
+  }
+  el("leasesrc").textContent = src;
+  const latched = !!health.latched ||
+      spans.some(s => s.resource === "STOP" && s.t_end === null);
+  el("leasebox").classList.toggle("latched", latched);
+  const lr = [];
+  for (const r of RESOURCES) {
+    const l = byRes[r];
+    const cls = latched || (l && l.priority >= 90) ? ' class="safety"' : "";
+    lr.push(`<tr${cls}><td>${r.replace("ANTENNA_","ANT ")}</td>` +
+      (l ? `<td>${l.owner}</td>` +
+           `<td style="color:${PRI_COLOR[l.priority]||"inherit"}">` +
+           `${l.priority}</td>` +
+           `<td>${l.expires_in_s != null
+                  ? (l.expires_in_s*1000).toFixed(0) + " ms" : "renewing"}</td>`
+         : `<td colspan="3" style="color:var(--soft)">free</td>`));
+    lr.push("</tr>");
+  }
+  el("leaserows").innerHTML = lr.join("");
+  const cut = liveEdge - 10;
+  rates.rej = rates.rej.filter(t => t > cut);
+  rates.rev = rates.rev.filter(t => t > cut);
+  el("ratehud").textContent =
+    `rej ${(rates.rej.length/10).toFixed(1)}/s · ` +
+    `rev ${(rates.rev.length/10).toFixed(1)}/s`;
+  const slo = [
+    ["wave→antenna p95", "≤150 ms", "129.1",
+     liveSlo.wave != null ? liveSlo.wave.toFixed(1) + "*" : "—",
+     liveSlo.wave == null || liveSlo.wave <= 150],
+    ["safety stop p99", "≤50 ms", "25.8", "—", true],
+    ["intent hop p50", "—", "5.8", "—", true],
+  ];
+  el("slorows").innerHTML = slo.map(([k, t, fz, lv, ok]) =>
+    `<tr><td>${k}</td><td>${t}</td><td>${fz}</td>` +
+    `<td class="${ok ? "slo-pass" : "slo-fail"}">${lv}</td></tr>`).join("");
+  const tailH = el("tail").clientHeight;
+  const n = Math.max(4, Math.floor(tailH / 17));
+  el("tail").innerHTML = rows.filter(f => !NOISE.has(f.type)).slice(-n)
+    .map(f => {
+      const p = f.payload || {};
+      const c = badgeClass(f.type);
+      const color = c === "safety" || c === "reject" ? "var(--coral)" :
+                    c === "grant" ? "#3c6b10" :
+                    c === "info" ? "var(--blue)" : "var(--soft)";
+      const ts = f.t_unix ? new Date(f.t_unix*1000)
+          .toLocaleTimeString([], {hour12:false}) : "";
+      return `<div><span style="color:var(--soft)">${ts}</span> ` +
+        `<span style="color:${color};font-weight:700">${f.type}</span> ` +
+        `${p.owner ?? p.source ?? ""} ${detail(p)}</div>`;
+    }).join("");
+  drawViewfinder();
+}
+const vf = el("viewfinder"), vg = vf.getContext("2d");
+const vfImg = new Image();
+let vfOk = false, vfBusy = false;
+function pollFrame() {
+  if (document.hidden || tab !== "system" || vfBusy) return;
+  vfBusy = true;
+  vfImg.onload = () => { vfOk = true; vfBusy = false; };
+  vfImg.onerror = () => { vfOk = false; vfBusy = false; };
+  vfImg.src = "/frame.jpg?" + Date.now();
+}
+if (!FIXTURE) setInterval(pollFrame, 250);
+function drawViewfinder() {
+  const w = vf.clientWidth, h = vf.clientHeight;
+  if (!w || !h) return;
+  if (vf.width !== w*devicePixelRatio) {
+    vf.width = w*devicePixelRatio; vf.height = h*devicePixelRatio;
+  }
+  vg.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+  vg.fillStyle = "#171a17"; vg.fillRect(0,0,w,h);
+  if (vfOk) {
+    const s = Math.min(w / vfImg.width, h / vfImg.height);
+    vg.drawImage(vfImg, (w - vfImg.width*s)/2, (h - vfImg.height*s)/2,
+                 vfImg.width*s, vfImg.height*s);
+  } else {
+    vg.fillStyle = "#5a6258"; vg.font = HAND;
+    vg.fillText(FIXTURE ? "no camera in fixture replay — overlay only"
+                        : "no frame (capture not running)", 12, h/2);
+  }
+  const fresh = lastTracks && liveEdge - lastTracks.t < 3;
+  if (fresh) for (const t of lastTracks.tracks) {
+    const [x1,y1,x2,y2] = t.bbox || [0,0,0,0];
+    vg.strokeStyle = "#83C92E"; vg.lineWidth = 2;
+    vg.strokeRect(x1*w, y1*h, (x2-x1)*w, (y2-y1)*h);
+    vg.fillStyle = "#83C92E"; vg.font = "700 12px ui-monospace, monospace";
+    vg.fillText(`person_${t.id ?? "?"} ${t.conf != null
+        ? (t.conf*100).toFixed(0)+"%" : ""}`, x1*w + 3, y1*h + 14);
+    if (t.nose) { vg.beginPath();
+      vg.arc(t.nose[0]*w, t.nose[1]*h, 4, 0, 7); vg.fill(); }
+  }
+  const meta = [];
+  if (fresh) meta.push(`tracks ${lastTracks.tracks.length}`);
+  if (lastGesture && liveEdge - lastGesture.t < 4)
+    meta.push(`WAVE #${lastGesture.id ?? ""}`);
+  el("viewmeta").textContent = meta.join(" · ");
+}
+
+/* ============ status + latch timer ==================================== */
+let latchStart = null;
+function renderStatus() {
+  const s = el("status");
+  let text = health.status || "—";
+  if (health.latched) {
+    if (latchStart == null) latchStart = performance.now();
+    text = `STOP LATCHED ${((performance.now()-latchStart)/1000).toFixed(1)} s`;
+  } else latchStart = null;
+  s.textContent = text;
+  s.className = health.status === "OK" ? "ok" :
+                health.latched ? "bad" : "warn";
+}
+setInterval(() => { if (health.latched) renderStatus(); }, 100);
+
+/* ============ tabs + controls ========================================= */
+let tab = new URLSearchParams(location.search).get("tab") || "system";
+function setTab(name) {
+  tab = name;
+  for (const t of ["system", "timeline"]) {
+    el("tab-" + t).classList.toggle("active", t === name);
+    el("view-" + t).classList.toggle("active", t === name);
+  }
+  const u = new URL(location); u.searchParams.set("tab", name);
+  history.replaceState(null, "", u);
+  redraw();
+}
+el("tab-system").onclick = () => setTab("system");
+el("tab-timeline").onclick = () => setTab("timeline");
+el("pause").onclick = () => {
+  paused = !paused;
+  el("pause").textContent = paused ? "live" : "pause";
+  el("pause").classList.toggle("active", paused);
+};
+el("scrub").oninput = e => { scrubPos = e.target.value/1000; paused = true;
+  el("pause").textContent = "live"; el("pause").classList.add("active"); };
+function redraw() {
+  if (tab === "timeline") drawLanes();
+  else { renderMinis(); drawRadar(); renderOps(); }
+}
+setInterval(redraw, 400);
+setInterval(() => {
+  if (performance.memory)
+    el("mem").textContent =
+      (performance.memory.usedJSHeapSize/1048576).toFixed(0) + " MB heap";
+}, 5000);
+setTab(tab);
+
+/* ============ source: SSE or fixture replay =========================== */
+if (FIXTURE) {
+  el("mode").textContent = "FIXTURE REPLAY: " + FIXTURE;
+  el("replayctl").style.display = "inline";
+  let speed = +(new URLSearchParams(location.search).get("speed") || 1);
+  el("rspeed").value = [0.5,1,2,4,8,25].includes(speed) ? String(speed) : "1";
+  let playing = true;
+  el("rplay").onclick = () => { playing = !playing;
+    el("rplay").textContent = playing ? "⏸" : "▶"; };
+  el("rspeed").onchange = e => speed = +e.target.value;
+  fetch(FIXTURE).then(r => r.json()).then(frames => {
+    let simT = frames[0].t_mono, lastReal = performance.now();
+    (function pump() {
+      const now = performance.now();
+      if (playing) simT += (now - lastReal)/1000 * speed;
+      lastReal = now;
+      while (frames.length && frames[0].t_mono <= simT) handle(frames.shift());
+      if (frames.length) requestAnimationFrame(pump);
+      else el("mode").textContent += " — done";
+    })();
+  });
+} else {
+  const es = new EventSource("/events");
+  es.onopen = () => el("mode").textContent = "live SSE";
+  es.onerror = () => el("mode").textContent = "SSE reconnecting…";
+  es.onmessage = m => handle(JSON.parse(m.data));
+}
+</script>
+</body>
+</html>

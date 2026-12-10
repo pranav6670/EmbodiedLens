@@ -1,0 +1,51 @@
+[
+ {
+  "phase": "Q1",
+  "samples": 750,
+  "ant_l": {
+   "mean": -0.1833,
+   "sd": 0.0008,
+   "zc_per_s": 25.6
+  },
+  "ant_r": {
+   "mean": 0.1733,
+   "sd": 0.0,
+   "zc_per_s": 0.0
+  }
+ },
+ {
+  "phase": "Q2",
+  "samples": 1250,
+  "ant_l": {
+   "mean": -0.1764,
+   "sd": 0.0,
+   "zc_per_s": 0.0
+  },
+  "ant_r": {
+   "mean": 0.1746,
+   "sd": 0.00215,
+   "zc_per_s": 31.4
+  }
+ },
+ {
+  "phase": "L",
+  "spans": {
+   "ant_l": 0.3053,
+   "ant_r": 0.0
+  }
+ },
+ {
+  "phase": "Q3",
+  "samples": 1000,
+  "ant_l": {
+   "mean": -0.1764,
+   "sd": 0.0,
+   "zc_per_s": 0.0
+  },
+  "ant_r": {
+   "mean": 0.1718,
+   "sd": 0.0,
+   "zc_per_s": 0.0
+  }
+ }
+]

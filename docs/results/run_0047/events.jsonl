@@ -1,0 +1,200 @@
+{"t_unix": 1787966369.9424, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-0", "since": 548.652789694}}
+{"t_unix": 1787966369.9586, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966370.1671, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-1", "since": 548.877993769}}
+{"t_unix": 1787966370.176, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966370.3839, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-2", "since": 549.095473838}}
+{"t_unix": 1787966370.3938, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966370.6015, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-3", "since": 549.313236191}}
+{"t_unix": 1787966370.6112, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966370.8202, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-4", "since": 549.530923852}}
+{"t_unix": 1787966370.8294, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966371.0376, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-5", "since": 549.748948861}}
+{"t_unix": 1787966371.0463, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966371.2553, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-6", "since": 549.965739877}}
+{"t_unix": 1787966371.264, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966371.4715, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-7", "since": 550.183430642}}
+{"t_unix": 1787966371.4817, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966371.69, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-8", "since": 550.401086046}}
+{"t_unix": 1787966371.7002, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966371.9091, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-9", "since": 550.619897594}}
+{"t_unix": 1787966371.9177, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966372.1357, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-10", "since": 550.837208261}}
+{"t_unix": 1787966372.145, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966372.3526, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-11", "since": 551.06445667}}
+{"t_unix": 1787966372.3622, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966372.57, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-12", "since": 551.28160799}}
+{"t_unix": 1787966372.5787, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966372.789, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-13", "since": 551.498407806}}
+{"t_unix": 1787966372.7984, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966373.0074, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-14", "since": 551.717826515}}
+{"t_unix": 1787966373.0161, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966373.2244, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-15", "since": 551.935776175}}
+{"t_unix": 1787966373.2344, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966373.4422, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-16", "since": 552.153817132}}
+{"t_unix": 1787966373.4519, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966373.6599, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-17", "since": 552.371564637}}
+{"t_unix": 1787966373.6686, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966373.8792, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-18", "since": 552.588475467}}
+{"t_unix": 1787966373.8882, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966374.098, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-19", "since": 552.807892348}}
+{"t_unix": 1787966374.1071, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966374.3159, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-20", "since": 553.026808414}}
+{"t_unix": 1787966374.3246, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966374.5324, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-21", "since": 553.243979417}}
+{"t_unix": 1787966374.5422, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966374.7502, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-22", "since": 553.46168993}}
+{"t_unix": 1787966374.7614, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966374.9692, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-23", "since": 553.680881047}}
+{"t_unix": 1787966374.9779, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966375.187, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-24", "since": 553.897347916}}
+{"t_unix": 1787966375.1956, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966375.4032, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-25", "since": 554.115058015}}
+{"t_unix": 1787966375.4125, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966375.6204, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-26", "since": 554.331904048}}
+{"t_unix": 1787966375.6301, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966375.8394, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-27", "since": 554.549758089}}
+{"t_unix": 1787966375.8498, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966376.058, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-28", "since": 554.769458809}}
+{"t_unix": 1787966376.0666, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966376.2761, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-29", "since": 554.986189289}}
+{"t_unix": 1787966376.2847, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966376.4938, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-30", "since": 555.204121513}}
+{"t_unix": 1787966376.5031, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966376.7099, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-31", "since": 555.422588093}}
+{"t_unix": 1787966376.7165, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966376.9253, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-32", "since": 555.636249396}}
+{"t_unix": 1787966376.9339, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966377.1425, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-33", "since": 555.853419454}}
+{"t_unix": 1787966377.1511, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966377.3604, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-34", "since": 556.070525217}}
+{"t_unix": 1787966377.369, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966377.5766, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-35", "since": 556.288431172}}
+{"t_unix": 1787966377.5856, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966377.7947, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-36", "since": 556.505281084}}
+{"t_unix": 1787966377.8054, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966378.0132, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-37", "since": 556.724938627}}
+{"t_unix": 1787966378.0234, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966378.2311, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-38", "since": 556.94285265}}
+{"t_unix": 1787966378.2396, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966378.4483, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-39", "since": 557.158992141}}
+{"t_unix": 1787966378.4571, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966378.6649, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-40", "since": 557.376610568}}
+{"t_unix": 1787966378.6742, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966378.8837, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-41", "since": 557.594007228}}
+{"t_unix": 1787966378.8941, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966379.1018, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-42", "since": 557.813512251}}
+{"t_unix": 1787966379.1117, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966379.3273, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-43", "since": 558.03127341}}
+{"t_unix": 1787966379.3369, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966379.5445, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-44", "since": 558.256306656}}
+{"t_unix": 1787966379.5545, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966379.7644, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-45", "since": 558.474432436}}
+{"t_unix": 1787966379.7748, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966379.9831, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-46", "since": 558.694277419}}
+{"t_unix": 1787966379.9916, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966380.2012, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-47", "since": 558.911051583}}
+{"t_unix": 1787966380.2099, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966380.4177, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-48", "since": 559.12930851}}
+{"t_unix": 1787966380.4264, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966380.634, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-49", "since": 559.345789754}}
+{"t_unix": 1787966380.6438, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966380.8529, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-50", "since": 559.56352071}}
+{"t_unix": 1787966380.8632, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966381.0712, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-51", "since": 559.782615693}}
+{"t_unix": 1787966381.08, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966381.2891, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-52", "since": 559.999451934}}
+{"t_unix": 1787966381.2977, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966381.5066, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-53", "since": 560.217120814}}
+{"t_unix": 1787966381.5153, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966381.7231, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-54", "since": 560.434961252}}
+{"t_unix": 1787966381.7318, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966381.94, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-55", "since": 560.651258913}}
+{"t_unix": 1787966381.9501, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966382.1578, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-56", "since": 560.86956715}}
+{"t_unix": 1787966382.1662, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966382.3864, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-57", "since": 561.085568455}}
+{"t_unix": 1787966382.3965, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966382.6045, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-58", "since": 561.31592031}}
+{"t_unix": 1787966382.6142, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966382.8234, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-59", "since": 561.533879768}}
+{"t_unix": 1787966382.8324, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966383.0413, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-60", "since": 561.751907698}}
+{"t_unix": 1787966383.0501, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966383.2587, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-61", "since": 561.969444749}}
+{"t_unix": 1787966383.2673, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966383.4752, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-62", "since": 562.186733886}}
+{"t_unix": 1787966383.4851, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966383.6934, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-63", "since": 562.404643015}}
+{"t_unix": 1787966383.7039, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966383.9127, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-64", "since": 562.623502962}}
+{"t_unix": 1787966383.9219, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966384.1301, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-65", "since": 562.841470126}}
+{"t_unix": 1787966384.1387, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966384.3478, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-66", "since": 563.058109137}}
+{"t_unix": 1787966384.3567, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966384.5644, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-67", "since": 563.276119206}}
+{"t_unix": 1787966384.5744, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966384.7834, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-68", "since": 563.494019255}}
+{"t_unix": 1787966384.7937, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966385.0025, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-69", "since": 563.713608677}}
+{"t_unix": 1787966385.0112, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966385.2199, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-70", "since": 563.930882477}}
+{"t_unix": 1787966385.2285, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966385.4464, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-71", "since": 564.147989579}}
+{"t_unix": 1787966385.4554, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966385.664, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-72", "since": 564.374810758}}
+{"t_unix": 1787966385.673, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966385.8832, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-73", "since": 564.59264067}}
+{"t_unix": 1787966385.8921, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966386.1, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-74", "since": 564.811616893}}
+{"t_unix": 1787966386.1087, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966386.3162, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-75", "since": 565.028114255}}
+{"t_unix": 1787966386.3258, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966386.5337, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-76", "since": 565.245279578}}
+{"t_unix": 1787966386.5435, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966386.7519, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-77", "since": 565.463205503}}
+{"t_unix": 1787966386.7608, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966386.97, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-78", "since": 565.68028455}}
+{"t_unix": 1787966386.9787, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966387.1866, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-79", "since": 565.898294027}}
+{"t_unix": 1787966387.1954, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966387.4034, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-80", "since": 566.114865611}}
+{"t_unix": 1787966387.4129, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966387.6213, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-81", "since": 566.332490321}}
+{"t_unix": 1787966387.631, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966387.84, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-82", "since": 566.550706507}}
+{"t_unix": 1787966387.849, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966388.058, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-83", "since": 566.768468837}}
+{"t_unix": 1787966388.0667, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966388.2759, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-84", "since": 566.98610751}}
+{"t_unix": 1787966388.2845, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966388.4926, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-85", "since": 567.203944111}}
+{"t_unix": 1787966388.5029, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966388.7099, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-86", "since": 567.422317466}}
+{"t_unix": 1787966388.716, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966388.9255, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-87", "since": 567.635626357}}
+{"t_unix": 1787966388.9347, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966389.1438, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-88", "since": 567.854335322}}
+{"t_unix": 1787966389.1523, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966389.36, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-89", "since": 568.071757809}}
+{"t_unix": 1787966389.3692, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966389.5773, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-90", "since": 568.288774649}}
+{"t_unix": 1787966389.587, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966389.796, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-91", "since": 568.50665824}}
+{"t_unix": 1787966389.8064, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966390.0143, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-92", "since": 568.725910387}}
+{"t_unix": 1787966390.023, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966390.2321, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-93", "since": 568.942654655}}
+{"t_unix": 1787966390.2408, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966390.4503, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-94", "since": 569.160278793}}
+{"t_unix": 1787966390.459, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966390.6667, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-95", "since": 569.378407717}}
+{"t_unix": 1787966390.6773, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966390.8864, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-96", "since": 569.597045586}}
+{"t_unix": 1787966390.8964, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966391.1043, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-97", "since": 569.815923042}}
+{"t_unix": 1787966391.1132, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966391.3222, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-98", "since": 570.032679357}}
+{"t_unix": 1787966391.3307, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
+{"t_unix": 1787966391.5398, "type": "STOP_ACTIVE", "payload": {"source": "stop-session", "reason": "p99-cycle-99", "since": 570.250173969}}
+{"t_unix": 1787966391.5486, "type": "STOP_RELEASED", "payload": {"source": "stop-session"}}
